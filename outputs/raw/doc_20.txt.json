@@ -1,0 +1,1634 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_20.txt",
+  "file_hash": "a719e37dff978c12edb55fdf4cf629007a757b801fba4128ad70d0f0b86076cc",
+  "parsed_document": {
+    "file_name": "doc_20.txt",
+    "file_path": "corpus\\doc_20.txt",
+    "detected_format": "txt",
+    "file_hash": "a719e37dff978c12edb55fdf4cf629007a757b801fba4128ad70d0f0b86076cc",
+    "file_size": 2060,
+    "page_count": null,
+    "raw_text": "آگهي تغييرات شركت سرمايه‌گذاري آتيه انديشان مس سهامي‌خاص  شماره ثبت 242818 شناسه ملي 10102835234\r\n\r\nبه استناد صورتجلسه هيئت مديره مورخ 5/09/1392 و مجوز شماره 266928/121 مورخ 17/02/1393 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: سمت اعضاء هيئت مديره به قرار ذيل تعيين گرديدند: آقاي محمد جواد شيخ كدملي 0491299230 به سمت رئيس هيات مديره به نمايندگي از مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران شماره ملي 10630025764 آقاي آرمان اسدي كدملي 2990637761 به سمت نايب رئيس و مديرعامل به نمايندگي از شركت خدمات بازرگاني يارانه مس شماره ملي 10630111418 آقاي محمود خا قاني كدملي 4431448829 به سمت عضو هيات مديره به نمايندگي شركت خدمات بازرگاني معادن و فلزات غير آهني شماره ملي 10101344606 آقاي فرهاد زماني كدملي 4650360013 به سمت عضو هيات مديره به نمايندگي شركت سرمايه گذاري مس سرچشمه شماره ملي 10860513778 آقاي منصور سلطاني كدملي 0035385121 به سمت عضو هيات مديره به نمايندگي شركت خدمات فني و مهندسي صنايع و معادن كاني مس شماره ملي 10630124147 كليه اسناد و اوراق بهادار و تعهدآور شركت مطابق اساسنامه با امضاء مديرعامل و يكي از اعضاي هيات مديره همراه با مهر شركت و مكاتبات عادي با امضاء مديرعامل داراي اعتبار مي باشد. پ1846035           اداره ثبت شركتها و موسسات غير تجاري\r\n\r\nروزنامه رسمی شماره 20195 تهران — تاریخ انتشار 1393/04/16\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهي تغييرات شركت سرمايه‌گذاري آتيه انديشان مس سهامي‌خاص  شماره ثبت 242818 شناسه ملي 10102835234\r\n",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 98,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "به استناد صورتجلسه هيئت مديره مورخ 5/09/1392 و مجوز شماره 266928/121 مورخ 17/02/1393 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: سمت اعضاء هيئت مديره به قرار ذيل تعيين گرديدند: آقاي محمد جواد شيخ كدملي 0491299230 به سمت رئيس هيات مديره به نمايندگي از مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران شماره ملي 10630025764 آقاي آرمان اسدي كدملي 2990637761 به سمت نايب رئيس و مديرعامل به نمايندگي از شركت خدمات بازرگاني يارانه مس شماره ملي 10630111418 آقاي محمود خا قاني كدملي 4431448829 به سمت عضو هيات مديره به نمايندگي شركت خدمات بازرگاني معادن و فلزات غير آهني شماره ملي 10101344606 آقاي فرهاد زماني كدملي 4650360013 به سمت عضو هيات مديره به نمايندگي شركت سرمايه گذاري مس سرچشمه شماره ملي 10860513778 آقاي منصور سلطاني كدملي 0035385121 به سمت عضو هيات مديره به نمايندگي شركت خدمات فني و مهندسي صنايع و معادن كاني مس شماره ملي 10630124147 كليه اسناد و اوراق بهادار و تعهدآور شركت مطابق اساسنامه با امضاء مديرعامل و يكي از اعضاي هيات مديره همراه با مهر شركت و مكاتبات عادي با امضاء مديرعامل داراي اعتبار مي باشد. پ1846035           اداره ثبت شركتها و موسسات غير تجاري\r\n",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 100,
+          "end_offset": 1171,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 20195 تهران — تاریخ انتشار 1393/04/16\r\n",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1173,
+          "end_offset": 1231,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 1231,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_20.txt",
+    "file_hash": "a719e37dff978c12edb55fdf4cf629007a757b801fba4128ad70d0f0b86076cc",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "05c038be235d2ad2a5930b5671c75bbae56f2325a89b3d3b44cfe9b24c10d3fe",
+        "text": "10102835234",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 85,
+          "end_offset": 96,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "fe4e3b730118adfdc6ce76dae1adac76a317912d00430d6bf5fa55feaf792add",
+        "text": "242818",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 68,
+          "end_offset": 74,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "text": "5/09/1392",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 135,
+          "end_offset": 144,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "571cc32eaa10c5cdfbfd9a9f871a35260a77d21bb1433275365e0f0cf8331897",
+        "text": "17/02/1393",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 174,
+          "end_offset": 184,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "6e44149aef7d3babd28c13c69caf24ea8d35e175b94b22d8fb63c8cf18e18010",
+        "text": "0491299230",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 307,
+          "end_offset": 317,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "4cd4abb0119c46d850ab5f452b4697cf181ce7baca568b3ce16d40a48e8e1085",
+        "text": "2990637761",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 446,
+          "end_offset": 456,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "e5e4bb647bdb65a52662c3452ac0426550dfc19783503c3ef29df4cf410d4c33",
+        "text": "4431448829",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 577,
+          "end_offset": 587,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "c4924002c6b748d856f87be2bf0d65c0b390f2837b0c283a81310c63014a9694",
+        "text": "4650360013",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 710,
+          "end_offset": 720,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "4d23cf045aedf32b9123f7482c68bf69474094949becfe39f20f2c959b0d6391",
+        "text": "0035385121",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 829,
+          "end_offset": 839,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "30f82c169389563c872246bb41cc4859a4b3c87b678f3de5ca455362fe9c5d6f",
+        "text": "رئيس هيات مديره",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 325,
+          "end_offset": 340,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "ab685e29238ab98f17a1052794a9a2b6476e4e101a3354f26f68928e8aaec856",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 476,
+          "end_offset": 484,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "785c00cdb07ed7b29ca5342a782545a92d897b5aae989c878a32d5358118e2a2",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 595,
+          "end_offset": 609,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "b189f62944339a7d5b64ca430f6a9c1fad4755648e2f7821294ae33d5179743e",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 728,
+          "end_offset": 742,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "ad9ec6c0a189f9e71c4f9d455456dae6959472c33411e7ba3da7e85a314f5bee",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 847,
+          "end_offset": 861,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "6d406f774fec60255709c0d99695988dccf68e051994c3ede78527e7e0c5cd8b",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1007,
+          "end_offset": 1015,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "3c30e338aee900356c691489d260a9a9af6967d24e6b1c6ed285628f79ca62c7",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1084,
+          "end_offset": 1092,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "cdaa765cb253870cccefcf6bd97427fae3f1276479a47f6de808a6ff29162535",
+        "text": "1393/04/16",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1219,
+          "end_offset": 1229,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "text": "سرمايه‌گذاري آتيه انديشان مس",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 18,
+          "end_offset": 46,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "e6b2b1b4ad8d2205f5afe01e434f3337222a758b353b62ed2494f85628569968",
+        "text": "محمد جواد شيخ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 287,
+          "end_offset": 300,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "f9165f83c4645d23da04f749e5f7cd21247c78d13844d43abd0b776663a2d97d",
+        "text": "آرمان اسدي",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 429,
+          "end_offset": 439,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "b04563c469057037dcaf537fbc181425775c872a72b2bbcfb8e41f0f55ed14cf",
+        "text": "محمود خا قاني",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 557,
+          "end_offset": 570,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "291e92152ddc38ddd36de0de739b8ee5f2fd53e2fe0462238d5456d5a65f17a1",
+        "text": "فرهاد زماني",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 692,
+          "end_offset": 703,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "fa3a5844a937c2126f5330cc34f6cedfbedfcb3064cac379a93c65ac7788cd23",
+        "text": "منصور سلطاني",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 810,
+          "end_offset": 822,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "0d6830532d9986d5cc59566d332434b1919f3e7a1fadccf30c909e5492fa461d",
+        "text": "مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 356,
+          "end_offset": 401,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "38ed909f3e34155880dfdd78865a79a9dbbae6746b7887f851257b7a5c6422e0",
+        "text": "شركت خدمات بازرگاني يارانه مس",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 500,
+          "end_offset": 529,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "9c211b3fa8691e41e1464f5e71690e143fd79690f26b2f6824921ccdb34c0075",
+        "text": "شركت خدمات بازرگاني معادن و فلزات غير آهني",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 622,
+          "end_offset": 664,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "6226e283d7b3e6742c2b95eb4208799561c4162e6896810ba280926add7538a6",
+        "text": "شركت سرمايه گذاري مس سرچشمه",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 755,
+          "end_offset": 782,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "6f7b7782857dfd74bf2b01f411df69f32ed2d11f7d433439739e1b5daf147af5",
+        "text": "شركت خدمات فني و مهندسي صنايع و معادن كاني مس",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 874,
+          "end_offset": 919,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "24e19b4cd73197bb96454e80bf5f275b64820966b33bfcf30e786dd6d2460088",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 185,
+          "end_offset": 211,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "801b127ca5bf5e316b552dd4800e1267295016fdacaa3a5ff01bd804290930d0",
+        "text": "اداره ثبت شركتها و موسسات غير تجاري",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1134,
+          "end_offset": 1169,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "registrar_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "dd75952e4ca1a046835afdbd478876c5c4d06bc77ac9b36d64dd7be48ed47fb0",
+        "text": "10630025764",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 412,
+          "end_offset": 423,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "corporate_number_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "93449a528121dd0044c2f8ae618ee64fd822a4676771ba645daae4f32b3785c6",
+        "text": "10630111418",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 540,
+          "end_offset": 551,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "corporate_number_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "4654fd6d6715665895fdf83bf67528dd2073e625c18ed7cdc2a3e9bdb3a5a878",
+        "text": "10101344606",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 675,
+          "end_offset": 686,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "corporate_number_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "6c3984f22a04c117c785215931ab0402d45876bea261a3d6e7b18516de262296",
+        "text": "10860513778",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 793,
+          "end_offset": 804,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "corporate_number_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "d0b8c90638d89ac20be6be0547ac878eb454364acffa328754c2c64f6b10b458",
+        "text": "10630124147",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 930,
+          "end_offset": 941,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "corporate_number_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "9f873c6e12bf91acf9b26f5dc293efa35ac750a902daeee33fbca53db17eaace",
+        "source_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "target_entity_id": "05c038be235d2ad2a5930b5671c75bbae56f2325a89b3d3b44cfe9b24c10d3fe",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10102835234",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 85,
+          "end_offset": 96,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 18,
+            "end_offset": 46,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 85,
+            "end_offset": 96,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "5294859b339c00ee479fe475a93011d203059966daa4fc7dd8f8867348cae4b9",
+        "source_entity_id": "0d6830532d9986d5cc59566d332434b1919f3e7a1fadccf30c909e5492fa461d",
+        "target_entity_id": "dd75952e4ca1a046835afdbd478876c5c4d06bc77ac9b36d64dd7be48ed47fb0",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10630025764",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 412,
+          "end_offset": 423,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 356,
+            "end_offset": 401,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 412,
+            "end_offset": 423,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "5446833a885e73cec58e0d1e299f8f060fcc00c5e7e5822ac9db609e7dc8f8c1",
+        "source_entity_id": "38ed909f3e34155880dfdd78865a79a9dbbae6746b7887f851257b7a5c6422e0",
+        "target_entity_id": "93449a528121dd0044c2f8ae618ee64fd822a4676771ba645daae4f32b3785c6",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10630111418",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 540,
+          "end_offset": 551,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 500,
+            "end_offset": 529,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 540,
+            "end_offset": 551,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "770b76c82cb6e227e41f4028c771fc91b93b2418ccba668e8e37199d3702e1a2",
+        "source_entity_id": "9c211b3fa8691e41e1464f5e71690e143fd79690f26b2f6824921ccdb34c0075",
+        "target_entity_id": "4654fd6d6715665895fdf83bf67528dd2073e625c18ed7cdc2a3e9bdb3a5a878",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10101344606",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 675,
+          "end_offset": 686,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 622,
+            "end_offset": 664,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 675,
+            "end_offset": 686,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "7dc400b131cb94caaac9994f4075fa2c3b980d64b027842ae01a792554ef3e05",
+        "source_entity_id": "6226e283d7b3e6742c2b95eb4208799561c4162e6896810ba280926add7538a6",
+        "target_entity_id": "6c3984f22a04c117c785215931ab0402d45876bea261a3d6e7b18516de262296",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10860513778",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 793,
+          "end_offset": 804,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 755,
+            "end_offset": 782,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 793,
+            "end_offset": 804,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "e7a6d297b6eec2e8b951b076ae20fa56d408fbf9d088ddd27593ab8955bf771c",
+        "source_entity_id": "6f7b7782857dfd74bf2b01f411df69f32ed2d11f7d433439739e1b5daf147af5",
+        "target_entity_id": "d0b8c90638d89ac20be6be0547ac878eb454364acffa328754c2c64f6b10b458",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10630124147",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 930,
+          "end_offset": 941,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 874,
+            "end_offset": 919,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 930,
+            "end_offset": 941,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "ed97ea32d580881ad9729eeb3ebbe940f5e814a8a30c76f64bdc484c74a60382",
+        "source_entity_id": "e6b2b1b4ad8d2205f5afe01e434f3337222a758b353b62ed2494f85628569968",
+        "target_entity_id": "6e44149aef7d3babd28c13c69caf24ea8d35e175b94b22d8fb63c8cf18e18010",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0491299230",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 307,
+          "end_offset": 317,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 287,
+            "end_offset": 300,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 307,
+            "end_offset": 317,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "b99fe039e92aaf4d20b8bfc0e7d3498b47a8cd34311bdf0e2e16090e84013c4e",
+        "source_entity_id": "e6b2b1b4ad8d2205f5afe01e434f3337222a758b353b62ed2494f85628569968",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "محمد جواد شيخ كدملي 0491299230 به سمت رئيس هيات مديره به نمايندگي از مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران شماره ملي 10630025764 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 287,
+          "end_offset": 429,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "رئیس هیات مدیره",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "14ffc111b515a1f67c194a8418416b05531983ac4a2af9587eddca8047a2ac79",
+        "source_entity_id": "e6b2b1b4ad8d2205f5afe01e434f3337222a758b353b62ed2494f85628569968",
+        "target_entity_id": "0d6830532d9986d5cc59566d332434b1919f3e7a1fadccf30c909e5492fa461d",
+        "relationship_type": "represents",
+        "evidence_text": "محمد جواد شيخ كدملي 0491299230 به سمت رئيس هيات مديره به نمايندگي از مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران شماره ملي 10630025764 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 287,
+          "end_offset": 429,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "a2fea30599a88b99a0acd64a21504d40cdc8ef07608ae4123a8dc38e745b2da1",
+        "source_entity_id": "f9165f83c4645d23da04f749e5f7cd21247c78d13844d43abd0b776663a2d97d",
+        "target_entity_id": "4cd4abb0119c46d850ab5f452b4697cf181ce7baca568b3ce16d40a48e8e1085",
+        "relationship_type": "has_national_code",
+        "evidence_text": "2990637761",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 446,
+          "end_offset": 456,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 429,
+            "end_offset": 439,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 446,
+            "end_offset": 456,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "797246bc7f30a9706056da8a17ee51009276a65f83a3f23da3b364fc5e0af404",
+        "source_entity_id": "f9165f83c4645d23da04f749e5f7cd21247c78d13844d43abd0b776663a2d97d",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "آرمان اسدي كدملي 2990637761 به سمت نايب رئيس و مديرعامل به نمايندگي از شركت خدمات بازرگاني يارانه مس شماره ملي 10630111418 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 429,
+          "end_offset": 557,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نایب رئیس",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "32b07e265013b3075336a5f9e05401e77d523db5385b90a102baa90852c8654a",
+        "source_entity_id": "f9165f83c4645d23da04f749e5f7cd21247c78d13844d43abd0b776663a2d97d",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "آرمان اسدي كدملي 2990637761 به سمت نايب رئيس و مديرعامل به نمايندگي از شركت خدمات بازرگاني يارانه مس شماره ملي 10630111418 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 429,
+          "end_offset": 557,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "823feb09e3e53ce345bd922a0941d91f5d72deac67070ff9cfdab4e637a96912",
+        "source_entity_id": "f9165f83c4645d23da04f749e5f7cd21247c78d13844d43abd0b776663a2d97d",
+        "target_entity_id": "38ed909f3e34155880dfdd78865a79a9dbbae6746b7887f851257b7a5c6422e0",
+        "relationship_type": "represents",
+        "evidence_text": "آرمان اسدي كدملي 2990637761 به سمت نايب رئيس و مديرعامل به نمايندگي از شركت خدمات بازرگاني يارانه مس شماره ملي 10630111418 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 429,
+          "end_offset": 557,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "ba2160d93b3e20866b5bb2cdbbcd1574168fa0dff9e0cbf34f4928b80b0fd9f6",
+        "source_entity_id": "b04563c469057037dcaf537fbc181425775c872a72b2bbcfb8e41f0f55ed14cf",
+        "target_entity_id": "e5e4bb647bdb65a52662c3452ac0426550dfc19783503c3ef29df4cf410d4c33",
+        "relationship_type": "has_national_code",
+        "evidence_text": "4431448829",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 577,
+          "end_offset": 587,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 557,
+            "end_offset": 570,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 577,
+            "end_offset": 587,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "5620ae972ad163dff35fbcdf3ecc728dfed958944bf1c19ba865dc0eb9e4fd61",
+        "source_entity_id": "b04563c469057037dcaf537fbc181425775c872a72b2bbcfb8e41f0f55ed14cf",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "محمود خا قاني كدملي 4431448829 به سمت عضو هيات مديره به نمايندگي شركت خدمات بازرگاني معادن و فلزات غير آهني شماره ملي 10101344606 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 557,
+          "end_offset": 692,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "3a5096abebbcbf61a01c9bcceb25f4bf7388a112d2e3611f60de395bd92237ee",
+        "source_entity_id": "b04563c469057037dcaf537fbc181425775c872a72b2bbcfb8e41f0f55ed14cf",
+        "target_entity_id": "9c211b3fa8691e41e1464f5e71690e143fd79690f26b2f6824921ccdb34c0075",
+        "relationship_type": "represents",
+        "evidence_text": "محمود خا قاني كدملي 4431448829 به سمت عضو هيات مديره به نمايندگي شركت خدمات بازرگاني معادن و فلزات غير آهني شماره ملي 10101344606 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 557,
+          "end_offset": 692,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "b0d344887a9bc53058d94183c69912c41e40591522d1ebd1b4a20a3215b019d5",
+        "source_entity_id": "291e92152ddc38ddd36de0de739b8ee5f2fd53e2fe0462238d5456d5a65f17a1",
+        "target_entity_id": "c4924002c6b748d856f87be2bf0d65c0b390f2837b0c283a81310c63014a9694",
+        "relationship_type": "has_national_code",
+        "evidence_text": "4650360013",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 710,
+          "end_offset": 720,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 692,
+            "end_offset": 703,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 710,
+            "end_offset": 720,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "cb2f9082ce5d21d9540883384941245905b450ab1d970c7294f75e5c2525e74b",
+        "source_entity_id": "291e92152ddc38ddd36de0de739b8ee5f2fd53e2fe0462238d5456d5a65f17a1",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "فرهاد زماني كدملي 4650360013 به سمت عضو هيات مديره به نمايندگي شركت سرمايه گذاري مس سرچشمه شماره ملي 10860513778 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 692,
+          "end_offset": 810,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "ff6c7e1fba5a9dc0a0fd59673c751e2025f10000a8323678097303e50f7ce16c",
+        "source_entity_id": "291e92152ddc38ddd36de0de739b8ee5f2fd53e2fe0462238d5456d5a65f17a1",
+        "target_entity_id": "6226e283d7b3e6742c2b95eb4208799561c4162e6896810ba280926add7538a6",
+        "relationship_type": "represents",
+        "evidence_text": "فرهاد زماني كدملي 4650360013 به سمت عضو هيات مديره به نمايندگي شركت سرمايه گذاري مس سرچشمه شماره ملي 10860513778 آقاي ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 692,
+          "end_offset": 810,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "5f341c2efadc53e4d35287b9c896fd63053d075bb0b85ef84fffa08502541de6",
+        "source_entity_id": "fa3a5844a937c2126f5330cc34f6cedfbedfcb3064cac379a93c65ac7788cd23",
+        "target_entity_id": "4d23cf045aedf32b9123f7482c68bf69474094949becfe39f20f2c959b0d6391",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0035385121",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 829,
+          "end_offset": 839,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 810,
+            "end_offset": 822,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_20.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 829,
+            "end_offset": 839,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "3e3adc64228d50b6a629639cc8b87cca37238721a0cf54129486f220a1005a99",
+        "source_entity_id": "fa3a5844a937c2126f5330cc34f6cedfbedfcb3064cac379a93c65ac7788cd23",
+        "target_entity_id": "5b9cedf586dfe2eef6b090629b8704ebf17708aaa136431c5d724033653ecad6",
+        "relationship_type": "holds_position",
+        "evidence_text": "منصور سلطاني كدملي 0035385121 به سمت عضو هيات مديره به نمايندگي شركت خدمات فني و مهندسي صنايع و معادن كاني مس شماره ملي 10630124147 ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 810,
+          "end_offset": 942,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "e407290dde6869728f05cd029b553f1890cc720af6c2da43e5989f9a22c57dda",
+        "source_entity_id": "fa3a5844a937c2126f5330cc34f6cedfbedfcb3064cac379a93c65ac7788cd23",
+        "target_entity_id": "6f7b7782857dfd74bf2b01f411df69f32ed2d11f7d433439739e1b5daf147af5",
+        "relationship_type": "represents",
+        "evidence_text": "منصور سلطاني كدملي 0035385121 به سمت عضو هيات مديره به نمايندگي شركت خدمات فني و مهندسي صنايع و معادن كاني مس شماره ملي 10630124147 ",
+        "location": {
+          "file_name": "doc_20.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 810,
+          "end_offset": 942,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "e960a787992cf051748c94b05a84cd4a03e04003925da96a38d644dc14342e74",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 35,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 22
+    }
+  }
+}

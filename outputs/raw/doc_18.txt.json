@@ -1,0 +1,626 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_18.txt",
+  "file_hash": "9405c178bccbac9155e7cbb96da3b8336496563a939ad9c2fce1fb43e2bec60f",
+  "parsed_document": {
+    "file_name": "doc_18.txt",
+    "file_path": "corpus\\doc_18.txt",
+    "detected_format": "txt",
+    "file_hash": "9405c178bccbac9155e7cbb96da3b8336496563a939ad9c2fce1fb43e2bec60f",
+    "file_size": 1217,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت  تأمین سرمایه کاردان شرکت سهامی خاص به شماره ثبت 448271 و شناسه ملی 14003835315\r\n\r\nبه استناد صورتجلسه مجمع عمومي عادي ساليانه مورخ 02/03/1398 و مجوز شماره 50739,122 مورخه16/04/98 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد : صورت هاي مالي شركت براي سال مالي منتهي به تاريخ 29/12/1397 به اتفاق آراء مورد تصويب قرار گرفت. مؤسسه حسابرسي بيات رايان به شناسه ملي 10100168482 بعنوان بازرس اصلي و مؤسسه حسابرسي آزمون پرداز ايران مشهود به شناسه ملي 10861687625 بعنوان بازرس علي البدل براي يك سال مالي انتخاب شدند. 4روزنامه دنياي اقتصاد بعنوان روزنامه كثيرالانتشار جهت درج آگهي هاي شركت انتخاب گرديد. پ981225131683892 اداره ثبت شركت ها و موسسات غيرتجاري\r\n\r\nروزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت  تأمین سرمایه کاردان شرکت سهامی خاص به شماره ثبت 448271 و شناسه ملی 14003835315\r\n",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 99,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "به استناد صورتجلسه مجمع عمومي عادي ساليانه مورخ 02/03/1398 و مجوز شماره 50739,122 مورخه16/04/98 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد : صورت هاي مالي شركت براي سال مالي منتهي به تاريخ 29/12/1397 به اتفاق آراء مورد تصويب قرار گرفت. مؤسسه حسابرسي بيات رايان به شناسه ملي 10100168482 بعنوان بازرس اصلي و مؤسسه حسابرسي آزمون پرداز ايران مشهود به شناسه ملي 10861687625 بعنوان بازرس علي البدل براي يك سال مالي انتخاب شدند. 4روزنامه دنياي اقتصاد بعنوان روزنامه كثيرالانتشار جهت درج آگهي هاي شركت انتخاب گرديد. پ981225131683892 اداره ثبت شركت ها و موسسات غيرتجاري\r\n",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 101,
+          "end_offset": 668,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06\r\n",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 670,
+          "end_offset": 728,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 728,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_18.txt",
+    "file_hash": "9405c178bccbac9155e7cbb96da3b8336496563a939ad9c2fce1fb43e2bec60f",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "a5b136605e76796ec9dd1344fdb68de6f7ca3b73c6fc986e175cb0c06af03f5b",
+        "text": "14003835315",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 86,
+          "end_offset": 97,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "1b9dc06924ac5b642b833438ea3b4a5638e38eb54492babc96f2e1e7f2951480",
+        "text": "448271",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 67,
+          "end_offset": 73,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "e1107277aa047751b012b1fb3f2a29a9c5b1a11fdf9d4878b1c91d970579c400",
+        "text": "02/03/1398",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 149,
+          "end_offset": 159,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "d3c82cac7f421f095c59cfe524f725c3689d503698a8d8ec4c240dddb84ccfae",
+        "text": "16/04/98",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 188,
+          "end_offset": 196,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "c099fff9ff2c5780f50cc03e18220389ccd515848f20b67c2ace38848a6827f0",
+        "text": "29/12/1397",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 295,
+          "end_offset": 305,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "d3c4966fc29fb96521c3f6a405a08a70fd48692d84b9f3f321624b7287d1d334",
+        "text": "10100168482",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 380,
+          "end_offset": 391,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "66914253e0eff020a361052db954a397a418e590d5b91a35c6623619061ecac9",
+        "text": "10861687625",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 463,
+          "end_offset": 474,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "62a04bb2906bb8f0164508c0cf1db0a9c3a3d8c1189b2568effab0771f2ecd0f",
+        "text": "بازرس اصلي",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 399,
+          "end_offset": 409,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "08486f06ee2be8758ffa432d1446aa7447ea988852737dbece7c0acb93c777ff",
+        "text": "بازرس علي البدل",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 482,
+          "end_offset": 497,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "07c2366553d6c87468e0548b5928d09dbe22bb04fc99e44950eae5e54c27e03b",
+        "text": "1399/01/06",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 716,
+          "end_offset": 726,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "c5dc1208f8f94c9cd2e15b9f9cba25d1e9c324b0be9ec80cd7bb3c95d868f89c",
+        "text": "تأمین سرمایه کاردان",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 19,
+          "end_offset": 38,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "cf0b04660f9ad7ab4d4fa5ced466daf7849ec0527aeca9ff58d7ac930933db68",
+        "text": "مؤسسه حسابرسي بيات رايان",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 342,
+          "end_offset": 366,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "auditor_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "f42d7b79675a80d5500107c60c3b6608d04f873d171f2d6b03d6efc29d5aff3a",
+        "text": "مؤسسه حسابرسي آزمون پرداز ايران مشهود",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 412,
+          "end_offset": 449,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "auditor_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "09a137264c7f89a39723bea04bcb9845ff08e2257bab4cf0d0d3c1a842564533",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 197,
+          "end_offset": 223,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "67f8e82981ae42a122317af1d36d0e47db7e54da5637f920de9428155edd2ed2",
+        "text": "اداره ثبت شركت ها و موسسات غيرتجاري",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 631,
+          "end_offset": 666,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "registrar_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "e7593057d01bdabeb83a2b61a5e81e18273c95b61e9c846dd32a99eb80ba2faf",
+        "text": "دنياي اقتصاد بعنوان روزنامه كثيرالانتشار",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 537,
+          "end_offset": 577,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "refined_newspaper_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "5267c2bf7aad1411bf7faa1229e7deaa76c91828526f7497f0f535e0817b2612",
+        "source_entity_id": "c5dc1208f8f94c9cd2e15b9f9cba25d1e9c324b0be9ec80cd7bb3c95d868f89c",
+        "target_entity_id": "a5b136605e76796ec9dd1344fdb68de6f7ca3b73c6fc986e175cb0c06af03f5b",
+        "relationship_type": "has_national_id",
+        "evidence_text": "14003835315",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 86,
+          "end_offset": 97,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 19,
+            "end_offset": 38,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 86,
+            "end_offset": 97,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "0bf6919dad4c824e879228c927280eb5e71c8d637f790bbe8d3f1a6669479284",
+        "source_entity_id": "cf0b04660f9ad7ab4d4fa5ced466daf7849ec0527aeca9ff58d7ac930933db68",
+        "target_entity_id": "d3c4966fc29fb96521c3f6a405a08a70fd48692d84b9f3f321624b7287d1d334",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10100168482",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 380,
+          "end_offset": 391,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 342,
+            "end_offset": 366,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 380,
+            "end_offset": 391,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "7c9cc7737899555ca1f163670dd07aaa525bf4f88b5a164cbf6f102c6e3cf999",
+        "source_entity_id": "f42d7b79675a80d5500107c60c3b6608d04f873d171f2d6b03d6efc29d5aff3a",
+        "target_entity_id": "66914253e0eff020a361052db954a397a418e590d5b91a35c6623619061ecac9",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10861687625",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 463,
+          "end_offset": 474,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 412,
+            "end_offset": 449,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_18.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 463,
+            "end_offset": 474,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "d2c6348e266d91883c1fddf8773e367686954d50ea437e97cc90bcde7987bd96",
+        "source_entity_id": "cf0b04660f9ad7ab4d4fa5ced466daf7849ec0527aeca9ff58d7ac930933db68",
+        "target_entity_id": "c5dc1208f8f94c9cd2e15b9f9cba25d1e9c324b0be9ec80cd7bb3c95d868f89c",
+        "relationship_type": "audits",
+        "evidence_text": "مؤسسه حسابرسي بيات رايان به شناسه ملي 10100168482 بعنوان بازرس اصلي",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 342,
+          "end_offset": 409,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس اصلی",
+        "date_entity_id": "e1107277aa047751b012b1fb3f2a29a9c5b1a11fdf9d4878b1c91d970579c400",
+        "metadata": {
+          "method": "auditor_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "fe0c024bafd1ff2704cf46c548b9705b19e1fb654916518bd0308693a1d6c253",
+        "source_entity_id": "f42d7b79675a80d5500107c60c3b6608d04f873d171f2d6b03d6efc29d5aff3a",
+        "target_entity_id": "c5dc1208f8f94c9cd2e15b9f9cba25d1e9c324b0be9ec80cd7bb3c95d868f89c",
+        "relationship_type": "audits",
+        "evidence_text": "مؤسسه حسابرسي آزمون پرداز ايران مشهود به شناسه ملي 10861687625 بعنوان بازرس علي البدل",
+        "location": {
+          "file_name": "doc_18.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 412,
+          "end_offset": 497,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس علی البدل",
+        "date_entity_id": "e1107277aa047751b012b1fb3f2a29a9c5b1a11fdf9d4878b1c91d970579c400",
+        "metadata": {
+          "method": "auditor_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 16,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 5
+    }
+  }
+}

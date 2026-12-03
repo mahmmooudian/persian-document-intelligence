@@ -1,0 +1,662 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_16.pdf",
+  "file_hash": "5b9e0ea09d43ea8eb2c9c5ef5e5e38c05d737366c56a7fdf52e2b1960bc2efdb",
+  "parsed_document": {
+    "file_name": "doc_16.pdf",
+    "file_path": "corpus\\doc_16.pdf",
+    "detected_format": "pdf",
+    "file_hash": "5b9e0ea09d43ea8eb2c9c5ef5e5e38c05d737366c56a7fdf52e2b1960bc2efdb",
+    "file_size": 25967,
+    "page_count": 1,
+    "raw_text": "ﺗﺎﺑﺎن: ﻧﻤﺎد - ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﻲ ﮔﺮوه ﺷﺮﮐﺖ ﻣﺪﯾﺮﻋﺎﻣﻞ/ ﻣﺪﯾﺮه\nھﯿﺌﺖ اﻋﻀﺎی ﺗﺮﮐﯿﺐ در ﺗﻐﯿﯿﺮ/ ﻣﻌﺮﻓﯽ: ﻣﻮﺿﻮع\nﻣﺪﯾﺮﻋﺎﻣﻞ ﺗﻐﯿﯿﺮ/ﻣﻌﺮﻓﯽ\n:ﺑﺎﺷﺪ\nﻣﯽ ذﯾﻞ ﺷﺮح ﺑﻪ ﻣﺪﯾﺮه\nھﯿﺌﺖ دﺑﯿﺮ و ﺳﺮﭘﺮﺳﺖ/ ﻣﺪﯾﺮﻋﺎﻣﻞ اﻧﺘﺼﺎﺑﺎت ﺑﻪ ﻣﺮﺑﻮط اطﻼﻋﺎت1403/05/13  ﻣﻮرخ ﻣﺪﯾﺮه\nھﯿﺌﺖ ﺟﻠﺴﻪ\nﺻﻮرت ﻣﻄﺎﺑﻖ\n:ﻣﺪﯾﺮﻋﺎﻣﻞ ﻣﺸﺨﺼﺎت\nﻣﺪﯾﺮﻋﺎﻣﻞ ﻧﺎم\nﻣﻠﯽ ﮐﺪ ﻣﻘﻄﻊ\nﺗﺤﺼﯿﻠﯽ\n رﺷﺘﻪ\nﺗﺤﺼﯿﻠﯽ\nﻗﺮﻧﻠﻲ اﻣﯿﺮ0074788892ارﺷﺪ ﮐﺎرﺷﻨﺎﺳﻲ\nﻣﺎﻟﻲ ﻣﺪﻳﺮﻳﺖ\n \n",
+    "text_blocks": [
+      {
+        "text": "ﺗﺎﺑﺎن: ﻧﻤﺎد - ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﻲ ﮔﺮوه ﺷﺮﮐﺖ ﻣﺪﯾﺮﻋﺎﻣﻞ/ ﻣﺪﯾﺮه\nھﯿﺌﺖ اﻋﻀﺎی ﺗﺮﮐﯿﺐ در ﺗﻐﯿﯿﺮ/ ﻣﻌﺮﻓﯽ: ﻣﻮﺿﻮع\n",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            491.0628662109375,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ ﺗﻐﯿﯿﺮ/ﻣﻌﺮﻓﯽ\n:ﺑﺎﺷﺪ\nﻣﯽ ذﯾﻞ ﺷﺮح ﺑﻪ ﻣﺪﯾﺮه\nھﯿﺌﺖ دﺑﯿﺮ و ﺳﺮﭘﺮﺳﺖ/ ﻣﺪﯾﺮﻋﺎﻣﻞ اﻧﺘﺼﺎﺑﺎت ﺑﻪ ﻣﺮﺑﻮط اطﻼﻋﺎت1403/05/13  ﻣﻮرخ ﻣﺪﯾﺮه\nھﯿﺌﺖ ﺟﻠﺴﻪ\nﺻﻮرت ﻣﻄﺎﺑﻖ\n:ﻣﺪﯾﺮﻋﺎﻣﻞ ﻣﺸﺨﺼﺎت\n",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ ﻧﺎم\nﻣﻠﯽ ﮐﺪ ﻣﻘﻄﻊ\nﺗﺤﺼﯿﻠﯽ\n رﺷﺘﻪ\n",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            109.85628509521484,
+            80.58850860595703,
+            742.8933715820312,
+            96.19696807861328
+          ],
+          "section": "block_2"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﺤﺼﯿﻠﯽ\n",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            106.85466003417969,
+            88.39273834228516,
+            129.6610107421875,
+            96.19696807861328
+          ],
+          "section": "block_3"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﻗﺮﻧﻠﻲ اﻣﯿﺮ0074788892ارﺷﺪ ﮐﺎرﺷﻨﺎﺳﻲ\nﻣﺎﻟﻲ ﻣﺪﻳﺮﻳﺖ\n",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            100.55123901367188,
+            104.0011978149414,
+            738.7415161132812,
+            111.80542755126953
+          ],
+          "section": "block_4"
+        },
+        "block_type": "pdf_text"
+      }
+    ],
+    "tables": [
+      {
+        "table_id": 1,
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 1,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            16.95593786239624,
+            78.3270034790039,
+            825.3440348307291,
+            97.53741455078125
+          ],
+          "section": null
+        },
+        "cells": [
+          {
+            "text": "ﻪﺘﺷر\nﯽﻠﯿﺼﺤﺗ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﻊﻄﻘﻣ\nﯽﻠﯿﺼﺤﺗ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﯽﻠﻣ ﺪﮐ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      },
+      {
+        "table_id": 2,
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            16.95593786239624,
+            101.37949676513672,
+            825.3440348307291,
+            113.50606994628906
+          ],
+          "section": null
+        },
+        "cells": [
+          {
+            "text": "ﻲﻟﺎﻣ ﺖﻳﺮﻳﺪﻣ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﺪﺷرا ﻲﺳﺎﻨﺷرﺎﮐ",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "0074788892",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﻲﻠﻧﺮﻗ ﺮﯿﻣا",
+            "location": {
+              "file_name": "doc_16.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      }
+    ],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "معرفی/تغییر در ترکیب اعضای هیئت‌مدیره شرکت گروه پتروشيمي تابان فردا (تابان )",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "wkhtmltopdf 0.12.4",
+        "producer": "Qt 4.8.7; modified using iText® Core 8.0.0 (AGPL version) ©2000-2023 Apryse Group NV",
+        "creationDate": "D:20260827020915+03'30'",
+        "modDate": "D:20260827020915+03'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "character_count": 354,
+      "block_count": 5,
+      "table_count": 2,
+      "empty_pages": [],
+      "ocr_applied": false,
+      "ocr_required": false,
+      "page_separator": "form_feed",
+      "original_extension": ".pdf",
+      "detected_format": "pdf",
+      "parser_name": "PDFParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_16.pdf",
+    "file_hash": "5b9e0ea09d43ea8eb2c9c5ef5e5e38c05d737366c56a7fdf52e2b1960bc2efdb",
+    "detected_format": "pdf",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "09fdf50b221abc309aea358e1bc4bcb337ee0c38e54292941d2ea50d73a4324d",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 44,
+          "end_offset": 52,
+          "bbox": [
+            491.0628662109375,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "7120d00d0bae07091569d9788bef9a3e90e4a38b8cbfcf468bc7140c66548568",
+        "text": "1403/05/13",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 100,
+          "end_offset": 110,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "1e47f0f8dd37fe83128b93d4194c936c7f6d70938077a076656132c48407a81c",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 8,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "d73dbc93fcc2c776c830c115d0c82f8bd79a7997bce49473133ac9dfde23dbd0",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 67,
+          "end_offset": 75,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "8761e31a385c85564d36bed76fba87ae0051e153b5612fc84ed86987bd9a2af2",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 145,
+          "end_offset": 153,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "a3bdd307a581414fd61ef37ecc21533d4386bf3f0feb4bb9756caa0043b4f13e",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 8,
+          "bbox": [
+            109.85628509521484,
+            80.58850860595703,
+            742.8933715820312,
+            96.19696807861328
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "f2205f8b2f917d03642742c465e11da8639c61574d41759bee0ac9a45be2925e",
+        "text": "0074788892",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 2,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ﯽﻠﻣ ﺪﮐ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 2,
+          "reading_order": "visual_rtl"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "034c8b63a6e2b0c7c1f662b6d8d0684d1ae147ff5b8d634ffa0b7c120a212428",
+        "text": "ﻲﻠﻧﺮﻗ ﺮﯿﻣا",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 3,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 3,
+          "reading_order": "visual_rtl"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "386a3e506aa2872de003643504f80919e392aa5c023d21e85e9b69b417fa51fb",
+        "text": "ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﻲ ﮔﺮوه ﺷﺮﮐﺖ",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 14,
+          "end_offset": 43,
+          "bbox": [
+            491.0628662109375,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "pdf_company_header",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "1d1b073a5b299fd2e33e04920adeb25e67cd3e67c08cfa21e724143f7fcbb058",
+        "source_entity_id": "034c8b63a6e2b0c7c1f662b6d8d0684d1ae147ff5b8d634ffa0b7c120a212428",
+        "target_entity_id": "f2205f8b2f917d03642742c465e11da8639c61574d41759bee0ac9a45be2925e",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0074788892",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 2,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_16.pdf",
+            "page": 1,
+            "paragraph": null,
+            "table": 2,
+            "row": 0,
+            "column": 3,
+            "start_offset": 0,
+            "end_offset": 10,
+            "bbox": null,
+            "section": null
+          },
+          "identifier_location": {
+            "file_name": "doc_16.pdf",
+            "page": 1,
+            "paragraph": null,
+            "table": 2,
+            "row": 0,
+            "column": 2,
+            "start_offset": 0,
+            "end_offset": 10,
+            "bbox": null,
+            "section": null
+          }
+        }
+      },
+      {
+        "relationship_id": "f56961e91ae6cabfe6d7d34f533df8c00d13ffdd4f31c45a87a57e52e6b7efc8",
+        "source_entity_id": "034c8b63a6e2b0c7c1f662b6d8d0684d1ae147ff5b8d634ffa0b7c120a212428",
+        "target_entity_id": "386a3e506aa2872de003643504f80919e392aa5c023d21e85e9b69b417fa51fb",
+        "relationship_type": "holds_position",
+        "evidence_text": "ﻲﻠﻧﺮﻗ ﺮﯿﻣا",
+        "location": {
+          "file_name": "doc_16.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 3,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "7120d00d0bae07091569d9788bef9a3e90e4a38b8cbfcf468bc7140c66548568",
+        "metadata": {
+          "method": "ceo_table_header",
+          "header_evidence": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 3
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 9,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": true,
+      "relationship_count": 2
+    }
+  }
+}

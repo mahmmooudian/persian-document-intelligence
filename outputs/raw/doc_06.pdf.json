@@ -1,0 +1,662 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_06.pdf",
+  "file_hash": "0d1b5505d72fb338faf1baa37ed53501404610b471c3ec5cdfc761d5a140a8cc",
+  "parsed_document": {
+    "file_name": "doc_06.pdf",
+    "file_path": "corpus\\doc_06.pdf",
+    "detected_format": "pdf",
+    "file_hash": "0d1b5505d72fb338faf1baa37ed53501404610b471c3ec5cdfc761d5a140a8cc",
+    "file_size": 25539,
+    "page_count": 1,
+    "raw_text": "(ﭘﺎﮐﺴﯿﺮ)داﮐﺴﯿﺮ: ﻧﻤﺎد - اﮐﺴﯿﺮ داروﻳﻲ ﭘﺨﺶ ﺷﺮﮐﺖ ﻣﺪﯾﺮﻋﺎﻣﻞ/ ﻣﺪﯾﺮه\nھﯿﺌﺖ اﻋﻀﺎی ﺗﺮﮐﯿﺐ در ﺗﻐﯿﯿﺮ/ ﻣﻌﺮﻓﯽ: ﻣﻮﺿﻮع\nﻣﺪﯾﺮﻋﺎﻣﻞ ﺗﻐﯿﯿﺮ/ﻣﻌﺮﻓﯽ\n:ﺑﺎﺷﺪ\nﻣﯽ ذﯾﻞ ﺷﺮح ﺑﻪ ﻣﺪﯾﺮه\nھﯿﺌﺖ دﺑﯿﺮ و ﺳﺮﭘﺮﺳﺖ/ ﻣﺪﯾﺮﻋﺎﻣﻞ اﻧﺘﺼﺎﺑﺎت ﺑﻪ ﻣﺮﺑﻮط اطﻼﻋﺎت1403/10/22  ﻣﻮرخ ﻣﺪﯾﺮه\nھﯿﺌﺖ ﺟﻠﺴﻪ\nﺻﻮرت ﻣﻄﺎﺑﻖ\n:ﻣﺪﯾﺮﻋﺎﻣﻞ ﻣﺸﺨﺼﺎت\nﻣﺪﯾﺮﻋﺎﻣﻞ ﻧﺎم\nﻣﻠﯽ ﮐﺪ ﻣﻘﻄﻊ\nﺗﺤﺼﯿﻠﯽ\n رﺷﺘﻪ\nﺗﺤﺼﯿﻠﯽ\nﭘﻮر رﻣﻀﺎﻧﻲ ﻣﺤﻤﺪﻣﮫﺪي0010104623ارﺷﺪ ﮐﺎرﺷﻨﺎﺳﻲ\nﻣﺪﻳﺮﻳﺖ\n \n",
+    "text_blocks": [
+      {
+        "text": "(ﭘﺎﮐﺴﯿﺮ)داﮐﺴﯿﺮ: ﻧﻤﺎد - اﮐﺴﯿﺮ داروﻳﻲ ﭘﺨﺶ ﺷﺮﮐﺖ ﻣﺪﯾﺮﻋﺎﻣﻞ/ ﻣﺪﯾﺮه\nھﯿﺌﺖ اﻋﻀﺎی ﺗﺮﮐﯿﺐ در ﺗﻐﯿﯿﺮ/ ﻣﻌﺮﻓﯽ: ﻣﻮﺿﻮع\n",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            473.0531311035156,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ ﺗﻐﯿﯿﺮ/ﻣﻌﺮﻓﯽ\n:ﺑﺎﺷﺪ\nﻣﯽ ذﯾﻞ ﺷﺮح ﺑﻪ ﻣﺪﯾﺮه\nھﯿﺌﺖ دﺑﯿﺮ و ﺳﺮﭘﺮﺳﺖ/ ﻣﺪﯾﺮﻋﺎﻣﻞ اﻧﺘﺼﺎﺑﺎت ﺑﻪ ﻣﺮﺑﻮط اطﻼﻋﺎت1403/10/22  ﻣﻮرخ ﻣﺪﯾﺮه\nھﯿﺌﺖ ﺟﻠﺴﻪ\nﺻﻮرت ﻣﻄﺎﺑﻖ\n:ﻣﺪﯾﺮﻋﺎﻣﻞ ﻣﺸﺨﺼﺎت\n",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ ﻧﺎم\nﻣﻠﯽ ﮐﺪ ﻣﻘﻄﻊ\nﺗﺤﺼﯿﻠﯽ\n رﺷﺘﻪ\n",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            109.85628509521484,
+            80.58850860595703,
+            742.8933715820312,
+            96.19696807861328
+          ],
+          "section": "block_2"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﺤﺼﯿﻠﯽ\n",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            106.85466003417969,
+            88.39273834228516,
+            129.6610107421875,
+            96.19696807861328
+          ],
+          "section": "block_3"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﭘﻮر رﻣﻀﺎﻧﻲ ﻣﺤﻤﺪﻣﮫﺪي0010104623ارﺷﺪ ﮐﺎرﺷﻨﺎﺳﻲ\nﻣﺪﻳﺮﻳﺖ\n",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            108.35546875,
+            104.0011978149414,
+            756.3748779296875,
+            111.80542755126953
+          ],
+          "section": "block_4"
+        },
+        "block_type": "pdf_text"
+      }
+    ],
+    "tables": [
+      {
+        "table_id": 1,
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 1,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            16.95593786239624,
+            78.3270034790039,
+            825.3440348307291,
+            97.53741455078125
+          ],
+          "section": null
+        },
+        "cells": [
+          {
+            "text": "ﻪﺘﺷر\nﯽﻠﯿﺼﺤﺗ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﻊﻄﻘﻣ\nﯽﻠﯿﺼﺤﺗ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﯽﻠﻣ ﺪﮐ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      },
+      {
+        "table_id": 2,
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            16.95593786239624,
+            101.37949676513672,
+            825.3440348307291,
+            113.50606994628906
+          ],
+          "section": null
+        },
+        "cells": [
+          {
+            "text": "ﺖﻳﺮﻳﺪﻣ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ﺪﺷرا ﻲﺳﺎﻨﺷرﺎﮐ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "0010104623",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "رﻮﭘ ﻲﻧﺎﻀﻣر يﺪﮫﻣﺪﻤﺤﻣ",
+            "location": {
+              "file_name": "doc_06.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 2,
+              "row": 0,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      }
+    ],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "معرفی/تغییر در ترکیب اعضای هیئت‌مدیره شرکت پخش دارويي اکسير (پاکسير )",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "wkhtmltopdf 0.12.4",
+        "producer": "Qt 4.8.7",
+        "creationDate": "D:20260504112003+03'30'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "character_count": 359,
+      "block_count": 5,
+      "table_count": 2,
+      "empty_pages": [],
+      "ocr_applied": false,
+      "ocr_required": false,
+      "page_separator": "form_feed",
+      "original_extension": ".pdf",
+      "detected_format": "pdf",
+      "parser_name": "PDFParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_06.pdf",
+    "file_hash": "0d1b5505d72fb338faf1baa37ed53501404610b471c3ec5cdfc761d5a140a8cc",
+    "detected_format": "pdf",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "dfb47e83d5f6cebbc629483e9b59493b7f7d521f960880bcea50fa23e90e0dbb",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 45,
+          "end_offset": 53,
+          "bbox": [
+            473.0531311035156,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "203a1ab0d1237baf349b5bd2088141898793bd47555197d06292ceca6b191d99",
+        "text": "1403/10/22",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 100,
+          "end_offset": 110,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "865e54f026ae6011bbc5d08ba1a6685080b85dd2efbd621f9c5dda99d50e2ad2",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 8,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "e5a31f8c52ce1e8994efd3c22ff67c5aea9da22a3284e56e078be775fda899e3",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 67,
+          "end_offset": 75,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "b39c228dacbeedcd97eb7d14c4f1114899ad023c0aca8c92908052757287b9a3",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 145,
+          "end_offset": 153,
+          "bbox": [
+            447.2391357421875,
+            53.57386779785156,
+            826.9130859375,
+            76.98655700683594
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "8283b34bc4ef1d37f637b4b8fe4797251556555f4246b79114a250a567e79fcb",
+        "text": "ﻣﺪﯾﺮﻋﺎﻣﻞ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 8,
+          "bbox": [
+            109.85628509521484,
+            80.58850860595703,
+            742.8933715820312,
+            96.19696807861328
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "130f94b0f449e2933f44f76375c30911a0b34b6248a02b542fdca128725b3809",
+        "text": "0010104623",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 2,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ﯽﻠﻣ ﺪﮐ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 2,
+          "reading_order": "visual_rtl"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "b4af8ab314af06d666cf8ffe3ad1ff1deda9a6c820a8308bf913106c46995a41",
+        "text": "رﻮﭘ ﻲﻧﺎﻀﻣر يﺪﮫﻣﺪﻤﺤﻣ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 3,
+          "start_offset": 0,
+          "end_offset": 19,
+          "bbox": null,
+          "section": null
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 3,
+          "reading_order": "visual_rtl"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "f1fe05fbf92724cda1666de0d68391bfd21f29f06685e8af395436aa12270f02",
+        "text": "اﮐﺴﯿﺮ داروﻳﻲ ﭘﺨﺶ ﺷﺮﮐﺖ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 23,
+          "end_offset": 44,
+          "bbox": [
+            473.0531311035156,
+            37.96540832519531,
+            826.8668823242188,
+            45.76963806152344
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "pdf_company_header",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "a5f926ca3f96c39431a1ac6fc0432ed83408ff849c271f64aa83683e74a214e8",
+        "source_entity_id": "b4af8ab314af06d666cf8ffe3ad1ff1deda9a6c820a8308bf913106c46995a41",
+        "target_entity_id": "130f94b0f449e2933f44f76375c30911a0b34b6248a02b542fdca128725b3809",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0010104623",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 2,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": null
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_06.pdf",
+            "page": 1,
+            "paragraph": null,
+            "table": 2,
+            "row": 0,
+            "column": 3,
+            "start_offset": 0,
+            "end_offset": 19,
+            "bbox": null,
+            "section": null
+          },
+          "identifier_location": {
+            "file_name": "doc_06.pdf",
+            "page": 1,
+            "paragraph": null,
+            "table": 2,
+            "row": 0,
+            "column": 2,
+            "start_offset": 0,
+            "end_offset": 10,
+            "bbox": null,
+            "section": null
+          }
+        }
+      },
+      {
+        "relationship_id": "1c883cdfdaddaa111dc44663b8fbbc8bd2d565bbffcf528897d6e69f43d14940",
+        "source_entity_id": "b4af8ab314af06d666cf8ffe3ad1ff1deda9a6c820a8308bf913106c46995a41",
+        "target_entity_id": "f1fe05fbf92724cda1666de0d68391bfd21f29f06685e8af395436aa12270f02",
+        "relationship_type": "holds_position",
+        "evidence_text": "رﻮﭘ ﻲﻧﺎﻀﻣر يﺪﮫﻣﺪﻤﺤﻣ",
+        "location": {
+          "file_name": "doc_06.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 2,
+          "row": 0,
+          "column": 3,
+          "start_offset": 0,
+          "end_offset": 19,
+          "bbox": null,
+          "section": null
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "203a1ab0d1237baf349b5bd2088141898793bd47555197d06292ceca6b191d99",
+        "metadata": {
+          "method": "ceo_table_header",
+          "header_evidence": "ﻞﻣﺎﻋﺮﯾﺪﻣ مﺎﻧ",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 3
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 9,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": true,
+      "relationship_count": 2
+    }
+  }
+}

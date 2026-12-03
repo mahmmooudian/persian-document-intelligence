@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "document_count": 20,
+  "status_counts": {
+    "success": 19,
+    "partial": 1
+  },
+  "total_entities": 359,
+  "entity_counts": {
+    "amount": 11,
+    "percentage": 35,
+    "role": 66,
+    "date": 68,
+    "share_count": 10,
+    "organisation": 72,
+    "national_id": 31,
+    "registration_number": 12,
+    "national_code": 27,
+    "person": 27
+  },
+  "total_relationships": 114,
+  "relationship_counts": {
+    "has_national_id": 31,
+    "has_national_code": 27,
+    "holds_position": 31,
+    "represents": 20,
+    "audits": 5
+  },
+  "documents": [
+    {
+      "file_name": "doc_01.docx",
+      "file_hash": "e7157fa38ddc3214987b5d77376f7021d19443fdc8df4df03af3d5183e4fa6ff",
+      "status": "success",
+      "entity_count": 18,
+      "relationship_count": 0,
+      "raw_file": "doc_01.docx.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_02.txt",
+      "file_hash": "553842a4aa690c70f7c0f3ea7b9f2e448d0f2c79390acf1fbe47528b4499ae74",
+      "status": "success",
+      "entity_count": 30,
+      "relationship_count": 13,
+      "raw_file": "doc_02.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_03.xls",
+      "file_hash": "c931dd292d6e19269a29e82807f3074b429bb2409381ed8b0d8b8369ba3b3354",
+      "status": "success",
+      "entity_count": 39,
+      "relationship_count": 0,
+      "raw_file": "doc_03.xls.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_04.pdf",
+      "file_hash": "7bb51e73fa2d9919418c64fabc426b7e1de3714d4b88241064acbd7ee66b7f3b",
+      "status": "success",
+      "entity_count": 4,
+      "relationship_count": 0,
+      "raw_file": "doc_04.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_05.txt",
+      "file_hash": "b6b592650d1f17164a8a99f1006145c174d99bf30a004458149b1983e687ecfd",
+      "status": "success",
+      "entity_count": 18,
+      "relationship_count": 9,
+      "raw_file": "doc_05.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_06.pdf",
+      "file_hash": "0d1b5505d72fb338faf1baa37ed53501404610b471c3ec5cdfc761d5a140a8cc",
+      "status": "success",
+      "entity_count": 9,
+      "relationship_count": 2,
+      "raw_file": "doc_06.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_07.txt",
+      "file_hash": "caed24b12f870aa44b47af21ae6011e12c5e842f6c6295d540ddac35053409d8",
+      "status": "success",
+      "entity_count": 16,
+      "relationship_count": 5,
+      "raw_file": "doc_07.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_08.pdf",
+      "file_hash": "89df862a4823b8a71c06e3c14b2d048666db85d18bfebabd04860bfcda708a12",
+      "status": "partial",
+      "entity_count": 0,
+      "relationship_count": 0,
+      "raw_file": "doc_08.pdf.json",
+      "warnings": [
+        "Page 1 has no extractable text. OCR may be required.",
+        "No usable document text was extracted."
+      ],
+      "errors": []
+    },
+    {
+      "file_name": "doc_09.pdf",
+      "file_hash": "c634a34aedaa17120ad05472d6a24c0a33b8bd569859a1e9eadad87e10461151",
+      "status": "success",
+      "entity_count": 34,
+      "relationship_count": 28,
+      "raw_file": "doc_09.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_10.txt",
+      "file_hash": "ea2b95a2caf862b327fb57f0e00342c504bf6c70c889d6fd73c8d9ea75917447",
+      "status": "success",
+      "entity_count": 14,
+      "relationship_count": 5,
+      "raw_file": "doc_10.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_11.txt",
+      "file_hash": "89a00116e48584a76898cc485c0667c9d8b99f0d797f51955469344acd3e50f3",
+      "status": "success",
+      "entity_count": 13,
+      "relationship_count": 2,
+      "raw_file": "doc_11.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_12.pdf",
+      "file_hash": "017e9897d8b202561f219dc5ad6f5e7688c94a0a52d125d8e090eec0f9e91fdc",
+      "status": "success",
+      "entity_count": 4,
+      "relationship_count": 0,
+      "raw_file": "doc_12.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_13.pdf",
+      "file_hash": "66402f9f3fab80859e6f92fa81b88a9cd4e2fef40216962ae5a132f3717a84ae",
+      "status": "success",
+      "entity_count": 7,
+      "relationship_count": 0,
+      "raw_file": "doc_13.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_14.pdf",
+      "file_hash": "4bc90a4715c7a2f6e1db5b3021737f59419d68ee5bb1096b8d711b7287e9b36c",
+      "status": "success",
+      "entity_count": 15,
+      "relationship_count": 4,
+      "raw_file": "doc_14.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_15.pdf",
+      "file_hash": "9559ab4b5f53cf914a44bf019d46adc7cd76aca9b931d640e7f99b38af8bfdfb",
+      "status": "success",
+      "entity_count": 34,
+      "relationship_count": 0,
+      "raw_file": "doc_15.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_16.pdf",
+      "file_hash": "5b9e0ea09d43ea8eb2c9c5ef5e5e38c05d737366c56a7fdf52e2b1960bc2efdb",
+      "status": "success",
+      "entity_count": 9,
+      "relationship_count": 2,
+      "raw_file": "doc_16.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_17.pdf",
+      "file_hash": "e554a6c98b844c9d3fe1ef49ff3425738886e461bfcb4b04458613f7265c68cf",
+      "status": "success",
+      "entity_count": 7,
+      "relationship_count": 0,
+      "raw_file": "doc_17.pdf.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_18.txt",
+      "file_hash": "9405c178bccbac9155e7cbb96da3b8336496563a939ad9c2fce1fb43e2bec60f",
+      "status": "success",
+      "entity_count": 16,
+      "relationship_count": 5,
+      "raw_file": "doc_18.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_19.txt",
+      "file_hash": "87d755b50ba0614a8cbd375add939db17af0778d255bc352bc15f18b315c0626",
+      "status": "success",
+      "entity_count": 37,
+      "relationship_count": 17,
+      "raw_file": "doc_19.txt.json",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "file_name": "doc_20.txt",
+      "file_hash": "a719e37dff978c12edb55fdf4cf629007a757b801fba4128ad70d0f0b86076cc",
+      "status": "success",
+      "entity_count": 35,
+      "relationship_count": 22,
+      "raw_file": "doc_20.txt.json",
+      "warnings": [],
+      "errors": []
+    }
+  ]
+}

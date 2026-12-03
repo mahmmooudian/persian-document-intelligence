@@ -1,0 +1,626 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_07.txt",
+  "file_hash": "caed24b12f870aa44b47af21ae6011e12c5e842f6c6295d540ddac35053409d8",
+  "parsed_document": {
+    "file_name": "doc_07.txt",
+    "file_path": "corpus\\doc_07.txt",
+    "detected_format": "txt",
+    "file_hash": "caed24b12f870aa44b47af21ae6011e12c5e842f6c6295d540ddac35053409d8",
+    "file_size": 1166,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت كارگزاری بورس آثل شركت سهامی خاص به شماره ثبت 111128 و شناسه ملی 10101548510\r\n\r\nبه استناد صورتجلسه مجمع عمومي عادي ساليانه مورخ 23/10/1394 و مجوز شماره 7441,121 مورخ 25/11/94 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: روزنامه كثيرالانتشار دنياي اقتصاد جهت درج آگهي هاي شركت تعيين شد.ترازنامه و حساب سود و زيان سال مالي منتهي به 31/6/94 به تصويب رسيد. موسسه حسابرسي آرمان راه برد به شناسه ملي 10100643383 به عنوان بازرس اصلي و موسسه حسابرسي و خدمات مديريت آرمان نوين رسيدگي به شناسه ملي 10103013428 به عنوان بازرس علي البدل براي مدت يك سال مالي انتخاب گرديدند. پ950124798942412  اداره ثبت شركت ها و موسسات غيرتجاري\r\n\r\nروزنامه رسمی شماره 20717 تهران — تاریخ انتشار 1395/02/04\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت كارگزاری بورس آثل شركت سهامی خاص به شماره ثبت 111128 و شناسه ملی 10101548510\r\n",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 96,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "به استناد صورتجلسه مجمع عمومي عادي ساليانه مورخ 23/10/1394 و مجوز شماره 7441,121 مورخ 25/11/94 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: روزنامه كثيرالانتشار دنياي اقتصاد جهت درج آگهي هاي شركت تعيين شد.ترازنامه و حساب سود و زيان سال مالي منتهي به 31/6/94 به تصويب رسيد. موسسه حسابرسي آرمان راه برد به شناسه ملي 10100643383 به عنوان بازرس اصلي و موسسه حسابرسي و خدمات مديريت آرمان نوين رسيدگي به شناسه ملي 10103013428 به عنوان بازرس علي البدل براي مدت يك سال مالي انتخاب گرديدند. پ950124798942412  اداره ثبت شركت ها و موسسات غيرتجاري\r\n",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 98,
+          "end_offset": 639,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 20717 تهران — تاریخ انتشار 1395/02/04\r\n",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 641,
+          "end_offset": 699,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 699,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_07.txt",
+    "file_hash": "caed24b12f870aa44b47af21ae6011e12c5e842f6c6295d540ddac35053409d8",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "dc64266dd718d3fd66e19ece0c28c0a160158035b5a89adc8d6ebe2540436833",
+        "text": "10101548510",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 83,
+          "end_offset": 94,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "f2f7d6c29a7ee07f4d3c05ea7781d7179e8eee241b620b985293db71bd2b1314",
+        "text": "111128",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 64,
+          "end_offset": 70,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "3fee459691fa85409c503dda1b36abc8de7476dcb9892af5b4d120dc972e0880",
+        "text": "23/10/1394",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 146,
+          "end_offset": 156,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "eaa236f3ecbd38cb612e9f4b3b424049ccb54ef8855a8f90e0337a41f25c90e2",
+        "text": "25/11/94",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 184,
+          "end_offset": 192,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "e0898b7024e1d9ee67bb51e0f0e4c9d329274f1f3eb1f66b7ca05f4c15f1303d",
+        "text": "31/6/94",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 352,
+          "end_offset": 359,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "e2ad9fcfa369464f789caf59103ca979c701374dad80041d5b52eb9d2421b68a",
+        "text": "10100643383",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 416,
+          "end_offset": 427,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "a8437091387c9416ff5091f056484025fbcb501bb84388960dc7f3717ce3f11d",
+        "text": "10103013428",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 510,
+          "end_offset": 521,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "e5ee15f8acd67c80f0f9c77c12e06a1a06bd5188ab821237064146b9fdab0bbf",
+        "text": "بازرس اصلي",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 437,
+          "end_offset": 447,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "c44600460cad2cd50da32e4a67dc1e3b8438c4914fb46c3d442b996d73a5756f",
+        "text": "بازرس علي البدل",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 531,
+          "end_offset": 546,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "adfd3c276d032b3b6ffd6b2d26361a4dd7f5d3af9ab42a56f1dec41b9d6afb7d",
+        "text": "1395/02/04",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 687,
+          "end_offset": 697,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "e8d15e1ffb8ddbfbea590d42e3081f8689aae85ac5031e2dd5b00414978e1b1f",
+        "text": "كارگزاری بورس آثل",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 18,
+          "end_offset": 35,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "542ba719486a6b4765ed9e96bf71c237b3e5190b2466430bd9b62b26e2bad6f8",
+        "text": "موسسه حسابرسي آرمان راه برد",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 375,
+          "end_offset": 402,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "auditor_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "8affbcc7a6006cc849c131524b7cf68f869714a273ac264236a295124b34af51",
+        "text": "موسسه حسابرسي و خدمات مديريت آرمان نوين رسيدگي",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 450,
+          "end_offset": 496,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "auditor_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "7bbb56889775c2758519b8c0ffa6845a3e5a874ea571834daf7ced767950df45",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 193,
+          "end_offset": 219,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "2531ac45a7e70444099ff345fc5e78e41b5f9ae91bf13da11d0add0dd45b7236",
+        "text": "اداره ثبت شركت ها و موسسات غيرتجاري",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 602,
+          "end_offset": 637,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "registrar_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "1ad429e7ca0395cb0aa3757f16d72cb4c7553942d5493fd1c06f71bd31b28a10",
+        "text": "دنياي اقتصاد",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 263,
+          "end_offset": 275,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "refined_newspaper_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "511783a7251a2a96c9bb7205770551708e11d4a932cd7042bfb16ff075934a31",
+        "source_entity_id": "e8d15e1ffb8ddbfbea590d42e3081f8689aae85ac5031e2dd5b00414978e1b1f",
+        "target_entity_id": "dc64266dd718d3fd66e19ece0c28c0a160158035b5a89adc8d6ebe2540436833",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10101548510",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 83,
+          "end_offset": 94,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 18,
+            "end_offset": 35,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 83,
+            "end_offset": 94,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "961fb099333c69e2f8c7e85fe59376a500488e6db96e6fb6b862231250f374d3",
+        "source_entity_id": "542ba719486a6b4765ed9e96bf71c237b3e5190b2466430bd9b62b26e2bad6f8",
+        "target_entity_id": "e2ad9fcfa369464f789caf59103ca979c701374dad80041d5b52eb9d2421b68a",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10100643383",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 416,
+          "end_offset": 427,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 375,
+            "end_offset": 402,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 416,
+            "end_offset": 427,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "61b9ec94b3cbdeab439627d2a02585a8c258cc28e2bf57eb9cd3a556563c0baf",
+        "source_entity_id": "8affbcc7a6006cc849c131524b7cf68f869714a273ac264236a295124b34af51",
+        "target_entity_id": "a8437091387c9416ff5091f056484025fbcb501bb84388960dc7f3717ce3f11d",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10103013428",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 510,
+          "end_offset": 521,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 450,
+            "end_offset": 496,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_07.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 510,
+            "end_offset": 521,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "07f194c1345ce59c81499f9f3f1d3e47f41586e82ba579e93bd29dcfa6ccecd2",
+        "source_entity_id": "542ba719486a6b4765ed9e96bf71c237b3e5190b2466430bd9b62b26e2bad6f8",
+        "target_entity_id": "e8d15e1ffb8ddbfbea590d42e3081f8689aae85ac5031e2dd5b00414978e1b1f",
+        "relationship_type": "audits",
+        "evidence_text": "موسسه حسابرسي آرمان راه برد به شناسه ملي 10100643383 به عنوان بازرس اصلي",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 375,
+          "end_offset": 447,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس اصلی",
+        "date_entity_id": "3fee459691fa85409c503dda1b36abc8de7476dcb9892af5b4d120dc972e0880",
+        "metadata": {
+          "method": "auditor_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "1112e8056fc7376a449e204c2649241356592ec0c96ff05adc36ee33f8a65c47",
+        "source_entity_id": "8affbcc7a6006cc849c131524b7cf68f869714a273ac264236a295124b34af51",
+        "target_entity_id": "e8d15e1ffb8ddbfbea590d42e3081f8689aae85ac5031e2dd5b00414978e1b1f",
+        "relationship_type": "audits",
+        "evidence_text": "موسسه حسابرسي و خدمات مديريت آرمان نوين رسيدگي به شناسه ملي 10103013428 به عنوان بازرس علي البدل",
+        "location": {
+          "file_name": "doc_07.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 450,
+          "end_offset": 546,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس علی البدل",
+        "date_entity_id": "3fee459691fa85409c503dda1b36abc8de7476dcb9892af5b4d120dc972e0880",
+        "metadata": {
+          "method": "auditor_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 16,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 5
+    }
+  }
+}

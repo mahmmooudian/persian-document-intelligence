@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_17.pdf",
+  "file_hash": "e554a6c98b844c9d3fe1ef49ff3425738886e461bfcb4b04458613f7265c68cf",
+  "parsed_document": {
+    "file_name": "doc_17.pdf",
+    "file_path": "corpus\\doc_17.pdf",
+    "detected_format": "pdf",
+    "file_hash": "e554a6c98b844c9d3fe1ef49ff3425738886e461bfcb4b04458613f7265c68cf",
+    "file_size": 20632,
+    "page_count": 1,
+    "raw_text": "(ﮐﺎردان ﺳﺮﻣﺎﻳﻪ ﺗﺎﻣﯿﻦ)ﺗﮑﺎردان: ﻧﻤﺎد - ﮐﺎردان ﺳﺮﻣﺎﻳﻪ ﺗﺄﻣﯿﻦ ﺷﺮﮐﺖ ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﺛﺒﺖ آﮔﮫﯽ\n ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﺛﺒﺖ آﮔﮫﯽ: ﻣﻮﺿﻮع\n ،رﯾﺎل ﻣﯿﻠﯿﻮن 5000000 ﻣﺒﻠﻎ اﻧﺒﺎﺷﺘﻪ ﺳﻮد ﻣﺤﻞ از ) رﯾﺎل ﻣﯿﻠﯿﻮن30,000,000  ﻣﺒﻠﻎ\nﺑﻪ رﯾﺎل ﻣﯿﻠﯿﻮن 25,000,000 ﻣﺒﻠﻎ از ﺷﺮﮐﺖ ﺳﺮﻣﺎﯾﮥ اﻓﺰاﯾﺶ1403/09/19   ﻣﻮرخ اﻟﻌﺎده ﻓﻮق ﻋﻤﻮﻣﯽ ﻣﺠﻤﻊ ﺗﺼﻤﯿﻤﺎت اﺳﺎس ﺑﺮ  1403/08/26 ﻣﻮرخ DPM-IOP-03A-109 ﻣﺠﻮز ﺷﻤﺎره ﺑﻪ ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﻣﺠﻮز ﺑﻪ ﻋﻨﺎﯾﺖ ﺑﺎ\nاﺳﺖ. رﺳﯿﺪه ﺛﺒﺖ ﺑﻪ ھﺎ ﺷﺮﮐﺖ ﺛﺒﺖ ﻣﺮﺟﻊ در 1403/11/01 ﺗﺎرﯾﺦ در در ( رﯾﺎل ﻣﯿﻠﯿﻮن ﻣﺒﻠﻎ ﻓﻌﻠﯽ ﺳﮫﺎﻣﺪاران از ﺗﻘﺪم ﺣﻖ ﺳﻠﺐ ﺑﺎ ﻧﻘﺪی آورده از و رﯾﺎل ﻣﯿﻠﯿﻮن\n \n",
+    "text_blocks": [
+      {
+        "text": "(ﮐﺎردان ﺳﺮﻣﺎﻳﻪ ﺗﺎﻣﯿﻦ)ﺗﮑﺎردان: ﻧﻤﺎد - ﮐﺎردان ﺳﺮﻣﺎﻳﻪ ﺗﺄﻣﯿﻦ ﺷﺮﮐﺖ ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﺛﺒﺖ آﮔﮫﯽ\n",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            542.0905151367188,
+            34.963783264160156,
+            829.8120727539062,
+            42.76801300048828
+          ],
+          "section": "block_0"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": " ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﺛﺒﺖ آﮔﮫﯽ: ﻣﻮﺿﻮع\n",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            716.1848754882812,
+            59.577117919921875,
+            825.06591796875,
+            67.38134765625
+          ],
+          "section": "block_1"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": " ،رﯾﺎل ﻣﯿﻠﯿﻮن 5000000 ﻣﺒﻠﻎ اﻧﺒﺎﺷﺘﻪ ﺳﻮد ﻣﺤﻞ از ) رﯾﺎل ﻣﯿﻠﯿﻮن30,000,000  ﻣﺒﻠﻎ\nﺑﻪ رﯾﺎل ﻣﯿﻠﯿﻮن 25,000,000 ﻣﺒﻠﻎ از ﺷﺮﮐﺖ ﺳﺮﻣﺎﯾﮥ اﻓﺰاﯾﺶ1403/09/19   ﻣﻮرخ اﻟﻌﺎده ﻓﻮق ﻋﻤﻮﻣﯽ ﻣﺠﻤﻊ ﺗﺼﻤﯿﻤﺎت اﺳﺎس ﺑﺮ  1403/08/26 ﻣﻮرخ DPM-IOP-03A-109 ﻣﺠﻮز ﺷﻤﺎره ﺑﻪ ﺳﺮﻣﺎﯾﻪ اﻓﺰاﯾﺶ ﻣﺠﻮز ﺑﻪ ﻋﻨﺎﯾﺖ ﺑﺎ\n",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "اﺳﺖ. رﺳﯿﺪه ﺛﺒﺖ ﺑﻪ ھﺎ ﺷﺮﮐﺖ ﺛﺒﺖ ﻣﺮﺟﻊ در 1403/11/01 ﺗﺎرﯾﺦ در در ( رﯾﺎل ﻣﯿﻠﯿﻮن ﻣﺒﻠﻎ ﻓﻌﻠﯽ ﺳﮫﺎﻣﺪاران از ﺗﻘﺪم ﺣﻖ ﺳﻠﺐ ﺑﺎ ﻧﻘﺪی آورده از و رﯾﺎل ﻣﯿﻠﯿﻮن\n",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            413.0205993652344,
+            85.39111328125,
+            825.1121215820312,
+            93.19534301757812
+          ],
+          "section": "block_3"
+        },
+        "block_type": "pdf_text"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "آگهی ثبت افزایش سرمایه شرکت تأمين سرمايه کاردان (تامين سرمايه کاردان )",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "wkhtmltopdf 0.12.4",
+        "producer": "Qt 4.8.7",
+        "creationDate": "D:20250120154659+03'30'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "character_count": 521,
+      "block_count": 4,
+      "table_count": 0,
+      "empty_pages": [],
+      "ocr_applied": false,
+      "ocr_required": false,
+      "page_separator": "form_feed",
+      "original_extension": ".pdf",
+      "detected_format": "pdf",
+      "parser_name": "PDFParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_17.pdf",
+    "file_hash": "e554a6c98b844c9d3fe1ef49ff3425738886e461bfcb4b04458613f7265c68cf",
+    "detected_format": "pdf",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "4d81d77e64273ad50fa28393622997e7508c496f2c2d0f9ebb05a6b0963cdd36",
+        "text": "1403/09/19",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 128,
+          "end_offset": 138,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "2af18fe90dcf2c50c415d54ad11842011557a97584d52e2b94d9c734bd4b67ad",
+        "text": "1403/08/26",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 185,
+          "end_offset": 195,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "b2d5513c6f374c0cea1a4682fd2d5a3f26f89fe9bf58e50f45ace887daf18a0f",
+        "text": "1403/11/01",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 38,
+          "end_offset": 48,
+          "bbox": [
+            413.0205993652344,
+            85.39111328125,
+            825.1121215820312,
+            93.19534301757812
+          ],
+          "section": "block_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "3eaf3936e9673cb799f2f92b6135c168d72950461c5b9b8fc2e3e60b5e742b87",
+        "text": "رﯾﺎل ﻣﯿﻠﯿﻮن 5000000",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 2,
+          "end_offset": 21,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "pdf_reversed_amount",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "72b657bb37a93d7b3d7e7a2846000f9222cad46326e831e6f79f43a4f9ad6f1d",
+        "text": "رﯾﺎل ﻣﯿﻠﯿﻮن30,000,000",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 48,
+          "end_offset": 69,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "pdf_reversed_amount",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "d697f12d73525c76034605a5167da766154fc32d9517d37e0cd7ad9f23cdbcc2",
+        "text": "رﯾﺎل ﻣﯿﻠﯿﻮن 25,000,000",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 79,
+          "end_offset": 101,
+          "bbox": [
+            36.016265869140625,
+            77.58688354492188,
+            825.4381103515625,
+            85.39111328125
+          ],
+          "section": "block_2"
+        },
+        "extraction_method": "pdf_reversed_amount",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "bf1479b5cab92a1e3a852726da5a03e5aded12be156a442b25166e33508f10fb",
+        "text": "ﮐﺎردان ﺳﺮﻣﺎﻳﻪ ﺗﺄﻣﯿﻦ ﺷﺮﮐﺖ",
+        "location": {
+          "file_name": "doc_17.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 37,
+          "end_offset": 61,
+          "bbox": [
+            542.0905151367188,
+            34.963783264160156,
+            829.8120727539062,
+            42.76801300048828
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "pdf_company_header",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 7,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 0
+    }
+  }
+}

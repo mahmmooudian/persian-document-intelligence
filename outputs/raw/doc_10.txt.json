@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_10.txt",
+  "file_hash": "ea2b95a2caf862b327fb57f0e00342c504bf6c70c889d6fd73c8d9ea75917447",
+  "parsed_document": {
+    "file_name": "doc_10.txt",
+    "file_path": "corpus\\doc_10.txt",
+    "detected_format": "txt",
+    "file_hash": "ea2b95a2caf862b327fb57f0e00342c504bf6c70c889d6fd73c8d9ea75917447",
+    "file_size": 930,
+    "page_count": null,
+    "raw_text": "آگهي تغييرات شركت كارگزاري بورس اثل شركت سهامي خاص شماره ثبت 111128 شناسه ملي 10101548510\r\n\r\nباستناد صورت جلسه مجمع عمومي عادي ساليانه مورخ 28/10/92 تصميمات ذيل اتخاذ شد: ترازنامه و حساب سود و زيان سال مالي منتهي به 31/6/92 تصويب شد. موسسه حسابرسي هشيار مميز ش م 10100439645 بازرس اصلي و آقاي مظفر شفيعي ك م 1260776471 بعنوان بازرس علي البدل شركت براي مدت يك سال مالي انتخاب گرديدند. روزنامه كثيرالانتشار اطلاعات جهت درج آگهي هاي شركت تعيين شد. پ1852491           اداره ثبت شركتها و موسسات غيرتجاري\r\n\r\nروزنامه رسمی شماره 20207 تهران — تاریخ انتشار 1393/04/31\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهي تغييرات شركت كارگزاري بورس اثل شركت سهامي خاص شماره ثبت 111128 شناسه ملي 10101548510\r\n",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 91,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "باستناد صورت جلسه مجمع عمومي عادي ساليانه مورخ 28/10/92 تصميمات ذيل اتخاذ شد: ترازنامه و حساب سود و زيان سال مالي منتهي به 31/6/92 تصويب شد. موسسه حسابرسي هشيار مميز ش م 10100439645 بازرس اصلي و آقاي مظفر شفيعي ك م 1260776471 بعنوان بازرس علي البدل شركت براي مدت يك سال مالي انتخاب گرديدند. روزنامه كثيرالانتشار اطلاعات جهت درج آگهي هاي شركت تعيين شد. پ1852491           اداره ثبت شركتها و موسسات غيرتجاري\r\n",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 93,
+          "end_offset": 500,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 20207 تهران — تاریخ انتشار 1393/04/31\r\n",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 502,
+          "end_offset": 560,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 560,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_10.txt",
+    "file_hash": "ea2b95a2caf862b327fb57f0e00342c504bf6c70c889d6fd73c8d9ea75917447",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "dc22628088b943f2b962e1f762db28543a2348461be8bc367c25b7619643e715",
+        "text": "10101548510",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 78,
+          "end_offset": 89,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "6df0db2a8e742e8b3af0d387282c4565d186c69a8d7f93ceb0b9b6d09834a8b3",
+        "text": "111128",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 61,
+          "end_offset": 67,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "66b740bfaba42ca22953780ecfa378009059f56c14fc8455aca52ad78055bec3",
+        "text": "28/10/92",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 140,
+          "end_offset": 148,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "862dbbe97edddad9c51ad3a4f5be9284c5f671c1e0ea96e72885f4a83f6a79ee",
+        "text": "31/6/92",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 216,
+          "end_offset": 223,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "7b157949b09220c53d512386b5a7d577d20500777b333dbc2fc377574b81d56a",
+        "text": "10100439645",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 263,
+          "end_offset": 274,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "4694b9c848f467168258631258ec633a0cd6aa4e91e8a0921d5e69e68306874c",
+        "text": "1260776471",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 308,
+          "end_offset": 318,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "3ff3596d72c6e6e9149c7ff4498327c13bc70b9edaa9ade4ac45531bab597c60",
+        "text": "بازرس اصلي",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 275,
+          "end_offset": 285,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "bec19dca8ab5f1c284278cc74d4e3369b9edf4de7ebffa371a6c273791eb4d19",
+        "text": "بازرس علي البدل",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 326,
+          "end_offset": 341,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "e3997e66dd431609b495e006130475388c5fa2247dc9a8aae940548a3ea1694e",
+        "text": "1393/04/31",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 548,
+          "end_offset": 558,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "0d2fc5885ec6bcdacdbbdac780bd8fb4eef5723a522154a52398b3b265b26be3",
+        "text": "كارگزاري بورس اثل",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 18,
+          "end_offset": 35,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "e04784e88c0692d18b4af4249e8e71069722f6c96b8c49dfb4c62e0a9086c0d6",
+        "text": "مظفر شفيعي",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 293,
+          "end_offset": 303,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "6b9f8c1c5c2f55b624e92177af8ea9e5f28a1715b3a28acdb994bf6de6440a4c",
+        "text": "موسسه حسابرسي هشيار مميز",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 234,
+          "end_offset": 258,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "auditor_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "ca0d3665fd2f3e95e73291fc3fb7ee21e50cde0d82da2458f5ddc7396d043808",
+        "text": "اداره ثبت شركتها و موسسات غيرتجاري",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 464,
+          "end_offset": 498,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "registrar_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "8c9e28cde776ead4132855477db381c8438c8f0bdb7322b2ca944ffd06db1509",
+        "text": "اطلاعات",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 405,
+          "end_offset": 412,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "refined_newspaper_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "1b17eaf7606fe0dbd4a7a252f6d17224c44a7ff4552a3135d0377dfbbc030a61",
+        "source_entity_id": "0d2fc5885ec6bcdacdbbdac780bd8fb4eef5723a522154a52398b3b265b26be3",
+        "target_entity_id": "dc22628088b943f2b962e1f762db28543a2348461be8bc367c25b7619643e715",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10101548510",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 78,
+          "end_offset": 89,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 18,
+            "end_offset": 35,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 78,
+            "end_offset": 89,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "b1b5b52745ba82bdab0b85eb3399cf7c942992753d2b66ded9b2107b4ae37898",
+        "source_entity_id": "6b9f8c1c5c2f55b624e92177af8ea9e5f28a1715b3a28acdb994bf6de6440a4c",
+        "target_entity_id": "7b157949b09220c53d512386b5a7d577d20500777b333dbc2fc377574b81d56a",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10100439645",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 263,
+          "end_offset": 274,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 234,
+            "end_offset": 258,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 263,
+            "end_offset": 274,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "ddb87b52477124e1891755726b3f7ce58763696045d7ab0842bc415438ede09e",
+        "source_entity_id": "e04784e88c0692d18b4af4249e8e71069722f6c96b8c49dfb4c62e0a9086c0d6",
+        "target_entity_id": "4694b9c848f467168258631258ec633a0cd6aa4e91e8a0921d5e69e68306874c",
+        "relationship_type": "has_national_code",
+        "evidence_text": "1260776471",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 308,
+          "end_offset": 318,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 293,
+            "end_offset": 303,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_10.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 308,
+            "end_offset": 318,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "e7cbd63dbc75ffb66ed2502d20fb797bbd7d061838153a55d406ee2efc9827a9",
+        "source_entity_id": "e04784e88c0692d18b4af4249e8e71069722f6c96b8c49dfb4c62e0a9086c0d6",
+        "target_entity_id": "0d2fc5885ec6bcdacdbbdac780bd8fb4eef5723a522154a52398b3b265b26be3",
+        "relationship_type": "holds_position",
+        "evidence_text": "مظفر شفيعي ك م 1260776471 بعنوان بازرس علي البدل شركت براي مدت يك سال مالي ",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 293,
+          "end_offset": 368,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس علی البدل",
+        "date_entity_id": "66b740bfaba42ca22953780ecfa378009059f56c14fc8455aca52ad78055bec3",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "aa4f6453793d6acbbbfdb732d4fe204ac7f27b443024299eea093f886fa35525",
+        "source_entity_id": "6b9f8c1c5c2f55b624e92177af8ea9e5f28a1715b3a28acdb994bf6de6440a4c",
+        "target_entity_id": "0d2fc5885ec6bcdacdbbdac780bd8fb4eef5723a522154a52398b3b265b26be3",
+        "relationship_type": "audits",
+        "evidence_text": "موسسه حسابرسي هشيار مميز ش م 10100439645 بازرس اصلي",
+        "location": {
+          "file_name": "doc_10.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 234,
+          "end_offset": 285,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "بازرس اصلی",
+        "date_entity_id": "66b740bfaba42ca22953780ecfa378009059f56c14fc8455aca52ad78055bec3",
+        "metadata": {
+          "method": "auditor_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 14,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 5
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "documents": 20,
+  "document_statuses": {
+    "success": 19,
+    "partial": 1
+  },
+  "raw_entities": 359,
+  "raw_relationships": 114,
+  "database": {
+    "database": "C:\\Users\\E H C\\Desktop\\persian-document-intelligence\\data-ai-engineer-assessment-main\\outputs\\structured\\intelligence.sqlite",
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "counts": {
+      "documents": 20,
+      "canonical_entities": 66,
+      "people": 24,
+      "organisations": 42,
+      "aliases": 73,
+      "raw_mentions": 359,
+      "raw_relationships": 114,
+      "relationships": 56,
+      "relationship_evidence": 56,
+      "resolution_warnings": 0
+    }
+  },
+  "multi_organisation_people": [
+    {
+      "person_id": "6c65e653d0cd68b2ce5271c74b0d89859c54566f079ffbb7880ac487e913a3f2",
+      "person_name": "منصور سلطانی",
+      "organisation_count": 4,
+      "organisations": "تأمین سرمایه کاردان,سرمایه گذاری آتیه اندیشان مس,شرکت پردازشگران سامان,شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+      "source_documents": "doc_19.txt,doc_20.txt"
+    },
+    {
+      "person_id": "b4793b4391874c44b7a6d1521cc8f5b01154cf32cb90fd5ff5fc35461743a18c",
+      "person_name": "کیومرث شریفی",
+      "organisation_count": 3,
+      "organisations": "تأمین سرمایه کاردان,سرمایه گذاری ایرانیان,شرکت مهندسین مشاور تجارت",
+      "source_documents": "doc_09.pdf,doc_19.txt"
+    },
+    {
+      "person_id": "92969c1c989efcd67828feedc27acb53efe5ff721ef7fa766343fc02ffb3d523",
+      "person_name": "آرمان اسدی",
+      "organisation_count": 2,
+      "organisations": "سرمایه گذاری آتیه اندیشان مس,شرکت خدمات بازرگانی یارانه مس",
+      "source_documents": "doc_20.txt"
+    },
+    {
+      "person_id": "f9e62f6619589f7d34966aebfa80fc809b16ee2ac519e6a09e8f8c13c1a46c3c",
+      "person_name": "احسان ترکمن",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,اعتبارسنجی حافظ سامان ایرانیان",
+      "source_documents": "doc_09.pdf"
+    },
+    {
+      "person_id": "d0d1a92d3f715b0bccaa4b3ea0295b6695489249730632b0e7639b76d55dd4ff",
+      "person_name": "امیر وفایی",
+      "organisation_count": 2,
+      "organisations": "کارگزاری توسعه معاملات کیان,گروه مالی گسترش سرمایه کیان",
+      "source_documents": "doc_02.txt"
+    },
+    {
+      "person_id": "0bd768ada6958fa837497975719ab76088607b26622a1d37d937e681fa2ce2ee",
+      "person_name": "بهرنگ اسدی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,سرمایه گذاری ایرانیان",
+      "source_documents": "doc_19.txt"
+    },
+    {
+      "person_id": "1acd0e562daf27fa28196d0a2c0f760959b958c23f65d6448e767fe36ee4e7ca",
+      "person_name": "حسین بهادری جهرمی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,سرمایه گذاری و ساختمانی تجارت",
+      "source_documents": "doc_09.pdf,doc_14.pdf"
+    },
+    {
+      "person_id": "9ecdc626b3ab7d60f3495a71e55f50c25623e1f73292aaa69b7caf9c5826bca6",
+      "person_name": "حمیدرضا لهراسبی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,توسعه سرمایه گذاری سامان",
+      "source_documents": "doc_09.pdf"
+    },
+    {
+      "person_id": "360c468c01753674748061177b951d6cd98d156bf8880bb2bcb9b81f2a2159ef",
+      "person_name": "سیدعلی اکرمی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,بانک تجارت",
+      "source_documents": "doc_09.pdf"
+    },
+    {
+      "person_id": "f09307df6d7af5f9406049d4701d7d8a1510f752ce2b037433d0f859ffbe67d0",
+      "person_name": "فرهاد زمانی",
+      "organisation_count": 2,
+      "organisations": "سرمایه گذاری آتیه اندیشان مس,شرکت سرمایه گذاری مس سرچشمه",
+      "source_documents": "doc_20.txt"
+    },
+    {
+      "person_id": "84bea418459c62c7771f5a8891cca03b216c117ee98421974ddaf1dccade0f32",
+      "person_name": "محمد جواد شیخ",
+      "organisation_count": 2,
+      "organisations": "سرمایه گذاری آتیه اندیشان مس,مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+      "source_documents": "doc_20.txt"
+    },
+    {
+      "person_id": "010cfeb4ac54946f53a08faa106e3d6650e9255eabcb7ee41b01cf68c8ac0c8b",
+      "person_name": "محمد رضا دم ثنا",
+      "organisation_count": 2,
+      "organisations": "کارگزاری توسعه معاملات کیان,گروه مالی کیان",
+      "source_documents": "doc_02.txt"
+    },
+    {
+      "person_id": "4fe6de47ec83c175900348f2007d3b03ccbeb2690771b647fbd6a17efa32bbe6",
+      "person_name": "محمدابراهیم آقابابائی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,زیر ساخت فناوری تجارت ایرانیان",
+      "source_documents": "doc_09.pdf"
+    },
+    {
+      "person_id": "c5e69e4f4354d10be8e5d9f20da0bc8460242a159d1194a3bd4bdcc95bad9430",
+      "person_name": "محمود خا قانی",
+      "organisation_count": 2,
+      "organisations": "سرمایه گذاری آتیه اندیشان مس,شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+      "source_documents": "doc_20.txt"
+    },
+    {
+      "person_id": "ab00b67e98c0830111ef0a69855a732db63dcf40f48a93f7ba65e2969ac086ac",
+      "person_name": "مریم ابراهیمی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,بانک تجارت",
+      "source_documents": "doc_19.txt"
+    },
+    {
+      "person_id": "c63fff0a9554abd8257ac565c0534f706aadb61329c37b75b8e036cf58dbd12d",
+      "person_name": "مهدی کرباسیان",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,بانک سامان",
+      "source_documents": "doc_09.pdf"
+    },
+    {
+      "person_id": "83be32c05be4d28b2740b5a3fe92cb054309d8241411a4a5d802e4540c92c8a3",
+      "person_name": "یوسف علی شریفی",
+      "organisation_count": 2,
+      "organisations": "تأمین سرمایه کاردان,اعتبارسنجی حافظ سامان ایرانیان",
+      "source_documents": "doc_19.txt"
+    }
+  ],
+  "multiple_board_positions": [
+    {
+      "person_name": "منصور سلطانی",
+      "company_count": 2,
+      "companies": "تأمین سرمایه کاردان,سرمایه گذاری آتیه اندیشان مس",
+      "source_documents": "doc_19.txt,doc_20.txt"
+    }
+  ],
+  "elapsed_seconds": 2.047
+}

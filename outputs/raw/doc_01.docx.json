@@ -1,0 +1,989 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_01.docx",
+  "file_hash": "e7157fa38ddc3214987b5d77376f7021d19443fdc8df4df03af3d5183e4fa6ff",
+  "parsed_document": {
+    "file_name": "doc_01.docx",
+    "file_path": "corpus\\doc_01.docx",
+    "detected_format": "docx",
+    "file_hash": "e7157fa38ddc3214987b5d77376f7021d19443fdc8df4df03af3d5183e4fa6ff",
+    "file_size": 41014,
+    "page_count": null,
+    "raw_text": "بسمه‌تعالی\nاطلاعیۀ صدور مجوز انتشار اوراق اجاره\nدر اجرای قانون بازار اوراق بهادار جمهوری اسلامی ایران (مصوب آذرماه 1384)، تقاضای انتشار مرحله اول اوراق اجاره شرکت واسط مالی شهریور پنجم (با مسئولیت محدود) به منظور تأمین مالی شرکت گروه پتروشیمی تابان فردا (سهامی عام) در این سازمان مورد بررسی قرار گرفت. بر اساس رسیدگی انجام‌شده، مواردی حاکی از مغایرت با قوانین و مقررات مربوط در انتشار مرحله اول اوراق اجاره ملاحظه نگردید و عرضۀ عمومی مرحله اول اوراق مذکور با مشخصات زیر و با رعایت قوانین و مقررات مربوطه، از نظر این سازمان بلامانع می‌باشد. \nناشر: شرکت واسط مالی شهریور پنجم (با مسئولیت محدود)،\nموضوع طرح: خرید سهام به شرح زیر توسط واسط از بانی و اجاره به شرط تملیک آن به بانی:\nمبلغ اوراق اجارة در دست انتشار: 25،000،000 میلیون ریال،\nنرخ درآمد اجاره: 23 درصد،\nمدت اوراق اجاره: 3 سال،\nمقاطع پرداخت‌های مرتبط با اوراق اجاره: هر 3 ماه یک بار از تاریخ انتشار اوراق، \nضامن: بانک تجارت (سهامی عام)،\nحسابرس: موسسه حسابرسی و خدمات مالی حافظ گام،\nمتعهدین پذیره‌نویسی: سندیکایی متشکل از شرکت تأمین سرمایه کاردان (سهامی عام)، صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان و شرکت تأمین سرمایه سپهر (سهامی خاص)؛\nبازارگردانان: سندیکایی متشکل از شرکت تأمین سرمایه کاردان (سهامی عام) و شرکت تأمین سرمایه سپهر (سهامی خاص)؛\nعامل فروش: شرکت کارگزاری بانک تجارت (سهامی خاص)،\nعامل پرداخت: شرکت سپرده‌گذاری مرکزی اوراق بهادار و تسویۀ وجوه (سهامی عام)،\nبا توجه به تغییر تاریخ انتشار اوراق نسبت به تاریخ مندرج در مدارک و فرمها، نظر خریداران محترم را به تاثیر این موضوع در اطلاعات ارائه شده جلب مینماید.\nخاطر نشان می‌سازد مطابق مادۀ 21 قانون بازار اوراق بهادار، ثبت اوراق بهادار نزد سازمان، به منظور حصول اطمینان از رعایت مقررات قانونی و مصوبات سازمان و شفافیت اطلاعاتی بوده و به منزلۀ تأیید مزایا، تضمین سودآوری و یا توصیه و سفارشی در مورد شرکت یا طرح مرتبط با اوراق بهادار، توسط سازمان نمی‌باشد.\nنام شرکت\nمحل پذیرش\nتعداد سهام\nحداقل قیمت سه ماهه (ریال)\nارزش کل سهام مبنای انتشار (میلیون ریال)\nسهام شرکت صنایع پتروشیمی خلیج فارس (سهامی عام)\nبورس اوراق بهادار تهران\n3,840,245,776\n6،510\n25،000،000\nجمع \n25،000،000\nمعاونت نظارت بر بورس‌ها و ناشران\nتاریخ:   29/11/1403\n کد:        DPM-IOP-03I-77\nمدیریت نظارت بر بازار اولیه",
+    "text_blocks": [
+      {
+        "text": "بسمه‌تعالی",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 1,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "اطلاعیۀ صدور مجوز انتشار اوراق اجاره",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 8,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "در اجرای قانون بازار اوراق بهادار جمهوری اسلامی ایران (مصوب آذرماه 1384)، تقاضای انتشار مرحله اول اوراق اجاره شرکت واسط مالی شهریور پنجم (با مسئولیت محدود) به منظور تأمین مالی شرکت گروه پتروشیمی تابان فردا (سهامی عام) در این سازمان مورد بررسی قرار گرفت. بر اساس رسیدگی انجام‌شده، مواردی حاکی از مغایرت با قوانین و مقررات مربوط در انتشار مرحله اول اوراق اجاره ملاحظه نگردید و عرضۀ عمومی مرحله اول اوراق مذکور با مشخصات زیر و با رعایت قوانین و مقررات مربوطه، از نظر این سازمان بلامانع می‌باشد. ",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 10,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "ناشر: شرکت واسط مالی شهریور پنجم (با مسئولیت محدود)،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 11,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "موضوع طرح: خرید سهام به شرح زیر توسط واسط از بانی و اجاره به شرط تملیک آن به بانی:",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 12,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "مبلغ اوراق اجارة در دست انتشار: 25،000،000 میلیون ریال،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 15,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "نرخ درآمد اجاره: 23 درصد،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 16,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "مدت اوراق اجاره: 3 سال،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 17,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "مقاطع پرداخت‌های مرتبط با اوراق اجاره: هر 3 ماه یک بار از تاریخ انتشار اوراق، ",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 18,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "ضامن: بانک تجارت (سهامی عام)،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 19,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "حسابرس: موسسه حسابرسی و خدمات مالی حافظ گام،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 20,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "متعهدین پذیره‌نویسی: سندیکایی متشکل از شرکت تأمین سرمایه کاردان (سهامی عام)، صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان و شرکت تأمین سرمایه سپهر (سهامی خاص)؛",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 21,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "بازارگردانان: سندیکایی متشکل از شرکت تأمین سرمایه کاردان (سهامی عام) و شرکت تأمین سرمایه سپهر (سهامی خاص)؛",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 22,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "عامل فروش: شرکت کارگزاری بانک تجارت (سهامی خاص)،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 23,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "عامل پرداخت: شرکت سپرده‌گذاری مرکزی اوراق بهادار و تسویۀ وجوه (سهامی عام)،",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 24,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "با توجه به تغییر تاریخ انتشار اوراق نسبت به تاریخ مندرج در مدارک و فرمها، نظر خریداران محترم را به تاثیر این موضوع در اطلاعات ارائه شده جلب مینماید.",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 27,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "خاطر نشان می‌سازد مطابق مادۀ 21 قانون بازار اوراق بهادار، ثبت اوراق بهادار نزد سازمان، به منظور حصول اطمینان از رعایت مقررات قانونی و مصوبات سازمان و شفافیت اطلاعاتی بوده و به منزلۀ تأیید مزایا، تضمین سودآوری و یا توصیه و سفارشی در مورد شرکت یا طرح مرتبط با اوراق بهادار، توسط سازمان نمی‌باشد.",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 29,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "block_type": "paragraph"
+      },
+      {
+        "text": "معاونت نظارت بر بورس‌ها و ناشران",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body_textbox_1"
+        },
+        "block_type": "textbox"
+      },
+      {
+        "text": "تاریخ:   29/11/1403\n کد:        DPM-IOP-03I-77",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body_textbox_2"
+        },
+        "block_type": "textbox"
+      },
+      {
+        "text": "مدیریت نظارت بر بازار اولیه",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body_textbox_3"
+        },
+        "block_type": "textbox"
+      }
+    ],
+    "tables": [
+      {
+        "table_id": 1,
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": 1,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": null,
+          "section": "body"
+        },
+        "cells": [
+          {
+            "text": "نام شرکت",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "محل پذیرش",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "تعداد سهام",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "حداقل قیمت سه ماهه (ریال)",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ارزش کل سهام مبنای انتشار (میلیون ریال)",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 4,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "سهام شرکت صنایع پتروشیمی خلیج فارس (سهامی عام)",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "بورس اوراق بهادار تهران",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "3,840,245,776",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 2,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "6،510",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 3,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "25،000،000",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 4,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "جمع ",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 2,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "25،000،000",
+            "location": {
+              "file_name": "doc_01.docx",
+              "page": null,
+              "paragraph": null,
+              "table": 1,
+              "row": 2,
+              "column": 4,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": "body"
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      }
+    ],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "character_count": 2103,
+      "paragraph_count": 29,
+      "block_count": 20,
+      "table_count": 1,
+      "textbox_count": 3,
+      "section_count": 1,
+      "raw_text_is_assembled": true,
+      "original_extension": ".docx",
+      "detected_format": "docx",
+      "parser_name": "DOCXParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_01.docx",
+    "file_hash": "e7157fa38ddc3214987b5d77376f7021d19443fdc8df4df03af3d5183e4fa6ff",
+    "detected_format": "docx",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "a720ce72831f655205cb5039590b0ae6fd7563620c9c5bb91e83dd756ed416b4",
+        "text": "25،000،000 میلیون ریال",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 15,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 32,
+          "end_offset": 54,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "0bc06a8a8ce1804032201ede4ef1cdb26aac128ccf0f4216e7d8994811843bea",
+        "text": "23 درصد",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 16,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 17,
+          "end_offset": 24,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "percentage"
+      },
+      {
+        "entity_id": "d622614d723f0ef13e3ae63d3e331a94720e7c0f8d4e35abad9412a889166d14",
+        "text": "ضامن",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 19,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 4,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "b395b18fb03d32ca7d95378fac2fd1716b67c913eac60a13f170ad5226e5bfa7",
+        "text": "بازارگردان",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 22,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "e5e0cf6a9658751447e993662785f0930aee95375c84a54d42b2c6c858b04653",
+        "text": "29/11/1403",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 9,
+          "end_offset": 19,
+          "bbox": null,
+          "section": "body_textbox_2"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "281d405bf249f46c89824d432eb9a364dcf5bfddfbc58e7237505cfcaae1cfec",
+        "text": "3,840,245,776",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": 1,
+          "row": 1,
+          "column": 2,
+          "start_offset": 0,
+          "end_offset": 13,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "تعداد سهام",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 2,
+          "reading_order": "normal"
+        },
+        "type": "share_count"
+      },
+      {
+        "entity_id": "5e3aeb9dd852c31e45a15e2fe82ab538e0f2178e38ea2d9278ddc2ce80b0847b",
+        "text": "6،510",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": 1,
+          "row": 1,
+          "column": 3,
+          "start_offset": 0,
+          "end_offset": 5,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "حداقل قیمت سه ماهه (ریال)",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 3,
+          "reading_order": "normal"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "15cf3ff5772f6b6fa9ed7e9cabef254428209722ca924653258bd289bc1a3b7e",
+        "text": "25،000،000",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": 1,
+          "row": 1,
+          "column": 4,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ارزش کل سهام مبنای انتشار (میلیون ریال)",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 4,
+          "reading_order": "normal"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "29a2d5362f7565682cea59b4b901f1cb1d683bbecad5ab87b0626a387ef82cf6",
+        "text": "25،000،000",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": null,
+          "table": 1,
+          "row": 2,
+          "column": 4,
+          "start_offset": 0,
+          "end_offset": 10,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "table_header_context",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "header_evidence": "ارزش کل سهام مبنای انتشار (میلیون ریال)",
+          "header_table": 1,
+          "header_row": 0,
+          "header_column": 4,
+          "reading_order": "normal"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "c461cf3526d6ee159f87da2dda31a615411118d82dd12c3d01ac7c13f425c140",
+        "text": "شرکت واسط مالی شهریور پنجم",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 10,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 110,
+          "end_offset": 136,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "97bfdaa667a2093ef85b0faed719922e1cc2d5f33675e73c5a6c700bfdacf575",
+        "text": "شرکت گروه پتروشیمی تابان فردا",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 10,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 176,
+          "end_offset": 205,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "65c1156039bf3d30c0ffb243d1f6575bdb348bcee821f23ff9415d3610bba7ec",
+        "text": "شرکت واسط مالی شهریور پنجم",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 11,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 6,
+          "end_offset": 32,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "6827e9ca3e919e1c35eb7bd98e5fdc953d1645997e4d704678e8e697c935192c",
+        "text": "شرکت تأمین سرمایه کاردان",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 21,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 39,
+          "end_offset": 63,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "b8248ff03154e3126d7df2f389c75a5a8f83cfba5ad578ae5e4ccd835d9bdf6a",
+        "text": "شرکت تأمین سرمایه سپهر",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 21,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 135,
+          "end_offset": 157,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "280e7323f231c832dd0e81df35ece489fe7043ce6e5d75ca48977cef64bb1af0",
+        "text": "شرکت تأمین سرمایه کاردان",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 22,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 32,
+          "end_offset": 56,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "246c4e88452eb761cc34418e739bef22f3798c7072096d417f3469bca871327d",
+        "text": "شرکت تأمین سرمایه سپهر",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 22,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 71,
+          "end_offset": 93,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "de93eaf11b6de7551521f23048d75df5ff7d86d36316c53744e551de01700b09",
+        "text": "شرکت کارگزاری بانک تجارت",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 23,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 11,
+          "end_offset": 35,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "a0d63a6f68be647c3e67f276a8fff983691519a1292d9fe452340bb200491d02",
+        "text": "شرکت سپرده‌گذاری مرکزی اوراق بهادار و تسویۀ وجوه",
+        "location": {
+          "file_name": "doc_01.docx",
+          "page": null,
+          "paragraph": 24,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 13,
+          "end_offset": 61,
+          "bbox": null,
+          "section": "body"
+        },
+        "extraction_method": "docx_company_legal_form",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 18,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 0
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_08.pdf",
+  "file_hash": "89df862a4823b8a71c06e3c14b2d048666db85d18bfebabd04860bfcda708a12",
+  "parsed_document": {
+    "file_name": "doc_08.pdf",
+    "file_path": "corpus\\doc_08.pdf",
+    "detected_format": "pdf",
+    "file_hash": "89df862a4823b8a71c06e3c14b2d048666db85d18bfebabd04860bfcda708a12",
+    "file_size": 24468,
+    "page_count": 1,
+    "raw_text": "",
+    "text_blocks": [],
+    "tables": [],
+    "status": "partial",
+    "warnings": [
+      "Page 1 has no extractable text. OCR may be required.",
+      "No usable document text was extracted."
+    ],
+    "errors": [],
+    "metadata": {
+      "pdf_metadata": {
+        "format": "PDF 1.3",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "VueScan - http://www.hamrick.com",
+        "producer": "PoDoFo - http://podofo.sf.net",
+        "creationDate": "D:20210424134353+03'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "character_count": 0,
+      "block_count": 0,
+      "table_count": 0,
+      "empty_pages": [
+        1
+      ],
+      "ocr_applied": false,
+      "ocr_required": true,
+      "page_separator": "form_feed",
+      "original_extension": ".pdf",
+      "detected_format": "pdf",
+      "parser_name": "PDFParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_08.pdf",
+    "file_hash": "89df862a4823b8a71c06e3c14b2d048666db85d18bfebabd04860bfcda708a12",
+    "detected_format": "pdf",
+    "status": "partial",
+    "entities": [],
+    "relationships": [],
+    "warnings": [
+      "Page 1 has no extractable text. OCR may be required.",
+      "No usable document text was extracted."
+    ],
+    "errors": [],
+    "metadata": {
+      "entity_count": 0,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 0
+    }
+  }
+}

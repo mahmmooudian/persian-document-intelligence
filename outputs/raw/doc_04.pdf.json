@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_04.pdf",
+  "file_hash": "7bb51e73fa2d9919418c64fabc426b7e1de3714d4b88241064acbd7ee66b7f3b",
+  "parsed_document": {
+    "file_name": "doc_04.pdf",
+    "file_path": "corpus\\doc_04.pdf",
+    "detected_format": "pdf",
+    "file_hash": "7bb51e73fa2d9919418c64fabc426b7e1de3714d4b88241064acbd7ee66b7f3b",
+    "file_size": 33399,
+    "page_count": 1,
+    "raw_text": "ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﯽ ﮔﺮوه ﺷﺮﮐﺖ: ﺷﺮﮐﺖ300000000 : ﺷﺪه ﺛﺒﺖ ﺳﺮﻣﺎﯾﻪ\nﺗﺎﺑﺎن: ﻧﻤﺎد0 : ﻧﺸﺪه ﺛﺒﺖ ﺳﺮﻣﺎﯾﻪ\n441144 (: ISIC )ﺻﻨﻌﺖ ﮐﺪ1634907 :ﭘﯿﮕﯿﺮي ﺷﻤﺎره\n1406/02/31 : ﺑﻪ ﻣﻨﺘﻬﯽ ﻣﺎﻟﯽ ﺳﺎل\nﺗﻬﺮان ﺑﻮرس در ﺷﺪه ﭘﺬﯾﺮﻓﺘﻪ:ﻧﺎﺷﺮ وﺿﻌﯿﺖ\nاﻟﻒ ﮔﺮوه - اﺳﺖ ﺷﺪه ﻣﻨﺘﺸﺮ ﻗﺒﻼً ﮐﻪ ﺑﺎاﻫﻤﯿﺘﯽ اﻃﻼﻋﯿﻪ ﻧﻮع ﻫﺮ ﻣﻔﺎد در ﺗﻐﯿﯿﺮ :اﻓﺸﺎء ﻣﻮﺿﻮع ﻋﻨﻮان \nﺗﻐﯿﯿﺮات ﺗﺎرﯾﺦ1405/08/24\nﻗﺒﻠﯽ اﻃﻼﻋﯿﻪ ﺗﺎرﯾﺦ1405/08/18\nﻗﺒﻠﯽ اﻃﻼﻋﯿﻪ ﭘﯿﮕﯿﺮي ﮐﺪ1631727\nﺗﻐﯿﯿﺮات ﺷﺮح\nاﯾﺮان ﮐﺶ ﻧﻔﺖ ﻣﻠﯽ ﺷﺮﮐﺖ ﮔﺬﺷﺘﻪ ﺳﺎل ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﺤﻞ از ﮐﻨﮕﺎن ﭘﺎﻻﯾﺶ ﭘﺘﺮو ﺷﺮﮐﺖ ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﻨﻔﯽ ﺗﻌﺪﯾﻞ از ﺗﻮﺟﻪ ﻗﺎﺑﻞ ﺑﺨﺶ ﺟﺒﺮان\nﺗﻐﯿﯿﺮات دﻻﯾﻞ\nاﯾﺮان ﮐﺶ ﻧﻔﺖ ﻣﻠﯽ ﺷﺮﮐﺖ ﮔﺬﺷﺘﻪ ﺳﺎل ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﺤﻞ از ﮐﻨﮕﺎن ﭘﺎﻻﯾﺶ ﭘﺘﺮو ﺷﺮﮐﺖ ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﻨﻔﯽ ﺗﻌﺪﯾﻞ از ﺗﻮﺟﻪ ﻗﺎﺑﻞ ﺑﺨﺶ ﺟﺒﺮان\n",
+    "text_blocks": [
+      {
+        "text": "ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﯽ ﮔﺮوه ﺷﺮﮐﺖ: ﺷﺮﮐﺖ300000000 : ﺷﺪه ﺛﺒﺖ ﺳﺮﻣﺎﯾﻪ\n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            324.17242431640625,
+            29.738170623779297,
+            823.5476684570312,
+            44.14597702026367
+          ],
+          "section": "block_0"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﺎﺑﺎن: ﻧﻤﺎد0 : ﻧﺸﺪه ﺛﺒﺖ ﺳﺮﻣﺎﯾﻪ\n441144 (: ISIC )ﺻﻨﻌﺖ ﮐﺪ1634907 :ﭘﯿﮕﯿﺮي ﺷﻤﺎره\n1406/02/31 : ﺑﻪ ﻣﻨﺘﻬﯽ ﻣﺎﻟﯽ ﺳﺎل\nﺗﻬﺮان ﺑﻮرس در ﺷﺪه ﭘﺬﯾﺮﻓﺘﻪ:ﻧﺎﺷﺮ وﺿﻌﯿﺖ\n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            295.9571533203125,
+            45.946956634521484,
+            823.7679443359375,
+            92.77233123779297
+          ],
+          "section": "block_1"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "اﻟﻒ ﮔﺮوه - اﺳﺖ ﺷﺪه ﻣﻨﺘﺸﺮ ﻗﺒﻼً ﮐﻪ ﺑﺎاﻫﻤﯿﺘﯽ اﻃﻼﻋﯿﻪ ﻧﻮع ﻫﺮ ﻣﻔﺎد در ﺗﻐﯿﯿﺮ :اﻓﺸﺎء ﻣﻮﺿﻮع ﻋﻨﻮان \n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            475.45440673828125,
+            98.17203521728516,
+            809.5942993164062,
+            114.38082122802734
+          ],
+          "section": "block_2"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﻐﯿﯿﺮات ﺗﺎرﯾﺦ1405/08/24\nﻗﺒﻠﯽ اﻃﻼﻋﯿﻪ ﺗﺎرﯾﺦ1405/08/18\nﻗﺒﻠﯽ اﻃﻼﻋﯿﻪ ﭘﯿﮕﯿﺮي ﮐﺪ1631727\n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            614.7299194335938,
+            137.20111083984375,
+            750.5282592773438,
+            183.42616271972656
+          ],
+          "section": "block_3"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﻐﯿﯿﺮات ﺷﺮح\nاﯾﺮان ﮐﺶ ﻧﻔﺖ ﻣﻠﯽ ﺷﺮﮐﺖ ﮔﺬﺷﺘﻪ ﺳﺎل ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﺤﻞ از ﮐﻨﮕﺎن ﭘﺎﻻﯾﺶ ﭘﺘﺮو ﺷﺮﮐﺖ ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﻨﻔﯽ ﺗﻌﺪﯾﻞ از ﺗﻮﺟﻪ ﻗﺎﺑﻞ ﺑﺨﺶ ﺟﺒﺮان\n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            240.12689208984375,
+            184.22344970703125,
+            722.0927124023438,
+            199.23158264160156
+          ],
+          "section": "block_4"
+        },
+        "block_type": "pdf_text"
+      },
+      {
+        "text": "ﺗﻐﯿﯿﺮات دﻻﯾﻞ\nاﯾﺮان ﮐﺶ ﻧﻔﺖ ﻣﻠﯽ ﺷﺮﮐﺖ ﮔﺬﺷﺘﻪ ﺳﺎل ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﺤﻞ از ﮐﻨﮕﺎن ﭘﺎﻻﯾﺶ ﭘﺘﺮو ﺷﺮﮐﺖ ﺳﻬﺎم ﺳﻮد درآﻣﺪ ﻣﻨﻔﯽ ﺗﻌﺪﯾﻞ از ﺗﻮﺟﻪ ﻗﺎﺑﻞ ﺑﺨﺶ ﺟﺒﺮان\n",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            240.12689208984375,
+            201.6328887939453,
+            723.0015869140625,
+            216.64102172851562
+          ],
+          "section": "block_5"
+        },
+        "block_type": "pdf_text"
+      }
+    ],
+    "tables": [
+      {
+        "table_id": 1,
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": 1,
+          "row": null,
+          "column": null,
+          "start_offset": null,
+          "end_offset": null,
+          "bbox": [
+            15.2450101852417,
+            28.70010821024577,
+            827.0049438476562,
+            93.73535410563152
+          ],
+          "section": null
+        },
+        "cells": [
+          {
+            "text": "300000000 :هﺪﺷ ﺖﺒﺛ ﻪﯾﺎﻣﺮﺳ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ادﺮﻓ نﺎﺑﺎﺗ ﯽﻤﯿﺷوﺮﺘﭘ هوﺮﮔ ﺖﮐﺮﺷ :ﺖﮐﺮﺷ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 0,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "0 :هﺪﺸﻧ ﺖﺒﺛ ﻪﯾﺎﻣﺮﺳ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "نﺎﺑﺎﺗ :دﺎﻤﻧ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 1,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "1634907 :يﺮﯿﮕﯿﭘ هرﺎﻤﺷ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 2,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "441144 :(ISIC) ﺖﻌﻨﺻ ﺪﮐ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 2,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "ناﺮﻬﺗ سرﻮﺑ رد هﺪﺷ ﻪﺘﻓﺮﯾﺬﭘ :ﺮﺷﺎﻧ ﺖﯿﻌﺿو",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 3,
+              "column": 0,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          },
+          {
+            "text": "1406/02/31 :ﻪﺑ ﯽﻬﺘﻨﻣ ﯽﻟﺎﻣ لﺎﺳ",
+            "location": {
+              "file_name": "doc_04.pdf",
+              "page": 1,
+              "paragraph": null,
+              "table": 1,
+              "row": 3,
+              "column": 1,
+              "start_offset": null,
+              "end_offset": null,
+              "bbox": null,
+              "section": null
+            },
+            "row_span": 1,
+            "column_span": 1
+          }
+        ]
+      }
+    ],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "افشای اطلاعات با اهمیت",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "wkhtmltopdf 0.12.4",
+        "producer": "Qt 4.8.7; modified using iText® Core 8.0.0 (AGPL version) ©2000-2023 Apryse Group NV",
+        "creationDate": "D:20261115092123+03'30'",
+        "modDate": "D:20261115092123+03'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "encrypted": false,
+      "character_count": 652,
+      "block_count": 6,
+      "table_count": 1,
+      "empty_pages": [],
+      "ocr_applied": false,
+      "ocr_required": false,
+      "page_separator": "form_feed",
+      "original_extension": ".pdf",
+      "detected_format": "pdf",
+      "parser_name": "PDFParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_04.pdf",
+    "file_hash": "7bb51e73fa2d9919418c64fabc426b7e1de3714d4b88241064acbd7ee66b7f3b",
+    "detected_format": "pdf",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "dcfb7ec4546c249fea0706c5a6dcba18dcfb50c887d35207b4584cb060bb4b75",
+        "text": "1406/02/31",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 76,
+          "end_offset": 86,
+          "bbox": [
+            295.9571533203125,
+            45.946956634521484,
+            823.7679443359375,
+            92.77233123779297
+          ],
+          "section": "block_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "f711ee7b6b5a1b410e07a6df0b933ede5e3a428d1acdc8f9bb22024f6e6e59a1",
+        "text": "1405/08/24",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 13,
+          "end_offset": 23,
+          "bbox": [
+            614.7299194335938,
+            137.20111083984375,
+            750.5282592773438,
+            183.42616271972656
+          ],
+          "section": "block_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "c540aced939903640200033f25ff9054e36411ea85eb2bafe484154cb5eebae2",
+        "text": "1405/08/18",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 41,
+          "end_offset": 51,
+          "bbox": [
+            614.7299194335938,
+            137.20111083984375,
+            750.5282592773438,
+            183.42616271972656
+          ],
+          "section": "block_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "source_block_or_cell"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "ae84ec2e6817de17e46aa51643e21629d72d440f27adfc8c0c392faa2a9af173",
+        "text": "ﻓﺮدا ﺗﺎﺑﺎن ﭘﺘﺮوﺷﯿﻤﯽ ﮔﺮوه ﺷﺮﮐﺖ",
+        "location": {
+          "file_name": "doc_04.pdf",
+          "page": 1,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 29,
+          "bbox": [
+            324.17242431640625,
+            29.738170623779297,
+            823.5476684570312,
+            44.14597702026367
+          ],
+          "section": "block_0"
+        },
+        "extraction_method": "pdf_company_header",
+        "metadata": {
+          "offset_scope": "source_block_or_cell",
+          "reading_order": "reversed_words",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 4,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": true,
+      "relationship_count": 0
+    }
+  }
+}

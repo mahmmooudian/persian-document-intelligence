@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_11.txt",
+  "file_hash": "89a00116e48584a76898cc485c0667c9d8b99f0d797f51955469344acd3e50f3",
+  "parsed_document": {
+    "file_name": "doc_11.txt",
+    "file_path": "corpus\\doc_11.txt",
+    "detected_format": "txt",
+    "file_hash": "89a00116e48584a76898cc485c0667c9d8b99f0d797f51955469344acd3e50f3",
+    "file_size": 1156,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت  سرمایه گذاری آتیه اندیشان مس شرکت سهامی عام به شماره ثبت 242818 و شناسه ملی 10102835234\r\n\r\nآگهي تغييرات شركت سرمايه گذاري آتيه انديشان مس شركت سهامي عام به شماره ثبت 242818 و شناسه ملي 10102835234 به استناد صورتجلسه مجمع عمومي فوق العاده مورخ 27/11/1399 و مجوز شماره 79451/122 مورخه 5/12/99 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد : سرمايه شركت از مبلغ 3000 ميليارد ريال به مبلغ 4000 ميليارد ريال منقسم به 4 ميليارد سهم 1000 ريالي با نام از محل سود انباشته تامين گرديده است افزايش يافت ماده مربوطه در اساسنامه به شرح فوق اصلاح وذيل ثبت از لحاظ افزايش سرمايه در تاريخ فوق الذكر تكميل امضاء گرديده است\r\n\r\nروزنامه رسمی شماره 22152 تهران — تاریخ انتشار 1400/01/19\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت  سرمایه گذاری آتیه اندیشان مس شرکت سهامی عام به شماره ثبت 242818 و شناسه ملی 10102835234\r\n",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 108,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "آگهي تغييرات شركت سرمايه گذاري آتيه انديشان مس شركت سهامي عام به شماره ثبت 242818 و شناسه ملي 10102835234 به استناد صورتجلسه مجمع عمومي فوق العاده مورخ 27/11/1399 و مجوز شماره 79451/122 مورخه 5/12/99 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد : سرمايه شركت از مبلغ 3000 ميليارد ريال به مبلغ 4000 ميليارد ريال منقسم به 4 ميليارد سهم 1000 ريالي با نام از محل سود انباشته تامين گرديده است افزايش يافت ماده مربوطه در اساسنامه به شرح فوق اصلاح وذيل ثبت از لحاظ افزايش سرمايه در تاريخ فوق الذكر تكميل امضاء گرديده است\r\n",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 110,
+          "end_offset": 628,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 22152 تهران — تاریخ انتشار 1400/01/19\r\n",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 630,
+          "end_offset": 688,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 688,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_11.txt",
+    "file_hash": "89a00116e48584a76898cc485c0667c9d8b99f0d797f51955469344acd3e50f3",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "35c7c7a23f621a9fa660ee8fc049535b8bd0d24767aa7ba89784f9b79a6d6eb3",
+        "text": "10102835234",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 95,
+          "end_offset": 106,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "e216ec06bf729089dac11d7058ae20f1079ae1adbf4e0a5b9e52622b98ab18af",
+        "text": "242818",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 76,
+          "end_offset": 82,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "0877a36b8ad8c06b5e28b4b8603334b56a86683953722f7cb36cf7086668ba8f",
+        "text": "27/11/1399",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 262,
+          "end_offset": 272,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "12a792a847c6396224057b321c2685fd4635baa0cfae1ae4b149442f3305c5a5",
+        "text": "3000 ميليارد ريال",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 380,
+          "end_offset": 397,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "4f8a5cc6ce26af023a4e23cc4d44238ded6fbf6ff0c06c89e0094fbf5a5c0699",
+        "text": "4000 ميليارد ريال",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 406,
+          "end_offset": 423,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "amount"
+      },
+      {
+        "entity_id": "05a6268e2ea1eff45d2cdb4e39f4023fbc8c89e9c194124f84a2fc0fe4b9bb71",
+        "text": "10102835234",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 204,
+          "end_offset": 215,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "4a224f4608d4acf9b7e41f15b39bacf5ab8500524419983d0b5e7c78741db9fd",
+        "text": "242818",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 185,
+          "end_offset": 191,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "f1833ab9dcacc79b81a75ca5d9227db8b65c33eebb0a16f2636a36cda39c9c2a",
+        "text": "4 ميليارد سهم",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 433,
+          "end_offset": 446,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "share_count"
+      },
+      {
+        "entity_id": "8a05a50831f5a3329a067d8379a0dc551c499354c239ca11a7f3375dbb635a74",
+        "text": "1400/01/19",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 676,
+          "end_offset": 686,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "fe0d5f9ba352c1d2d9040b2c0f2f76854d8e5fa042fdacbe2095b5b41dc35b6a",
+        "text": "سرمایه گذاری آتیه اندیشان مس",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 19,
+          "end_offset": 47,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "ac657bcb5becb79f8774af6d13a96034bb8f431372d99d6ec09b68291f0ccc54",
+        "text": "سرمايه گذاري آتيه انديشان مس",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 128,
+          "end_offset": 156,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "05840facf1c66f66a9308bb302536c22bbecccfe15f593aad6276a5994b66166",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 310,
+          "end_offset": 336,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "8d9cae4ccc49cca4a836da6328c8abe1cb19c56aadd09effb0329c14c7ff7cd2",
+        "text": "1000 ريالي",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 447,
+          "end_offset": 457,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "nominal_amount_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "amount"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "7212dd7c4c35b800802ad1e170f143d97373b59ef4146655ce976fa7344b88b0",
+        "source_entity_id": "fe0d5f9ba352c1d2d9040b2c0f2f76854d8e5fa042fdacbe2095b5b41dc35b6a",
+        "target_entity_id": "35c7c7a23f621a9fa660ee8fc049535b8bd0d24767aa7ba89784f9b79a6d6eb3",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10102835234",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 95,
+          "end_offset": 106,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_11.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 19,
+            "end_offset": 47,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_11.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 95,
+            "end_offset": 106,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "660c3589f0a38ad76644d321a4d814b89642f5a49d137c8ab5f86775e65d1a90",
+        "source_entity_id": "ac657bcb5becb79f8774af6d13a96034bb8f431372d99d6ec09b68291f0ccc54",
+        "target_entity_id": "05a6268e2ea1eff45d2cdb4e39f4023fbc8c89e9c194124f84a2fc0fe4b9bb71",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10102835234",
+        "location": {
+          "file_name": "doc_11.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 204,
+          "end_offset": 215,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_11.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 128,
+            "end_offset": 156,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_11.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 204,
+            "end_offset": 215,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 13,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 2
+    }
+  }
+}

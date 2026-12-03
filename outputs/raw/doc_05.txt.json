@@ -1,0 +1,815 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_05.txt",
+  "file_hash": "b6b592650d1f17164a8a99f1006145c174d99bf30a004458149b1983e687ecfd",
+  "parsed_document": {
+    "file_name": "doc_05.txt",
+    "file_path": "corpus\\doc_05.txt",
+    "detected_format": "txt",
+    "file_hash": "b6b592650d1f17164a8a99f1006145c174d99bf30a004458149b1983e687ecfd",
+    "file_size": 1213,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت  نیرو گستران پارمیدا شرکت سهامی خاص به شماره ثبت 33371 و شناسه ملی 10380485509\r\n\r\nآگهي تغييرات شركت سهامي خاص نيرو گستران پارميدا به شناسه ملي 10380485509 و به شماره ثبت 33371 به استناد صورتجلسه هيئت مديره مورخ 20/10/1401 تصميمات ذيل اتخاذ شد آقاي علي رمضاني خوزستاني به شماره ملي 0064478319 به سمت مديرعامل و عضو اصلي هيئت مديره و آقاي حامد مهذب رحيم زاده به شماره ملي 0937902748 به سمت نايب رئيس هيئت مديره و آقاي عليرضا سرخوش به شماره ملي 0942010744 به سمت رئيس هيئت مديره براي مدت دو سال انتخاب گرديدند. كليه اوراق و اسناد بهادار و تعهد آور رسمي و بانكي با امضاء مديرعامل و يك نفر از اعضاء هيئت مديره همراه با مهر شركت معتبر خواهد بود.\r\n\r\nروزنامه رسمی شماره 22707 شهرستان — تاریخ انتشار 1401/12/10\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت  نیرو گستران پارمیدا شرکت سهامی خاص به شماره ثبت 33371 و شناسه ملی 10380485509\r\n",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 98,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "آگهي تغييرات شركت سهامي خاص نيرو گستران پارميدا به شناسه ملي 10380485509 و به شماره ثبت 33371 به استناد صورتجلسه هيئت مديره مورخ 20/10/1401 تصميمات ذيل اتخاذ شد آقاي علي رمضاني خوزستاني به شماره ملي 0064478319 به سمت مديرعامل و عضو اصلي هيئت مديره و آقاي حامد مهذب رحيم زاده به شماره ملي 0937902748 به سمت نايب رئيس هيئت مديره و آقاي عليرضا سرخوش به شماره ملي 0942010744 به سمت رئيس هيئت مديره براي مدت دو سال انتخاب گرديدند. كليه اوراق و اسناد بهادار و تعهد آور رسمي و بانكي با امضاء مديرعامل و يك نفر از اعضاء هيئت مديره همراه با مهر شركت معتبر خواهد بود.\r\n",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 100,
+          "end_offset": 659,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 22707 شهرستان — تاریخ انتشار 1401/12/10\r\n",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 661,
+          "end_offset": 721,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 721,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_05.txt",
+    "file_hash": "b6b592650d1f17164a8a99f1006145c174d99bf30a004458149b1983e687ecfd",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "ae0d0f3f7ef67bfb374e2aaad43adcd67016e6c5753e0746f75ad6089e193de6",
+        "text": "10380485509",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 85,
+          "end_offset": 96,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "df6397dabdb9be21157260b49e2074eef51be5ba7e84c22da6aed9ee5b6da2d3",
+        "text": "33371",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 67,
+          "end_offset": 72,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "73fb755aba9e2fcb38783330ad7dd764a5d123228ec6c14365503105c3bc2998",
+        "text": "20/10/1401",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 229,
+          "end_offset": 239,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "20d1956f8d132441fd3af5c09c313a0eac2366ecadecf10b2d3d12ed8562e026",
+        "text": "10380485509",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 161,
+          "end_offset": 172,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "90462efb973cd4dab0aa8def80d5aa94802989d81611cf3c1050141edd4245c1",
+        "text": "0064478319",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 299,
+          "end_offset": 309,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "4f01e512c91b9659e5c69f93e508b69b2621991ef745905c7f1b621b0d8967ab",
+        "text": "0937902748",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 388,
+          "end_offset": 398,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "24e80204bae30dbdcaf16e0754bd7c18c136d5a14699deb2f8e5fa2593a8a9e7",
+        "text": "0942010744",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 460,
+          "end_offset": 470,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "6a940ba00d740b94303f5fffaf1a511d903b3a18a0b2c7731fd0b8c57697fd74",
+        "text": "33371",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 188,
+          "end_offset": 193,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "df21b3ff072900d988de8298a8fa74a00d60bb65ec8746807ef4b915ccf28032",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 317,
+          "end_offset": 325,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "2737879d72b760bb1425c974a686afde366097513b1944f7b62a2a51bc24e8f7",
+        "text": "نايب رئيس هيئت مديره",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 406,
+          "end_offset": 426,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "037e8b5bd7566f52579e07d73bf228172fa5b9380541f0c9000ba09c4582d5e6",
+        "text": "رئيس هيئت مديره",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 478,
+          "end_offset": 493,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "d52a1cac171860c348d75a8b4a93808091c3734c23c422bb16ed3f79e6dd6964",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 585,
+          "end_offset": 593,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "186790d900adf0b52d08834715ef24c57b19bbf60240f07d026fcc1cd3b04cc8",
+        "text": "1401/12/10",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 709,
+          "end_offset": 719,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "text": "نیرو گستران پارمیدا",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 19,
+          "end_offset": 38,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "dfeb939de2258adce639e35265cc737c1317c70f937ce806f7c1f51867a73d9b",
+        "text": "نيرو گستران پارميدا",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 128,
+          "end_offset": 147,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "5dda88538c9711bc5c63859cdd4b5061adf1be122845526f463f0252b332a9d8",
+        "text": "علي رمضاني خوزستاني",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 266,
+          "end_offset": 285,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "d97f866ab63e6fec1f46fd7fc81b6f58cafc7461421fdecc0f71690339791943",
+        "text": "حامد مهذب رحيم زاده",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 355,
+          "end_offset": 374,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "2287a9e5084df871eecd90271090e824311143c071c72256e4d9c721e58d2134",
+        "text": "عليرضا سرخوش",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 434,
+          "end_offset": 446,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "904e671de8cc5a00f193c0e079f08301cdfa465d8f171d98c74888c64374fc2f",
+        "source_entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "target_entity_id": "ae0d0f3f7ef67bfb374e2aaad43adcd67016e6c5753e0746f75ad6089e193de6",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10380485509",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 85,
+          "end_offset": 96,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 19,
+            "end_offset": 38,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 85,
+            "end_offset": 96,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "e43f0e218832a37ba324ad7b7c387918557e39573381efb6629b1bf5dd9af0e0",
+        "source_entity_id": "dfeb939de2258adce639e35265cc737c1317c70f937ce806f7c1f51867a73d9b",
+        "target_entity_id": "20d1956f8d132441fd3af5c09c313a0eac2366ecadecf10b2d3d12ed8562e026",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10380485509",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 161,
+          "end_offset": 172,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 128,
+            "end_offset": 147,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 161,
+            "end_offset": 172,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "96e17e5a6b1a5e4dc9d66ac738099b5cad1b160aab0c3ea288c810370a9532aa",
+        "source_entity_id": "5dda88538c9711bc5c63859cdd4b5061adf1be122845526f463f0252b332a9d8",
+        "target_entity_id": "90462efb973cd4dab0aa8def80d5aa94802989d81611cf3c1050141edd4245c1",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0064478319",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 299,
+          "end_offset": 309,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 266,
+            "end_offset": 285,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 299,
+            "end_offset": 309,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "9a9d6d7df1aa1f3616d78a86aae86cd05a5f916cd8b1125a2aca113c3bb55066",
+        "source_entity_id": "5dda88538c9711bc5c63859cdd4b5061adf1be122845526f463f0252b332a9d8",
+        "target_entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "relationship_type": "holds_position",
+        "evidence_text": "علي رمضاني خوزستاني به شماره ملي 0064478319 به سمت مديرعامل و عضو اصلي هيئت مديره و آقاي ",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 266,
+          "end_offset": 355,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "73fb755aba9e2fcb38783330ad7dd764a5d123228ec6c14365503105c3bc2998",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "27fc5cea960975110ce46fac815de03f8bbedd662e20489076845d26f91140ba",
+        "source_entity_id": "5dda88538c9711bc5c63859cdd4b5061adf1be122845526f463f0252b332a9d8",
+        "target_entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "relationship_type": "holds_position",
+        "evidence_text": "علي رمضاني خوزستاني به شماره ملي 0064478319 به سمت مديرعامل و عضو اصلي هيئت مديره و آقاي ",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 266,
+          "end_offset": 355,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو اصلی هیئت مدیره",
+        "date_entity_id": "73fb755aba9e2fcb38783330ad7dd764a5d123228ec6c14365503105c3bc2998",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "306424a4f8b6b1239ee8cc3b5d8956ede0ed6f705cf0ab3d399e8585babf9928",
+        "source_entity_id": "d97f866ab63e6fec1f46fd7fc81b6f58cafc7461421fdecc0f71690339791943",
+        "target_entity_id": "4f01e512c91b9659e5c69f93e508b69b2621991ef745905c7f1b621b0d8967ab",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0937902748",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 388,
+          "end_offset": 398,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 355,
+            "end_offset": 374,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 388,
+            "end_offset": 398,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "f62bf8523bd133d8b73d91aef9b6e5d5623d48d8ac2b309ff1fb177f99c06ea8",
+        "source_entity_id": "d97f866ab63e6fec1f46fd7fc81b6f58cafc7461421fdecc0f71690339791943",
+        "target_entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "relationship_type": "holds_position",
+        "evidence_text": "حامد مهذب رحيم زاده به شماره ملي 0937902748 به سمت نايب رئيس هيئت مديره و آقاي ",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 355,
+          "end_offset": 434,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نایب رئیس هیئت مدیره",
+        "date_entity_id": "73fb755aba9e2fcb38783330ad7dd764a5d123228ec6c14365503105c3bc2998",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "3a348d37f858d6811119f3fc2c4f4e7178732a9de4c90de99e86dc54c6ed32ce",
+        "source_entity_id": "2287a9e5084df871eecd90271090e824311143c071c72256e4d9c721e58d2134",
+        "target_entity_id": "24e80204bae30dbdcaf16e0754bd7c18c136d5a14699deb2f8e5fa2593a8a9e7",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0942010744",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 460,
+          "end_offset": 470,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 434,
+            "end_offset": 446,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_05.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 460,
+            "end_offset": 470,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "965d626376560644c753503f6e604c9e5c07cf221320bd0b793234d8d4daea82",
+        "source_entity_id": "2287a9e5084df871eecd90271090e824311143c071c72256e4d9c721e58d2134",
+        "target_entity_id": "41281f1dfc1b6dad49c4cf8ee9768b0467d115a1d858470773728a454eef2b2e",
+        "relationship_type": "holds_position",
+        "evidence_text": "عليرضا سرخوش به شماره ملي 0942010744 به سمت رئيس هيئت مديره براي مدت دو سال ",
+        "location": {
+          "file_name": "doc_05.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 434,
+          "end_offset": 510,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "رئیس هیئت مدیره",
+        "date_entity_id": "73fb755aba9e2fcb38783330ad7dd764a5d123228ec6c14365503105c3bc2998",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 18,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 9
+    }
+  }
+}

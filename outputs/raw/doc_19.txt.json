@@ -1,0 +1,1436 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_19.txt",
+  "file_hash": "87d755b50ba0614a8cbd375add939db17af0778d255bc352bc15f18b315c0626",
+  "parsed_document": {
+    "file_name": "doc_19.txt",
+    "file_path": "corpus\\doc_19.txt",
+    "detected_format": "txt",
+    "file_hash": "87d755b50ba0614a8cbd375add939db17af0778d255bc352bc15f18b315c0626",
+    "file_size": 1898,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت  تأمین سرمایه کاردان شرکت سهامی خاص به شماره ثبت 448271 و شناسه ملی 14003835315\r\n\r\nبه استناد صورتجلسه هيئت مديره مورخ 22/02/1398 و مجوز شماره 60472,122 مورخ 19/11/98 سازمان بورس و اوراق بهادارتصميمات ذيل اتخاذ شد : منصور سلطاني با كدملي 0035385121 نماينده شركت پردازشگران سامان به سمت رييس هيات مديره و مريم ابراهيمي با كدملي 6178971966 نماينده بانك تجارت به سمت نايب رييس هيات مديره و بهرنگ اسدي با كدملي 2392067600 نماينده شركت سرمايه گذاري ايرانيان به سمت عضو هيات مديره و كيومرث شريفي با كدملي 2296950450 نماينده شركت مهندسين مشاور تجارت به سمت عضو هيات مديره و يوسف علي شريفي با كدملي 6339359711 نماينده شركت اعتبارسنجي حافظ سامان ايرانيان به سمت عضو هيات مديره و مديرعامل انتخاب گرديدند. كليه اسناد و اوراق بهادار و تعهدآور شركت به امضاي مشترك مديرعامل و يكي از اعضاي هيات مديره همراه با مهر شركت و در غياب مديرعامل با امضاي دونفر از اعضاي هيات مديره، داراي اعتبار مي باشد. اختيارات مندرج در بندهاي 20،21،27،19،10،9،3،1 و 30 ماده 41 اساسنامه توسط هيات مديره به مديرعامل تفويض مي شود. پ981227464354963 اداره ثبت شركت ها و موسسات غيرتجاري\r\n\r\nروزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت  تأمین سرمایه کاردان شرکت سهامی خاص به شماره ثبت 448271 و شناسه ملی 14003835315\r\n",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 99,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "به استناد صورتجلسه هيئت مديره مورخ 22/02/1398 و مجوز شماره 60472,122 مورخ 19/11/98 سازمان بورس و اوراق بهادارتصميمات ذيل اتخاذ شد : منصور سلطاني با كدملي 0035385121 نماينده شركت پردازشگران سامان به سمت رييس هيات مديره و مريم ابراهيمي با كدملي 6178971966 نماينده بانك تجارت به سمت نايب رييس هيات مديره و بهرنگ اسدي با كدملي 2392067600 نماينده شركت سرمايه گذاري ايرانيان به سمت عضو هيات مديره و كيومرث شريفي با كدملي 2296950450 نماينده شركت مهندسين مشاور تجارت به سمت عضو هيات مديره و يوسف علي شريفي با كدملي 6339359711 نماينده شركت اعتبارسنجي حافظ سامان ايرانيان به سمت عضو هيات مديره و مديرعامل انتخاب گرديدند. كليه اسناد و اوراق بهادار و تعهدآور شركت به امضاي مشترك مديرعامل و يكي از اعضاي هيات مديره همراه با مهر شركت و در غياب مديرعامل با امضاي دونفر از اعضاي هيات مديره، داراي اعتبار مي باشد. اختيارات مندرج در بندهاي 20،21،27،19،10،9،3،1 و 30 ماده 41 اساسنامه توسط هيات مديره به مديرعامل تفويض مي شود. پ981227464354963 اداره ثبت شركت ها و موسسات غيرتجاري\r\n",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 101,
+          "end_offset": 1062,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06\r\n",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1064,
+          "end_offset": 1122,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 1122,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_19.txt",
+    "file_hash": "87d755b50ba0614a8cbd375add939db17af0778d255bc352bc15f18b315c0626",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "08a44823b35008932361f6663e6964db802251a08664a0dfc7bc8e6c0c6d3aff",
+        "text": "14003835315",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 86,
+          "end_offset": 97,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "e1b078dbd110c3946c8e75f437c701e37f9fb99a69fb4900ff21a8a752ddd2ff",
+        "text": "448271",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 67,
+          "end_offset": 73,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "text": "22/02/1398",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 136,
+          "end_offset": 146,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "766d7e18c81103acfea9100bcdd8baec6a8ee13c81769c9121a5da8287bafb50",
+        "text": "19/11/98",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 175,
+          "end_offset": 183,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "e34b23eedcff53d1333c3932849825e09e3e70a586943a09450c34a86886ce4b",
+        "text": "0035385121",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 255,
+          "end_offset": 265,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "cbeef66e158cdc70bd4cab6e6f5c7052939652ff5341dbd70a3095bab6c195f9",
+        "text": "6178971966",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 344,
+          "end_offset": 354,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "8518a063476a68bc54a55346ba53dfff47e1050df101b178ff44892bf6c5432e",
+        "text": "2392067600",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 424,
+          "end_offset": 434,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "2287805aa5006b6eafbc69c3e66f33ca780eb771a80c6b5b743e486d4599dca5",
+        "text": "2296950450",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 516,
+          "end_offset": 526,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "8a3f907655e9d0f55612e12ec1faf19b21fff1a2fc98baa9f8f68e9dd3d2bfa9",
+        "text": "6339359711",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 608,
+          "end_offset": 618,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "02774523789c4484226e23de686f48e1ada6503f97344d69ba36452d63946563",
+        "text": "نماينده",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 266,
+          "end_offset": 273,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "3f2701025b220294447dc69404a47848c5683a17d7f0bedb44d888e5a63b421b",
+        "text": "رييس هيات مديره",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 303,
+          "end_offset": 318,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "8d073b598ce4a0f8c3c2b31cd233bed68e690148be3720079d4ad08695cd5704",
+        "text": "نماينده",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 355,
+          "end_offset": 362,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "18db3834966af2f7d3c69d152cccd265a507440a463a57576bace04c2bfc4e62",
+        "text": "نايب رييس هيات مديره",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 381,
+          "end_offset": 401,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "16a7306ddba331ca5c1386510928648e7b9f1aa3a89b8b4e3f091608d29f35b9",
+        "text": "نماينده",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 435,
+          "end_offset": 442,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "c3725479e703b9bff43f1d07b8ccf36bc5aa89f96c7e7d0c91ba8de6cdb02d59",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 477,
+          "end_offset": 491,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "a5f187d01e0f9061af049fe25765957f4d9c4cf1e931e9bc3388ee36c6f5aa4f",
+        "text": "نماينده",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 527,
+          "end_offset": 534,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "386dbcf60c101c2489fe06e37ea969169869faf8c03910d8e8745169a612aed4",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 567,
+          "end_offset": 581,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "ab7c6845c667597ed5cb87b3d5f72568f406fd0f8d5968404f3b5af41988236c",
+        "text": "نماينده",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 619,
+          "end_offset": 626,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "ce305f0eeae1551f2c8756f15ab0256729704845985c4ad36a403507ce6a7df6",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 670,
+          "end_offset": 684,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "eaba90b12451286f88eea619eb180e966426cb220daf5a0d78ba78a642da9314",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 687,
+          "end_offset": 695,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "09e48ef912857823cb417421ffc456a88e73f888ef61d08f2b147d3f44fd34bd",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 768,
+          "end_offset": 776,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "74560aae85140b14753527be08fb3763631fc7130f2c750bdf71f0acb16cb524",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 831,
+          "end_offset": 839,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "bcf179e68897207b063f1c056965d52a54e8b207e80e48eec31565a194e3a7ea",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 985,
+          "end_offset": 993,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "ad1f3a05c46978613fab76470ef292af1344a0f90daf361cec318ccf815d2c16",
+        "text": "1399/01/06",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1110,
+          "end_offset": 1120,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "text": "تأمین سرمایه کاردان",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 19,
+          "end_offset": 38,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "c6e9fa95dfdf535427e9a90bc5ec5e400242e128738443463b11a63773b37d5c",
+        "text": "منصور سلطاني",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 233,
+          "end_offset": 245,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_identifier_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "12d4f2df2d7c3ec9b73bdbf3db270a27b94fa155abb3c1c56b9156419e9f8110",
+        "text": "مريم ابراهيمي",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 321,
+          "end_offset": 334,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_identifier_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "a6cb44ffee7d799d473cc564011f93d589a06aba4dd08673298660a02e4b829b",
+        "text": "بهرنگ اسدي",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 404,
+          "end_offset": 414,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_identifier_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "0780647ed525e8042c79db423b0c8dc91d3456f8eee2784a4cc39459922b3d73",
+        "text": "كيومرث شريفي",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 494,
+          "end_offset": 506,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_identifier_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "2f97752c9f668cca9ef4431c7e4f262769addb06bccf0ef786f98a8d62ebfbd3",
+        "text": "يوسف علي شريفي",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 598,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_identifier_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "c310892b6e413d5f10e5f3b7c34e475ba30176d5609cc9d883c88605ed312231",
+        "text": "شركت پردازشگران سامان",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 274,
+          "end_offset": 295,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "94c84798508874c658d936a0b51121ea622d5cb16c477b37225441f713637348",
+        "text": "بانك تجارت",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 363,
+          "end_offset": 373,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "7c3bd7eab3cde162bcb8caa9f56ca107f8c7c7860f3d4a743874da91831ff87d",
+        "text": "شركت سرمايه گذاري ايرانيان",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 443,
+          "end_offset": 469,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "5fd6202f0842022adb8d4508677ee1a663f179e83301364a4ad2576c29249bb0",
+        "text": "شركت مهندسين مشاور تجارت",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 535,
+          "end_offset": 559,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "cd095e723515c3a3ddfcf81fa2fe35aabfb632c1c360d3e68419cff108ec6c49",
+        "text": "شركت اعتبارسنجي حافظ سامان ايرانيان",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 627,
+          "end_offset": 662,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "306b9bc935bf8adf5fbff87b7f7e7c50f10f301b6783705c16f143787ffd4f77",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 184,
+          "end_offset": 210,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "419444752de4249404b6488b026c05b8d120d30e3ff3c37a048d9b663402f581",
+        "text": "اداره ثبت شركت ها و موسسات غيرتجاري",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1025,
+          "end_offset": 1060,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "registrar_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "1ff3bce070ddf46244bb67513964c89fea4f5fe8de589a0b9c3d7f0faf93c86a",
+        "source_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "target_entity_id": "08a44823b35008932361f6663e6964db802251a08664a0dfc7bc8e6c0c6d3aff",
+        "relationship_type": "has_national_id",
+        "evidence_text": "14003835315",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 86,
+          "end_offset": 97,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 19,
+            "end_offset": 38,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 86,
+            "end_offset": 97,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "7f78312c5182b254c27205c8e7e2e997f87109bbbe71a9c889a35d592d5eb3fc",
+        "source_entity_id": "c6e9fa95dfdf535427e9a90bc5ec5e400242e128738443463b11a63773b37d5c",
+        "target_entity_id": "e34b23eedcff53d1333c3932849825e09e3e70a586943a09450c34a86886ce4b",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0035385121",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 255,
+          "end_offset": 265,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 233,
+            "end_offset": 245,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 255,
+            "end_offset": 265,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "1051a3e155bb94b92569716dd8af111f70f5d2d9fc422d2e9684028a0ce7b662",
+        "source_entity_id": "c6e9fa95dfdf535427e9a90bc5ec5e400242e128738443463b11a63773b37d5c",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "منصور سلطاني با كدملي 0035385121 نماينده شركت پردازشگران سامان به سمت رييس هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 233,
+          "end_offset": 321,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "رییس هیات مدیره",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "aa2e7800169e5748b5c5feed6637f8e8d47f1d5d4e11d1a374aae0ab5df0bf66",
+        "source_entity_id": "c6e9fa95dfdf535427e9a90bc5ec5e400242e128738443463b11a63773b37d5c",
+        "target_entity_id": "c310892b6e413d5f10e5f3b7c34e475ba30176d5609cc9d883c88605ed312231",
+        "relationship_type": "represents",
+        "evidence_text": "منصور سلطاني با كدملي 0035385121 نماينده شركت پردازشگران سامان به سمت رييس هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 233,
+          "end_offset": 321,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "8e389b6300a56da90899aee006636ba453f93d63c555e3d1636c9ba12a6afcfa",
+        "source_entity_id": "12d4f2df2d7c3ec9b73bdbf3db270a27b94fa155abb3c1c56b9156419e9f8110",
+        "target_entity_id": "cbeef66e158cdc70bd4cab6e6f5c7052939652ff5341dbd70a3095bab6c195f9",
+        "relationship_type": "has_national_code",
+        "evidence_text": "6178971966",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 344,
+          "end_offset": 354,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 321,
+            "end_offset": 334,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 344,
+            "end_offset": 354,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "c1f1a5d538d4624b3d2e5d4280a2a80fbcabab248d9bceaf9a4dbc1eb222b6c7",
+        "source_entity_id": "12d4f2df2d7c3ec9b73bdbf3db270a27b94fa155abb3c1c56b9156419e9f8110",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "مريم ابراهيمي با كدملي 6178971966 نماينده بانك تجارت به سمت نايب رييس هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 321,
+          "end_offset": 404,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نایب رییس هیات مدیره",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "ae888f8a992206bb6d90b771228de392914a01328614558010891fcbade4b498",
+        "source_entity_id": "12d4f2df2d7c3ec9b73bdbf3db270a27b94fa155abb3c1c56b9156419e9f8110",
+        "target_entity_id": "94c84798508874c658d936a0b51121ea622d5cb16c477b37225441f713637348",
+        "relationship_type": "represents",
+        "evidence_text": "مريم ابراهيمي با كدملي 6178971966 نماينده بانك تجارت به سمت نايب رييس هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 321,
+          "end_offset": 404,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "55483747e1a1c0b7daf348cfcc9ef82e4e514975f9fbc4b84746cb0d78026596",
+        "source_entity_id": "a6cb44ffee7d799d473cc564011f93d589a06aba4dd08673298660a02e4b829b",
+        "target_entity_id": "8518a063476a68bc54a55346ba53dfff47e1050df101b178ff44892bf6c5432e",
+        "relationship_type": "has_national_code",
+        "evidence_text": "2392067600",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 424,
+          "end_offset": 434,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 404,
+            "end_offset": 414,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 424,
+            "end_offset": 434,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "33aff441856f35a53748bee77b43de916037f52be7d60a336b6db68e44399e2d",
+        "source_entity_id": "a6cb44ffee7d799d473cc564011f93d589a06aba4dd08673298660a02e4b829b",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "بهرنگ اسدي با كدملي 2392067600 نماينده شركت سرمايه گذاري ايرانيان به سمت عضو هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 404,
+          "end_offset": 494,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "969fd3ef6d3ef5eb5f9c4a234fe61ac03303c89aa773652e898554a967238c99",
+        "source_entity_id": "a6cb44ffee7d799d473cc564011f93d589a06aba4dd08673298660a02e4b829b",
+        "target_entity_id": "7c3bd7eab3cde162bcb8caa9f56ca107f8c7c7860f3d4a743874da91831ff87d",
+        "relationship_type": "represents",
+        "evidence_text": "بهرنگ اسدي با كدملي 2392067600 نماينده شركت سرمايه گذاري ايرانيان به سمت عضو هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 404,
+          "end_offset": 494,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "a3dfa2e8cc05a7cf910527bd79b1dfcd8df39c07603d5860b0868671735fbd44",
+        "source_entity_id": "0780647ed525e8042c79db423b0c8dc91d3456f8eee2784a4cc39459922b3d73",
+        "target_entity_id": "2287805aa5006b6eafbc69c3e66f33ca780eb771a80c6b5b743e486d4599dca5",
+        "relationship_type": "has_national_code",
+        "evidence_text": "2296950450",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 516,
+          "end_offset": 526,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 494,
+            "end_offset": 506,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 516,
+            "end_offset": 526,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "0b178bb8a373e8c54efab425f19d33a74a0ec3059568d6637ed5265ea2c21ca7",
+        "source_entity_id": "0780647ed525e8042c79db423b0c8dc91d3456f8eee2784a4cc39459922b3d73",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "كيومرث شريفي با كدملي 2296950450 نماينده شركت مهندسين مشاور تجارت به سمت عضو هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 494,
+          "end_offset": 584,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "f67e01d19cd58f7a069986fe253ae67fe91e98526ee9f8f7e705788e00b394b2",
+        "source_entity_id": "0780647ed525e8042c79db423b0c8dc91d3456f8eee2784a4cc39459922b3d73",
+        "target_entity_id": "5fd6202f0842022adb8d4508677ee1a663f179e83301364a4ad2576c29249bb0",
+        "relationship_type": "represents",
+        "evidence_text": "كيومرث شريفي با كدملي 2296950450 نماينده شركت مهندسين مشاور تجارت به سمت عضو هيات مديره و ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 494,
+          "end_offset": 584,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "bf30075dde12d3baba36c44cfd75ee941b644607187c8d06a671fed0ee67488c",
+        "source_entity_id": "2f97752c9f668cca9ef4431c7e4f262769addb06bccf0ef786f98a8d62ebfbd3",
+        "target_entity_id": "8a3f907655e9d0f55612e12ec1faf19b21fff1a2fc98baa9f8f68e9dd3d2bfa9",
+        "relationship_type": "has_national_code",
+        "evidence_text": "6339359711",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 608,
+          "end_offset": 618,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 584,
+            "end_offset": 598,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_19.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 608,
+            "end_offset": 618,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "9c30b403c2b73942d4f9545315d9f3353a3ea897f9f988030a4d254fa517951f",
+        "source_entity_id": "2f97752c9f668cca9ef4431c7e4f262769addb06bccf0ef786f98a8d62ebfbd3",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "يوسف علي شريفي با كدملي 6339359711 نماينده شركت اعتبارسنجي حافظ سامان ايرانيان به سمت عضو هيات مديره و مديرعامل ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 696,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "17f06307a7bd8ae94eb95ca15e90265f42226198f4d96c79a0f800d6ca5db3ff",
+        "source_entity_id": "2f97752c9f668cca9ef4431c7e4f262769addb06bccf0ef786f98a8d62ebfbd3",
+        "target_entity_id": "24efbac5382f1e8e7e3554e5474ffefa95501e06b480fb92ebfb644ef46ca03a",
+        "relationship_type": "holds_position",
+        "evidence_text": "يوسف علي شريفي با كدملي 6339359711 نماينده شركت اعتبارسنجي حافظ سامان ايرانيان به سمت عضو هيات مديره و مديرعامل ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 696,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "769e69e26fbbe00bd72e5bdb3b1e4629cabd361003bcfacce2cb8f3a2ee52d70",
+        "source_entity_id": "2f97752c9f668cca9ef4431c7e4f262769addb06bccf0ef786f98a8d62ebfbd3",
+        "target_entity_id": "cd095e723515c3a3ddfcf81fa2fe35aabfb632c1c360d3e68419cff108ec6c49",
+        "relationship_type": "represents",
+        "evidence_text": "يوسف علي شريفي با كدملي 6339359711 نماينده شركت اعتبارسنجي حافظ سامان ايرانيان به سمت عضو هيات مديره و مديرعامل ",
+        "location": {
+          "file_name": "doc_19.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 696,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "cc8a17e85517bcc9e5128a2966ef2ef17ef407fb12cd97209436505998e6eaae",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 37,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 17
+    }
+  }
+}

@@ -1,0 +1,1213 @@
+{
+  "schema_version": "1.0",
+  "file_name": "doc_02.txt",
+  "file_hash": "553842a4aa690c70f7c0f3ea7b9f2e448d0f2c79390acf1fbe47528b4499ae74",
+  "parsed_document": {
+    "file_name": "doc_02.txt",
+    "file_path": "corpus\\doc_02.txt",
+    "detected_format": "txt",
+    "file_hash": "553842a4aa690c70f7c0f3ea7b9f2e448d0f2c79390acf1fbe47528b4499ae74",
+    "file_size": 2104,
+    "page_count": null,
+    "raw_text": "آگهی تغییرات شرکت  کارگزاری توسعه معاملات کیان شرکت سهامی خاص به شماره ثبت 111128 و شناسه ملی 10101548510\r\n\r\nآگهي تغييرات شركت سهامي خاص كارگزاري توسعه معاملات كيان به شناسه ملي 10101548510 و به شماره ثبت 111128 به استناد صورتجلسه هيئت مديره مورخ 31/01/1402 و مجوز شماره 125622/122 مورخ 09/02/1402 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: خانم مونا حاجي علي اصغر به شماره ملي 0066421888 به سمت رئيس هيات مديره وآقاي محمد رضا دم ثنا به شماره ملي 0014330202 به نمايندگي از گروه مالي كيان (سهامي عام) به شناسه ملي 14005764521 به سمت عضو هيات مديره و آقاي امير وفايي به شماره ملي 0381928160 به نمايندگي از گروه مالي گسترش سرمايه كيان (سهامي خاص) به شناسه ملي 14004547890 نايب رييس هيات مديره و مديرعامل تا تاريخ 21/08/1403انتخاب گرديدند . كليه اسناد و اوراق بهادار و تعهدآور شركت از قبيل چك، سفته، برات، قراردادها و عقود اسلامي و اقامه كليه دعاوي اعم از حقوقي و كيفري نزد كليه مراجع قانوني و قضايي، شبه قضايي و غير قضايي به شرح بند 17 ماده 40 اساسنامه شركت، با امضاي مديرعامل و يك عضو هيات مديره و در غياب مديرعامل با امضاي دو عضو هيات مديره همراه با مهر شركت معتبر است. اوراق و اسناد عادي و اداري شركت با امضاء منفرد مديرعامل يا يكي از اعضاء هيات مديره همراه با مهر شركت معتبر است.\r\n\r\nروزنامه رسمی شماره 22772 تهران — تاریخ انتشار 1402/03/08\r\n",
+    "text_blocks": [
+      {
+        "text": "آگهی تغییرات شرکت  کارگزاری توسعه معاملات کیان شرکت سهامی خاص به شماره ثبت 111128 و شناسه ملی 10101548510\r\n",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 0,
+          "end_offset": 107,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "آگهي تغييرات شركت سهامي خاص كارگزاري توسعه معاملات كيان به شناسه ملي 10101548510 و به شماره ثبت 111128 به استناد صورتجلسه هيئت مديره مورخ 31/01/1402 و مجوز شماره 125622/122 مورخ 09/02/1402 سازمان بورس و اوراق بهادار تصميمات ذيل اتخاذ شد: خانم مونا حاجي علي اصغر به شماره ملي 0066421888 به سمت رئيس هيات مديره وآقاي محمد رضا دم ثنا به شماره ملي 0014330202 به نمايندگي از گروه مالي كيان (سهامي عام) به شناسه ملي 14005764521 به سمت عضو هيات مديره و آقاي امير وفايي به شماره ملي 0381928160 به نمايندگي از گروه مالي گسترش سرمايه كيان (سهامي خاص) به شناسه ملي 14004547890 نايب رييس هيات مديره و مديرعامل تا تاريخ 21/08/1403انتخاب گرديدند . كليه اسناد و اوراق بهادار و تعهدآور شركت از قبيل چك، سفته، برات، قراردادها و عقود اسلامي و اقامه كليه دعاوي اعم از حقوقي و كيفري نزد كليه مراجع قانوني و قضايي، شبه قضايي و غير قضايي به شرح بند 17 ماده 40 اساسنامه شركت، با امضاي مديرعامل و يك عضو هيات مديره و در غياب مديرعامل با امضاي دو عضو هيات مديره همراه با مهر شركت معتبر است. اوراق و اسناد عادي و اداري شركت با امضاء منفرد مديرعامل يا يكي از اعضاء هيات مديره همراه با مهر شركت معتبر است.\r\n",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 109,
+          "end_offset": 1188,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "block_type": "line"
+      },
+      {
+        "text": "روزنامه رسمی شماره 22772 تهران — تاریخ انتشار 1402/03/08\r\n",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1190,
+          "end_offset": 1248,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "block_type": "line"
+      }
+    ],
+    "tables": [],
+    "status": "success",
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "encoding": "utf-8",
+      "character_count": 1248,
+      "line_count": 5,
+      "block_count": 3,
+      "original_extension": ".txt",
+      "detected_format": "txt",
+      "parser_name": "TXTParser"
+    }
+  },
+  "raw_extraction": {
+    "file_name": "doc_02.txt",
+    "file_hash": "553842a4aa690c70f7c0f3ea7b9f2e448d0f2c79390acf1fbe47528b4499ae74",
+    "detected_format": "txt",
+    "status": "success",
+    "entities": [
+      {
+        "entity_id": "25a8144d8da9eac9a17db9d28a51756a4df27e224004893d84f750ff99e9d8dd",
+        "text": "10101548510",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 94,
+          "end_offset": 105,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "c8ace3d9a7123498a97131e0dcc708f0d59b51c80ef5d1584e7958009af6b0a1",
+        "text": "111128",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 75,
+          "end_offset": 81,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "text": "31/01/1402",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 247,
+          "end_offset": 257,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "4b75c7bb9119dd43c3e81b0fe6db0c60688d61bf173854c2c94845bd5db545f0",
+        "text": "09/02/1402",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 287,
+          "end_offset": 297,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "275904d73fd4257151d6330f2afb1dafbf7af29a3636b300b13ed2e4eeac8a7c",
+        "text": "21/08/1403",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 716,
+          "end_offset": 726,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "be1b115cbfa9c7a4b5ab79b6fee698f3fdff83b03bb455ea244d308c3ffce39c",
+        "text": "10101548510",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 178,
+          "end_offset": 189,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "f65ed3131891bad57f72c37213558dabb90acbfacfe77cf034262d6d0cc86b41",
+        "text": "14005764521",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 519,
+          "end_offset": 530,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "3ce2d57ac08a9fb0415ebca5b03896b5c9dc7f23589f8710820a747cbaa6f7b2",
+        "text": "14004547890",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 663,
+          "end_offset": 674,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_id"
+      },
+      {
+        "entity_id": "8b0bc65486d9ef85fc6e06213612f686631080b4c1b07bcb4ed70f147ea11ef5",
+        "text": "0066421888",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 384,
+          "end_offset": 394,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "dbd289f09a8c8f800cdeddfffafcdb014941508efb3b4891ea12b0e58aea5624",
+        "text": "0014330202",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 453,
+          "end_offset": 463,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "d2f31439ebb0dd5c9dac0be6f32e388ccea8c3880cb1cf63a5e40f9f8e5718ac",
+        "text": "0381928160",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 594,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "national_code"
+      },
+      {
+        "entity_id": "604df1bd67d92f50002274af84c2c5a2f547a778813b82640df24809a08ee746",
+        "text": "111128",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 205,
+          "end_offset": 211,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "registration_number"
+      },
+      {
+        "entity_id": "fccb1e65511622e71fafd4686f965aaf1c289711a6ef98913759e2a63bdd58ee",
+        "text": "رئيس هيات مديره",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 402,
+          "end_offset": 417,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "75f9e3ef9431bb3a8399ab2767ea5ad2bb745bbf9884d393f64c2852d455f955",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 538,
+          "end_offset": 552,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "b191fda61ec5e46bcdef2e673a458f41668a53e3f71d22c61ed295a1eff3282a",
+        "text": "نايب رييس هيات مديره",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 675,
+          "end_offset": 695,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "c3f93e4dce30c4d3ed426711abbca2b70862fca11a1ef8da34237a272d86971d",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 698,
+          "end_offset": 706,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "62a981921be9f0af088f8ffe5e6fb3b21fcfad0cb46c1c6bea84e847d2b2c860",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 971,
+          "end_offset": 979,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "994c98e1ffc1cd0556db765c57923a6d9d13724c26d3d34ab3dae390808aa2b6",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 985,
+          "end_offset": 999,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "b192de7b3710bdd6f32bd43817805fa0427e1f1ddf8c89e59236bf2d71a67c01",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1010,
+          "end_offset": 1018,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "98db633c6dad2f9fe37b87922cbaa59bd1523c804e0d783b4b6045b2bf4c9cdc",
+        "text": "عضو هيات مديره",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1031,
+          "end_offset": 1045,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "c9c742b8f091a8ce65952d5ed8a569b0541f2fbe8c8b469bc65d84c018329786",
+        "text": "مديرعامل",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1122,
+          "end_offset": 1130,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "role"
+      },
+      {
+        "entity_id": "1a722f4c39f03216725185caa92ad913607a1c9a6637d5203ff44d922ed064e9",
+        "text": "1402/03/08",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 1236,
+          "end_offset": 1246,
+          "bbox": null,
+          "section": "line_5"
+        },
+        "extraction_method": "regex",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "date"
+      },
+      {
+        "entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "text": "کارگزاری توسعه معاملات کیان",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 19,
+          "end_offset": 46,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "08884d51f40a69de4d810248936f90314ec68d5141155fb98bc0efa3366ff045",
+        "text": "كارگزاري توسعه معاملات كيان",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 137,
+          "end_offset": 164,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "legal_company_header",
+        "metadata": {
+          "offset_scope": "document",
+          "document_subject_candidate": true
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "353ccfd92f34d3cd4bbf2dd35669d13b3ac82a4967329f5632ed3b296029bd13",
+        "text": "مونا حاجي علي اصغر",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 352,
+          "end_offset": 370,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "30b4d98fd720939c7600d7e94bf665d6690358319ed4d37282323081bdf3561d",
+        "text": "محمد رضا دم ثنا",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 424,
+          "end_offset": 439,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "76df4c1711d6ab1c37926a999bdabe8eb5de1cc45e5e97d27ee15231a74d0b7a",
+        "text": "امير وفايي",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 560,
+          "end_offset": 570,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "person_title_identifier",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "person"
+      },
+      {
+        "entity_id": "6c370aa87176e17c28d3bae27709ea7ec82107e0c0989509b985754c1f956a02",
+        "text": "گروه مالي كيان",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 479,
+          "end_offset": 493,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "b0c3ff2e4acc47b90f332e28395ae82d29cdfebf633db1fd2dfc4eb84d07f3e9",
+        "text": "گروه مالي گسترش سرمايه كيان",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 610,
+          "end_offset": 637,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "representation_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      },
+      {
+        "entity_id": "2c47649426773c2e4f7c9b20e63d1a98f00861a05767cd8466bb73b1f47053e9",
+        "text": "سازمان بورس و اوراق بهادار",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 298,
+          "end_offset": 324,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "extraction_method": "regulator_context",
+        "metadata": {
+          "offset_scope": "document"
+        },
+        "type": "organisation"
+      }
+    ],
+    "relationships": [
+      {
+        "relationship_id": "c4eb35cbc25f74eaa006e9534fae75a4f9c2197db232da3ac3bae363a1f1e081",
+        "source_entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "target_entity_id": "25a8144d8da9eac9a17db9d28a51756a4df27e224004893d84f750ff99e9d8dd",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10101548510",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 94,
+          "end_offset": 105,
+          "bbox": null,
+          "section": "line_1"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 19,
+            "end_offset": 46,
+            "bbox": null,
+            "section": "line_1"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 94,
+            "end_offset": 105,
+            "bbox": null,
+            "section": "line_1"
+          }
+        }
+      },
+      {
+        "relationship_id": "7d1a935ffa1fe97fbf554c5c4490f4d5fba5fa4c601fe5ede9275140cff925ba",
+        "source_entity_id": "08884d51f40a69de4d810248936f90314ec68d5141155fb98bc0efa3366ff045",
+        "target_entity_id": "be1b115cbfa9c7a4b5ab79b6fee698f3fdff83b03bb455ea244d308c3ffce39c",
+        "relationship_type": "has_national_id",
+        "evidence_text": "10101548510",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 178,
+          "end_offset": 189,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 137,
+            "end_offset": 164,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 178,
+            "end_offset": 189,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "bb1b5ee0c2dc68371ca38de1580f34b122ec3b718b440f58494357a901bacc1b",
+        "source_entity_id": "6c370aa87176e17c28d3bae27709ea7ec82107e0c0989509b985754c1f956a02",
+        "target_entity_id": "f65ed3131891bad57f72c37213558dabb90acbfacfe77cf034262d6d0cc86b41",
+        "relationship_type": "has_national_id",
+        "evidence_text": "14005764521",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 519,
+          "end_offset": 530,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 479,
+            "end_offset": 493,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 519,
+            "end_offset": 530,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "fd09f75c813e6c3dc57bf540e5f74a225e2241577f4f9df80a020c98b34fbe2d",
+        "source_entity_id": "b0c3ff2e4acc47b90f332e28395ae82d29cdfebf633db1fd2dfc4eb84d07f3e9",
+        "target_entity_id": "3ce2d57ac08a9fb0415ebca5b03896b5c9dc7f23589f8710820a747cbaa6f7b2",
+        "relationship_type": "has_national_id",
+        "evidence_text": "14004547890",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 663,
+          "end_offset": 674,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 610,
+            "end_offset": 637,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 663,
+            "end_offset": 674,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "80071a3d91e684c9e52f72ca9227a7a6067dd7d00bf099b4434bd76e9779e259",
+        "source_entity_id": "353ccfd92f34d3cd4bbf2dd35669d13b3ac82a4967329f5632ed3b296029bd13",
+        "target_entity_id": "8b0bc65486d9ef85fc6e06213612f686631080b4c1b07bcb4ed70f147ea11ef5",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0066421888",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 384,
+          "end_offset": 394,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 352,
+            "end_offset": 370,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 384,
+            "end_offset": 394,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "72988ac4fb94462aecb1d2bed49df68dc5c0ade476235eb42171af9f893c2f6b",
+        "source_entity_id": "353ccfd92f34d3cd4bbf2dd35669d13b3ac82a4967329f5632ed3b296029bd13",
+        "target_entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "relationship_type": "holds_position",
+        "evidence_text": "مونا حاجي علي اصغر به شماره ملي 0066421888 به سمت رئيس هيات مديره وآقاي ",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 352,
+          "end_offset": 424,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "رئیس هیات مدیره",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "65e85b778fbe0ca5b8a684242c894990dd0867534b5d8c285580e0fe9fce02ca",
+        "source_entity_id": "30b4d98fd720939c7600d7e94bf665d6690358319ed4d37282323081bdf3561d",
+        "target_entity_id": "dbd289f09a8c8f800cdeddfffafcdb014941508efb3b4891ea12b0e58aea5624",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0014330202",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 453,
+          "end_offset": 463,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 424,
+            "end_offset": 439,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 453,
+            "end_offset": 463,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "1f420cc9adbe9edcd49264c0b9e721ec1e47af838653508dc24e112560e12e62",
+        "source_entity_id": "30b4d98fd720939c7600d7e94bf665d6690358319ed4d37282323081bdf3561d",
+        "target_entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "relationship_type": "holds_position",
+        "evidence_text": "محمد رضا دم ثنا به شماره ملي 0014330202 به نمايندگي از گروه مالي كيان (سهامي عام) به شناسه ملي 14005764521 به سمت عضو هيات مديره و آقاي ",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 424,
+          "end_offset": 560,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "عضو هیات مدیره",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "eb81a3b423f9a8ba46693d86aed33f052aa8c96d955d52a3cbcbf99be099aebb",
+        "source_entity_id": "30b4d98fd720939c7600d7e94bf665d6690358319ed4d37282323081bdf3561d",
+        "target_entity_id": "6c370aa87176e17c28d3bae27709ea7ec82107e0c0989509b985754c1f956a02",
+        "relationship_type": "represents",
+        "evidence_text": "محمد رضا دم ثنا به شماره ملي 0014330202 به نمايندگي از گروه مالي كيان (سهامي عام) به شناسه ملي 14005764521 به سمت عضو هيات مديره و آقاي ",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 424,
+          "end_offset": 560,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "4f9a904f056509bc0f88085c67a9d3dd98cb3a035d84a6cd958f268ab1c5a638",
+        "source_entity_id": "76df4c1711d6ab1c37926a999bdabe8eb5de1cc45e5e97d27ee15231a74d0b7a",
+        "target_entity_id": "d2f31439ebb0dd5c9dac0be6f32e388ccea8c3880cb1cf63a5e40f9f8e5718ac",
+        "relationship_type": "has_national_code",
+        "evidence_text": "0381928160",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 584,
+          "end_offset": 594,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": null,
+        "date_entity_id": null,
+        "metadata": {
+          "method": "identifier_association",
+          "source_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 560,
+            "end_offset": 570,
+            "bbox": null,
+            "section": "line_3"
+          },
+          "identifier_location": {
+            "file_name": "doc_02.txt",
+            "page": null,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "column": null,
+            "start_offset": 584,
+            "end_offset": 594,
+            "bbox": null,
+            "section": "line_3"
+          }
+        }
+      },
+      {
+        "relationship_id": "1a1c99757f80b37a3b16f5d418e2fb627524bf35d30fa38b6dcf4f1285a801f3",
+        "source_entity_id": "76df4c1711d6ab1c37926a999bdabe8eb5de1cc45e5e97d27ee15231a74d0b7a",
+        "target_entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "relationship_type": "holds_position",
+        "evidence_text": "امير وفايي به شماره ملي 0381928160 به نمايندگي از گروه مالي گسترش سرمايه كيان (سهامي خاص) به شناسه ملي 14004547890 نايب رييس هيات مديره و مديرعامل تا تاريخ 21/08/1403",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 560,
+          "end_offset": 726,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نایب رییس هیات مدیره",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "70473179511590ce79caeb30cf03baacf82c35f6d221071172f88bc3aac631be",
+        "source_entity_id": "76df4c1711d6ab1c37926a999bdabe8eb5de1cc45e5e97d27ee15231a74d0b7a",
+        "target_entity_id": "cbc6d952486acc357c916f9e314bb1058d5636c5cbf1c430e53f83ca1a3573f6",
+        "relationship_type": "holds_position",
+        "evidence_text": "امير وفايي به شماره ملي 0381928160 به نمايندگي از گروه مالي گسترش سرمايه كيان (سهامي خاص) به شناسه ملي 14004547890 نايب رييس هيات مديره و مديرعامل تا تاريخ 21/08/1403",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 560,
+          "end_offset": 726,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "مدیرعامل",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "person_clause_role",
+          "offset_scope": "document"
+        }
+      },
+      {
+        "relationship_id": "7fbf7e19a06f2d264fcfc4658bb3dcacc0a5647246b26c31502640d84c9835be",
+        "source_entity_id": "76df4c1711d6ab1c37926a999bdabe8eb5de1cc45e5e97d27ee15231a74d0b7a",
+        "target_entity_id": "b0c3ff2e4acc47b90f332e28395ae82d29cdfebf633db1fd2dfc4eb84d07f3e9",
+        "relationship_type": "represents",
+        "evidence_text": "امير وفايي به شماره ملي 0381928160 به نمايندگي از گروه مالي گسترش سرمايه كيان (سهامي خاص) به شناسه ملي 14004547890 نايب رييس هيات مديره و مديرعامل تا تاريخ 21/08/1403",
+        "location": {
+          "file_name": "doc_02.txt",
+          "page": null,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "column": null,
+          "start_offset": 560,
+          "end_offset": 726,
+          "bbox": null,
+          "section": "line_3"
+        },
+        "role": "نماینده",
+        "date_entity_id": "afe58c23150e9996ec0ed9abd246f5453379de53634407c6c1d9074e48642429",
+        "metadata": {
+          "method": "representation_clause",
+          "offset_scope": "document"
+        }
+      }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {
+      "entity_count": 30,
+      "extraction_engine": "relationship_v5",
+      "pdf_table_context_applied": false,
+      "relationship_count": 13
+    }
+  }
+}

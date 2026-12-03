@@ -296,4 +296,276 @@ Use pytest for automated regression testing and corpus-level integration testing
 | DOCX parsing | 3 |
 | HTML parsing | 3 |
 | Parser registry | 4 |
-|
+|## Development Session — December 4, 2026
+
+### Decision 11 — Persian Text Normalization with Source Preservation
+
+**Problem**
+
+The corpus contains Arabic and Persian character variants, Persian and Arabic digits, Unicode presentation forms, zero-width characters, inconsistent whitespace, and mixed punctuation.
+
+**Decision**
+
+Implement a deterministic Persian normalization layer using Unicode normalization and explicit character mappings.
+
+Maintain an offset mapping between normalized characters and the original extracted text.
+
+**Rationale**
+
+Normalization improves matching consistency, but the assessment requires preservation of original extraction evidence. Directly replacing source text would compromise traceability.
+
+**Verification**
+
+- 28 normalization tests passed.
+- Original source spans were successfully recovered.
+- Persian digits and Arabic character variants were normalized.
+- Original source text remained unchanged.
+
+**Limitation**
+
+Normalization does not independently solve the reading-order problems observed in Persian PDF documents.
+
+---
+
+### Decision 12 — Deterministic Rule-Based Information Extraction
+
+**Problem**
+
+The corpus contains legal notices, financial disclosures, corporate announcements, and structured tables requiring extraction of multiple information categories.
+
+**Decision**
+
+Implement regular-expression and context-based extraction rather than introducing an external language model.
+
+**Rationale**
+
+The dataset is relatively small, the implementation runs locally, and deterministic rules provide explainability, reproducibility, and direct source attribution.
+
+**Initial Result**
+
+The first extraction engine produced 188 raw mentions across eight information categories.
+
+**Observed Failure**
+
+Financial amounts and national identifiers were frequently missed when their labels and values appeared in separate PDF table cells.
+
+The initial implementation extracted only four financial amount mentions.
+
+---
+
+### Decision 13 — Context-Aware PDF and Table Extraction
+
+**Problem**
+
+Persian PDF content exhibited reversed character order, reversed word order, split tables, and numeric values separated from their semantic headers.
+
+**Decision**
+
+Introduce a separate PDF text interpretation layer and context-aware table extraction.
+
+Use recognizable header vocabulary to detect visual RTL reversal. Associate numeric cells with semantic column headers where sufficient structural evidence exists.
+
+**Verification**
+
+The second extraction engine produced 279 raw mentions.
+
+Observed improvements included:
+
+- Recovery of the CEO name and national code in doc_16.pdf.
+- Recovery of three financial amounts in doc_17.pdf.
+- Extraction of seven people and seven organisations from the board table in doc_09.pdf.
+
+**Limitation**
+
+An increase in extraction count does not establish an increase in precision or recall.
+
+Table layout inference remains heuristic, and historical versus newly appointed representatives are not always distinguishable.
+
+---
+
+### Decision 14 — Context-Based Named Entity Recognition
+
+**Problem**
+
+Scalar extraction identifies dates, amounts, and identifiers but does not adequately identify people and organisations.
+
+**Decision**
+
+Implement Persian legal-language patterns using personal titles, identifier labels, representation expressions, corporate headers, and auditing terminology.
+
+**Result**
+
+The third extraction engine produced 354 raw mentions, including:
+
+- 73 organisation mentions.
+- 27 person mentions.
+
+**Observed Errors**
+
+- A reversed aggregate label in doc_15.pdf was incorrectly classified as an organisation.
+- A newspaper name in doc_18.txt included additional descriptive words.
+- The corporate identifier pattern initially missed identifiers introduced by the expression “شماره ملی” in doc_20.txt.
+- The nominal share value in doc_11.txt was initially missed.
+
+**Response**
+
+Introduce a refinement layer for aggregate labels, additional corporate identifier expressions, and nominal financial amounts.
+
+The newspaper boundary rule was also revised, but its correctness requires further verification.
+
+---
+
+### Decision 15 — Evidence-Backed Relationship Extraction
+
+**Problem**
+
+Recognizing people and organisations independently does not establish meaningful connections between them.
+
+**Decision**
+
+Extract relationships using legal clauses, nearby identifiers, representation expressions, role patterns, and structured table rows.
+
+The implemented relationship categories are:
+
+- holds_position
+- represents
+- audits
+- has_national_id
+- has_national_code
+
+**Result**
+
+The extraction pipeline produced 114 raw relationships:
+
+- 31 corporate identifier associations.
+- 27 personal identifier associations.
+- 31 position relationships.
+- 20 representation relationships.
+- 5 auditing relationships.
+
+**Verification**
+
+A person appearing in doc_19.txt and doc_20.txt was associated with the same national code and different corporate positions.
+
+**Limitation**
+
+Financial, shareholding, and some historical relationships remain incomplete. Ambiguous relationship dates are not automatically assigned.
+
+---
+
+### Decision 16 — Raw JSON as the Authoritative Extraction Layer
+
+**Problem**
+
+Entity resolution and database normalization could otherwise overwrite or obscure original extraction results.
+
+**Decision**
+
+Persist each document's extracted text, table cells, metadata, entity mentions, relationships, source locations, warnings, and errors in independent UTF-8 JSON files.
+
+Maintain a separate manifest containing corpus-level statistics.
+
+Build the SQL database exclusively from these persisted extraction results.
+
+**Verification**
+
+- 20 document JSON files generated.
+- One corpus manifest generated.
+- 359 raw entity mentions preserved.
+- 114 raw relationships preserved.
+- 12 storage tests passed.
+- Repeated export of the same document produced identical file content.
+
+**Limitation**
+
+The JSON layer preserves extracted evidence but does not guarantee semantic correctness or complete recovery of the source document.
+
+---
+
+### Decision 17 — Identifier-First Entity Resolution
+
+**Problem**
+
+The same legal entity may appear under different names across documents. Personal names may also recur across multiple corporate notices.
+
+**Decision**
+
+Use national identifiers as primary identity keys.
+
+Preserve alternative names as aliases. Associate unidentified organisations through exact normalized name matching when no identifier conflict is observed.
+
+Do not automatically merge unidentified people solely on name similarity.
+
+**Verification**
+
+Three different brokerage names were resolved to one corporate identity using a shared national identifier.
+
+A person appearing in two corporate notices was resolved to one personal identity using a shared national code.
+
+**Limitation**
+
+Identifiers are checked for structural validity but not full checksum validity.
+
+Exact-name organisation matching without explicit identifiers is heuristic and may produce incorrect merges.
+
+---
+
+### Decision 18 — SQLite Relational Storage
+
+**Decision**
+
+Use SQLite as the relational database because it provides portable, local, serverless storage.
+
+Separate canonical identities, raw mentions, raw relationships, resolved relationships, aliases, and relationship evidence.
+
+Preserve identifiers as text to avoid losing leading zeros.
+
+Build a fresh database and replace the previous successful database only after integrity validation.
+
+**Observed Result**
+
+- Documents: 20
+- Canonical entities: 66
+- Organisations: 42
+- People: 24
+- Aliases: 73
+- Raw mentions: 359
+- Raw relationships: 114
+- Resolved organisational relationships: 56
+- Foreign key violations: 0
+- Database integrity: OK
+
+The absence of database integrity errors does not establish semantic correctness of all extracted or resolved identities.
+
+---
+
+### Decision 19 — Single-Command Pipeline and SQL Queries
+
+**Decision**
+
+Expose the complete processing workflow through:
+
+`python run.py corpus/`
+
+The command performs document parsing, information extraction, raw JSON export, entity resolution, SQLite database construction, SQL query execution, and report generation.
+
+Provide separate SQL queries for:
+
+- People connected to more than one organisation.
+- People holding positions in more than one company.
+
+**Verification**
+
+The general query returned 17 people connected to multiple organisations.
+
+The position-specific query returned one person holding positions in two different companies.
+
+Two consecutive pipeline executions produced identical database record counts.
+
+---
+
+### Decision 20 — Integration Testing and Idempotency
+
+**Decision**
+
+Add automated database integration tests covering raw evidence preservation, referential integrity, identifier uniqueness, alias resolution, cross-document identity resolution
