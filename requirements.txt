@@ -1,7 +1,8 @@
-PyMuPDF
-python-docx
-openpyxl
-beautifulsoup4
-pytest
-streamlit
-plotly
+PyMuPDF==1.28.2
+python-docx==1.2.0
+openpyxl==3.1.5
+beautifulsoup4==4.15.0
+pytest==9.2.0
+streamlit==1.65.0
+plotly==7.2.0
+pandas==2.3.3
