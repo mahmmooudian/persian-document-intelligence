@@ -1,11 +1,12 @@
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.env
-.streamlit/secrets.toml
-.vscode/
-.DS_Store
-Thumbs.db
+# Generated diagnostic reports
+outputs/reports/audit/
+outputs/reports/extraction_tests.xml
+outputs/reports/raw_storage_tests.xml
+outputs/reports/language_analysis.txt
+outputs/reports/named_entities.txt
+outputs/reports/relationships.txt
+
+# SQLite temporary files
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
