@@ -582,7 +582,56 @@ It is intended exclusively for authorized assessment reviewers.
 The corpus, generated outputs, and associated information must not be redistributed through a public repository.
 
 ---
+---
 
+## 19. Interactive Intelligence Dashboard
+
+The project includes an optional local Streamlit dashboard for visual exploration of extracted information, canonical identities, organisational relationships, and source evidence.
+
+### Launch the Dashboard
+
+First, generate the structured database:
+
+```bash
+python run.py corpus/
+```
+
+Then launch the dashboard:
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the following address in your browser:
+
+`http://localhost:8501`
+
+### Dashboard Modules
+
+| Module | Capabilities |
+|---|---|
+| Overview | Extraction statistics and document processing coverage |
+| Document Explorer | Original PDF previews, Persian text, tables, entities and raw JSON |
+| Entity Explorer | Canonical identity search, aliases and source evidence |
+| Relationship Explorer | Interactive relationship graphs and supporting evidence |
+| SQL Analytics | Required analytical queries and CSV export |
+| Quality Assessment | Automated test results, database integrity and known limitations |
+
+### Design Principles
+
+- Dark analytical interface
+- Right-to-left Persian document rendering
+- Database-driven statistics
+- Interactive Plotly visualizations
+- Read-only SQLite access
+- Local execution without external AI services
+- Preservation of source evidence
+
+The dashboard is an optional presentation layer. The core processing pipeline remains independently executable through the command-line interface.
+
+The application is configured to bind to localhost because the assessment corpus contains confidential information.
+
+---
 ## Author
 
 **Amir Mohammad Mahmoudian**
