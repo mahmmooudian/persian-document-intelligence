@@ -2,53 +2,64 @@
 
 ### Evidence-Preserving Information Extraction, Entity Resolution and Relational Analytics for Persian Documents
 
-**Data Engineering · Natural Language Processing · Document Intelligence · Information Extraction · Entity Resolution · SQL Analytics**
+**Natural Language Processing · Document Intelligence · Data Engineering · Information Extraction · Entity Resolution · Software Engineering**
 
+[![Engineering CI](https://github.com/mahmmooudian/persian-document-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/mahmmooudian/persian-document-intelligence/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Streamlit](https://img.shields.io/badge/Interface-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Plotly](https://img.shields.io/badge/Visualization-Plotly-3F4F75?logo=plotly&logoColor=white)](https://plotly.com/python/)
 [![Tests](https://img.shields.io/badge/Recorded%20Tests-120%20Passed-brightgreen)](#24-testing-and-quality-assurance)
 [![Architecture](https://img.shields.io/badge/Architecture-Modular-2563EB)](#5-system-architecture)
 [![Execution](https://img.shields.io/badge/Execution-Local-0891B2)](#25-reproducibility)
-[![Status](https://img.shields.io/badge/Status-Functional%20Prototype-7C3AED)](#26-known-limitations)
+[![Status](https://img.shields.io/badge/Status-Engineering%20Prototype-7C3AED)](#26-known-limitations)
 
 ---
 
 ## 1. Executive Summary
 
-Persian Document Intelligence (PDI) is a local, evidence-preserving document intelligence system designed to transform heterogeneous Persian documents into structured, traceable and queryable information.
+Persian Document Intelligence (PDI) is a local, evidence-preserving document intelligence system designed to transform heterogeneous Persian-language documents into structured, traceable, and queryable information.
 
-The system processes unstructured and semi-structured documents, identifies relevant entities, extracts relationships, resolves cross-document identities and constructs a relational intelligence database.
+The project combines deterministic Natural Language Processing, contextual information extraction, cross-document entity resolution, relational database construction, and interactive analytics within a modular software architecture.
 
-PDI addresses several challenges commonly encountered in Persian corporate, administrative, legal and financial documents:
+The system addresses challenges commonly encountered in Persian corporate, administrative, legal, and financial documents:
 
-- Heterogeneous document formats
-- Persian and Arabic Unicode variations
-- Inconsistent numerical representations
-- Reversed Persian PDF reading order
-- Semi-structured document layouts
-- Complex tabular information
-- Ambiguous entity identities
-- Alternative organisational names
-- Cross-document relationships
-- Preservation of original source evidence
+- Heterogeneous document formats.
+- Persian and Arabic Unicode variations.
+- Right-to-left document representations.
+- Visually reversed PDF text.
+- Inconsistent numerical representations.
+- Semi-structured financial information.
+- Complex document tables.
+- Ambiguous person and organisation identities.
+- Alternative organisational names.
+- Cross-document relationships.
+- Preservation of original source evidence.
 
-The architecture combines deterministic natural language processing, contextual document interpretation, rule-based information extraction, identifier-first entity resolution and relational data engineering.
+The core pipeline operates locally without requiring a GPU, an external Large Language Model, a commercial AI API, or a remote database server.
 
-The core pipeline does not require a large language model, external AI API, GPU or cloud inference service.
+An independent Streamlit presentation layer provides interactive exploration of documents, extracted entities, canonical identities, organisational relationships, source evidence, and analytical results.
 
-An optional Streamlit dashboard provides interactive access to document evidence, extracted information, canonical identities, organisational relationships and analytical queries.
+PDI is designed around the following principles:
 
-The project prioritizes explainability, reproducibility, data integrity and conservative handling of ambiguity over unsupported assumptions about extraction accuracy.
+- Evidence preservation.
+- Deterministic processing.
+- Explainable information extraction.
+- Conservative identity resolution.
+- Relational integrity.
+- Reproducible data processing.
+- Modular software architecture.
+- Transparent engineering validation.
+
+The project represents an evidence-oriented document intelligence engineering prototype rather than a production-certified intelligence platform.
 
 ---
 
 ## 2. Project at a Glance
 
-### 2.1 Observed Pipeline Results
+### 2.1 Recorded Engineering Results
 
-The following measurements were recorded during local execution against a 20-document reference corpus.
+The following results were recorded during local execution against a heterogeneous reference corpus containing 20 documents.
 
 | Metric | Recorded Result |
 |---|---:|
@@ -56,6 +67,7 @@ The following measurements were recorded during local execution against a 20-doc
 | Successfully processed documents | 19 |
 | Partially processed documents | 1 |
 | Failed documents | 0 |
+| Successful processing rate | 95% |
 | Raw entity mentions | 359 |
 | Raw relationships | 114 |
 | Canonical entities | 66 |
@@ -66,41 +78,58 @@ The following measurements were recorded during local execution against a 20-doc
 | Relationship evidence records | 56 |
 | People connected to multiple organisations | 17 |
 | People holding positions in multiple companies | 1 |
-| Database tables | 10 |
+| Relational database tables | 10 |
 | Foreign key violations | 0 |
 | Recorded resolution warnings | 0 |
-| Recorded automated tests passed | 120 / 120 |
+| Historical automated tests passed | 120 / 120 |
 | Recorded pipeline execution time | 2.047 seconds |
 
-These measurements describe a recorded local execution.
+These measurements describe a recorded reference execution.
 
-They are not guarantees of extraction accuracy, production throughput or performance on unseen document collections.
+Processing completion, extracted entity counts, database integrity, and software test results must not be interpreted as corpus-wide information extraction accuracy.
 
-### 2.2 Core Capabilities
+### 2.2 Capability Matrix
 
-| Capability | Implementation |
+| Capability | Implementation Status |
 |---|---|
-| Multi-format document ingestion | Supported |
-| Content-based format detection | Supported |
-| Persian text normalization | Supported |
-| Source offset preservation | Supported |
-| Context-aware table extraction | Supported |
+| Multi-format document ingestion | Implemented |
+| Content-based format detection | Implemented |
+| Unified document representation | Implemented |
+| Persian Unicode normalization | Implemented |
+| Source offset preservation | Implemented |
+| Context-aware table extraction | Implemented |
 | Named entity extraction | Rule-based |
 | Relationship extraction | Rule-based and contextual |
 | Cross-document entity resolution | Identifier-first |
-| Entity alias management | Supported |
-| Evidence-preserving JSON storage | Supported |
-| Relational database construction | Supported |
-| SQL relationship analytics | Supported |
-| Interactive dashboard | Supported |
-| Automated testing | Supported |
-| OCR | Not implemented |
-| External LLM dependency | Not required |
+| Entity alias management | Implemented |
+| Evidence-preserving JSON storage | Implemented |
+| Relational database construction | Implemented |
+| SQL relationship analytics | Implemented |
+| Interactive dashboard | Implemented |
+| Automated software tests | Implemented |
+| GitHub Actions CI | Configured |
+| Optical Character Recognition | Not implemented |
+| Native XLSX parsing | Not implemented |
+| Multi-user authentication | Not implemented |
+| External LLM requirement | None |
+
+### 2.3 Engineering Documentation
+
+| Document | Purpose |
+|---|---|
+| [README.md](README.md) | System architecture, installation, usage, and engineering overview |
+| [UNDERSTANDING.md](UNDERSTANDING.md) | Data understanding and engineering requirements |
+| [DECISIONS.md](DECISIONS.md) | Architecture Decision Records |
+| [CHECK.md](CHECK.md) | Engineering validation and extraction quality evaluation |
+| [requirements.txt](requirements.txt) | Recorded Python dependency versions |
+| [ci.yml](.github/workflows/ci.yml) | Automated continuous integration workflow |
 
 ---
 
 ## 3. Table of Contents
 
+- [Executive Summary](#1-executive-summary)
+- [Project at a Glance](#2-project-at-a-glance)
 - [Problem Definition](#4-problem-definition)
 - [System Architecture](#5-system-architecture)
 - [Document Processing Pipeline](#6-document-processing-pipeline)
@@ -137,74 +166,77 @@ They are not guarantees of extraction accuracy, production throughput or perform
 
 ### 4.1 Document Intelligence Challenges
 
-Corporate and financial information is frequently distributed across documents that differ in structure, formatting and file representation.
+Corporate and administrative information is frequently distributed across heterogeneous document collections.
 
 Relevant facts may appear in:
 
-- Plain-text announcements
-- Corporate notices
-- Board-member records
-- Financial statements
-- Registration documents
-- Semi-structured tables
-- PDF text blocks
-- Spreadsheet-like HTML reports
+- Corporate announcements.
+- Board-member descriptions.
+- Registration documents.
+- Administrative correspondence.
+- Financial disclosures.
+- Document paragraphs.
+- PDF text blocks.
+- Semi-structured tables.
+- Spreadsheet-like HTML reports.
 
-Directly querying these documents is difficult because their content is not represented through a consistent relational schema.
+Directly querying these documents is difficult because the information is not represented through a consistent structured data model.
 
-Persian-language documents introduce additional complexity through Unicode variations, right-to-left rendering, numerical formatting and visual text-order inconsistencies.
+Persian-language documents introduce additional challenges associated with Unicode normalization, bidirectional text, numerical notation, visual rendering, and inconsistent document layouts.
 
 ### 4.2 Information Extraction Problem
 
-The system must identify structured information while preserving its original context.
+The system must identify relevant structured information while preserving the evidence from which each observation was derived.
 
-Examples include:
+Supported information categories include:
 
-- Organisation names
-- Personal names
-- Corporate identifiers
-- Personal identifiers
-- Registration numbers
-- Organisational roles
-- Financial amounts
-- Dates
-- Percentages
-- Share counts
+- Person names.
+- Organisation names.
+- Corporate national identifiers.
+- Personal national codes.
+- Registration numbers.
+- Dates.
+- Financial amounts.
+- Organisational roles.
+- Percentages.
+- Share counts.
 
-Extraction alone does not solve the identity resolution problem.
-
-The same organisation or person may appear across several documents under different representations.
+Extraction alone does not establish that different mentions belong to the same real-world entity.
 
 ### 4.3 Entity Resolution Problem
 
-Consider multiple document mentions that refer to the same organisation using different names.
+Different documents may refer to the same organisation using legal names, abbreviated names, historical names, or alternative spelling conventions.
 
-A reliable intelligence system must determine whether these mentions refer to:
+Similarly, different individuals may share identical names.
 
-- The same real-world identity
-- Distinct identities with similar names
-- An unresolved or ambiguous identity
+A reliable resolution system must distinguish between:
 
-PDI uses explicitly associated identifiers as stronger evidence than name similarity alone.
+- References to the same identity.
+- Different identities with similar names.
+- Conflicting identity information.
+- Observations that cannot be resolved reliably.
 
-It preserves unresolved observations when sufficient identity evidence is unavailable.
+PDI prioritizes explicitly associated identifiers and applies conservative rules when identity evidence is incomplete.
 
 ### 4.4 Engineering Objectives
 
-The project aims to:
+The primary engineering objectives are to:
 
-1. Process heterogeneous document formats through a unified parser interface.
-2. Normalize Persian text without destroying original evidence.
-3. Extract entities using deterministic and contextual methods.
-4. Identify evidence-backed relationships.
-5. Resolve identities conservatively across documents.
-6. Preserve extraction provenance.
-7. Construct a queryable relational database.
-8. Support analytical queries over organisational networks.
-9. Provide an interactive document intelligence interface.
-10. Support reproducible local execution.
-11. Validate implementation behavior through automated testing.
-12. Report known extraction limitations transparently.
+1. Establish a consistent document-processing architecture.
+2. Detect document formats using content evidence.
+3. Preserve original extracted text and source locations.
+4. Normalize Persian text without destroying provenance.
+5. Extract structured entities and relationships.
+6. Resolve identities conservatively across documents.
+7. Preserve raw observations independently of canonical identities.
+8. Construct a validated relational database.
+9. Support analytical SQL queries.
+10. Provide interactive evidence exploration.
+11. Establish reproducible local processing.
+12. Validate implementation behavior through automated testing.
+13. Report extraction limitations transparently.
+
+Detailed engineering requirements are documented in [UNDERSTANDING.md](UNDERSTANDING.md).
 
 ---
 
@@ -214,133 +246,145 @@ The project aims to:
 
 ```mermaid
 flowchart TD
-    A["Source document corpus"] --> B["Content-based format detection"]
+    A["Source documents"] --> B["Format detection"]
     B --> C["Parser registry"]
     C --> D["Unified document representation"]
-    D --> E["Persian normalization"]
-    E --> F["Scalar and contextual extraction"]
-    F --> G["Named entity extraction"]
-    G --> H["Relationship extraction"]
-    H --> I["Evidence-preserving raw JSON"]
-    I --> J["Cross-document entity resolution"]
-    J --> K["SQLite database"]
-    K --> L["SQL analytics"]
-    K --> M["Interactive dashboard"]
-    I --> M
-    K --> N["Pipeline reports"]
+    D --> E["Persian preprocessing"]
+    E --> F["Information extraction"]
+    F --> G["Relationship extraction"]
+    G --> H["Raw JSON storage"]
+    H --> I["Entity resolution"]
+    I --> J["SQLite database"]
+    J --> K["SQL analytics"]
+    J --> L["Streamlit dashboard"]
+    H --> L
+    K --> M["Execution reports"]
 ```
 
 ### 5.2 Architectural Layers
 
 | Layer | Responsibility |
 |---|---|
-| Ingestion layer | Recursive document discovery |
-| Detection layer | Identification of actual file formats |
-| Parsing layer | Text, table and source-location extraction |
-| Preprocessing layer | Persian normalization and reading-order interpretation |
-| Extraction layer | Entity and relationship recognition |
-| Raw storage layer | Persistence of source-level observations |
-| Resolution layer | Cross-document identity construction |
-| Database layer | Relational storage and integrity validation |
-| Analytics layer | SQL-based intelligence queries |
-| Presentation layer | Interactive evidence exploration |
-| Validation layer | Regression, integration and consistency testing |
+| Ingestion | Document discovery and input validation |
+| Detection | Content-based format identification |
+| Parsing | Text, table, and source-location extraction |
+| Preprocessing | Persian text normalization and reading-order interpretation |
+| Extraction | Entity identification and contextual interpretation |
+| Relationship | Evidence-backed relationship construction |
+| Raw persistence | Versioned JSON storage |
+| Resolution | Cross-document canonical identity construction |
+| Database | Relational storage and consistency verification |
+| Analytics | Structured SQL relationship queries |
+| Presentation | Interactive intelligence exploration |
+| Validation | Automated tests, diagnostics, and CI |
 
 ### 5.3 Separation of Responsibilities
 
-The raw JSON layer represents an architectural boundary between information extraction and structured data construction.
+The raw JSON layer establishes a boundary between document extraction and relational data construction.
 
-Document parsing and extraction do not depend on the relational database.
+Document parsers and extraction components do not depend on the generated relational database.
 
-Entity resolution operates on persisted raw extraction records.
+Entity resolution operates on persisted extraction records.
 
-The presentation layer accesses the generated database and raw evidence independently of the core processing pipeline.
+The database can be reconstructed independently from valid raw artifacts and their manifest.
 
-This separation supports independent investigation, debugging and replacement of individual components.
+The dashboard operates as a separate presentation layer and does not require modification of the underlying extraction engine.
 
 ### 5.4 Architectural Principles
 
-- Evidence preservation
-- Deterministic processing
-- Modular component design
-- Separation of raw observations and canonical identities
-- Conservative identity resolution
-- Explicit data provenance
-- Relational integrity
-- Reproducible reconstruction
-- Transparent failure handling
-- Local-first execution
+- Separation of concerns.
+- Explicit component responsibilities.
+- Stable data contracts.
+- Extensible parser registration.
+- Evidence-preserving transformations.
+- Deterministic identity construction.
+- Conservative ambiguity handling.
+- Independent storage reconstruction.
+- Explicit failure reporting.
+
+### 5.5 Architectural Decisions
+
+The major architectural decisions are documented in [DECISIONS.md](DECISIONS.md).
+
+These decisions describe the implementation rationale, alternatives, consequences, trade-offs, verification methods, and known limitations.
 
 ---
 
 ## 6. Document Processing Pipeline
 
-The complete pipeline consists of several sequential processing stages.
-
 ### 6.1 Document Discovery
 
-The system recursively discovers files inside the configured source directory.
+The pipeline recursively discovers files inside the configured input directory.
 
-Files are processed in a deterministic path order.
+Files are processed in deterministic path order.
 
-Duplicate filenames within a corpus are rejected because raw artifacts are addressed using source filenames.
+Duplicate filenames within a corpus are rejected because raw JSON artifacts are addressed using source filenames.
 
-### 6.2 Content-Based Detection
+### 6.2 Format Detection
 
-The detection layer inspects file signatures and document contents before selecting the parser.
+Document format detection evaluates file signatures and content structures rather than relying exclusively on filename extensions.
 
-Filename extensions are not treated as sufficient evidence of file format.
+This allows the system to identify files whose extensions do not accurately represent their actual content.
 
-### 6.3 Parsing
+### 6.3 Document Parsing
 
-Each supported parser converts the source file into a common `ParsedDocument` representation.
+Each supported parser converts its source document into a unified `ParsedDocument` representation.
 
-Depending on the format, this representation may contain:
+The representation may contain:
 
-- Original extracted text
-- Text blocks
-- Structured tables
-- Table cells
-- Source locations
-- File metadata
-- Parsing warnings
-- Processing errors
+- Original extracted text.
+- Text blocks.
+- Tables.
+- Table cells.
+- Document metadata.
+- File hashes.
+- Source locations.
+- Processing status.
+- Warnings.
+- Errors.
 
-### 6.4 Persian Normalization
+### 6.4 Persian Preprocessing
 
-Source text is transformed into a matching-friendly representation.
+The preprocessing layer creates a matching-friendly representation of Persian text.
 
-Mappings between normalized characters and original source spans are preserved.
+Original source content remains available through explicit source-span mappings.
 
 ### 6.5 Information Extraction
 
-Scalar patterns, contextual table logic and domain-specific linguistic rules identify relevant entities.
+Information extraction combines:
 
-### 6.6 Relationship Extraction
+- Regular expression patterns.
+- Domain-specific linguistic rules.
+- Contextual table interpretation.
+- Identifier association.
+- Named entity recognition rules.
+- Extraction refinement.
 
-The system associates extracted entities using local document evidence.
+### 6.6 Relationship Construction
+
+Extracted entities are connected using supported relationship categories and associated document evidence.
 
 ### 6.7 Raw Persistence
 
-Document representations and extraction results are written into versioned JSON artifacts.
+Parsed document content and extraction results are persisted into versioned JSON artifacts.
 
-A corpus manifest records document-level processing and aggregate extraction counts.
+A corpus manifest records document identities, processing statuses, and aggregate extraction statistics.
 
 ### 6.8 Entity Resolution
 
-Raw entity mentions are grouped into canonical identities where the available evidence supports resolution.
+The resolution subsystem groups raw person and organisation mentions into canonical identities when the available evidence supports consolidation.
 
-### 6.9 Database Construction
+### 6.9 Relational Construction
 
-An independent SQLite database is constructed from the persisted raw JSON artifacts.
+The SQLite database is reconstructed from persisted raw artifacts.
 
-Integrity checks are performed before replacing the previous database.
+Database integrity and foreign key consistency are checked before replacing the previous database.
 
 ### 6.10 Analytics and Reporting
 
-The pipeline executes predefined SQL queries and generates an execution report.
+Predefined SQL queries are executed against the structured database.
 
-The optional dashboard provides additional interactive analysis.
+The pipeline generates a JSON execution report containing aggregate processing results, database statistics, analytical query results, and elapsed execution time.
 
 ---
 
@@ -348,127 +392,130 @@ The optional dashboard provides additional interactive analysis.
 
 ### 7.1 Format Support Matrix
 
-| Source Format | Parser | Supported Features |
+| Format | Implementation | Supported Features |
 |---|---|---|
-| TXT | Native Python | UTF-8 text, source blocks and offsets |
-| PDF | PyMuPDF | Extractable text, page references, bounding boxes and tables |
-| DOCX | python-docx | Paragraphs, tables, headers, footers and text boxes |
-| HTML | Beautiful Soup | Document text, structured tables and merged cells |
-| HTML with XLS extension | Content-based routing | Spreadsheet-like HTML table extraction |
+| TXT | Native Python | UTF-8 text and source offsets |
+| PDF | PyMuPDF | Text blocks, pages, bounding boxes, and tables |
+| DOCX | python-docx | Paragraphs, tables, headers, footers, and text boxes |
+| HTML | Beautiful Soup | Document text, structured tables, and merged cells |
+| HTML with XLS extension | Content-based routing | Spreadsheet-like HTML table interpretation |
 
-A detected legacy binary XLS file or native XLSX workbook is not handled by the current parser registry.
+### 7.2 Content-Based Detection
 
-The XLS-compatible behavior refers specifically to HTML content stored under an XLS filename.
-
-### 7.2 File Format Detection
-
-The detector evaluates multiple forms of file evidence.
-
-| Format Evidence | Interpretation |
+| Detected Evidence | Interpreted Format |
 |---|---|
-| PDF signature | PDF document |
-| ZIP archive with Word document structure | DOCX document |
-| ZIP archive with workbook structure | XLSX container |
+| PDF file signature | PDF |
+| ZIP structure containing Word document content | DOCX |
+| ZIP structure containing workbook content | XLSX |
 | OLE compound-file signature | Legacy Office container |
-| HTML tags and document structure | HTML document |
-| Valid UTF-8 textual content | TXT document |
-| Empty content | Empty file |
-| Unrecognized content | Unsupported or unknown format |
+| Recognizable HTML structure | HTML |
+| Valid UTF-8 textual content | TXT |
+| Empty file content | Empty |
+| Unrecognized content | Unsupported or unknown |
 
-Detection and implementation support are separate concerns.
+Detection of a file format does not automatically imply parsing support.
 
-Recognizing a format does not imply that its contents can currently be parsed.
+Native XLSX workbooks and legacy binary XLS files are not currently supported by the parser registry.
+
+The implemented XLS-compatible behavior applies specifically to HTML content stored under an XLS filename.
 
 ### 7.3 Parser Selection
 
 ```mermaid
 flowchart TD
-    A["Source file"] --> B["Format detector"]
-    B --> C{"Supported parser available?"}
-    C -->|Yes| D["Format-specific parser"]
-    C -->|No| E["Failed document status"]
+    A["Input file"] --> B["Content-based detector"]
+    B --> C{"Parser available?"}
+    C -->|Yes| D["Registered parser"]
+    C -->|No| E["Failed document record"]
     D --> F["Parsed document"]
     E --> F
 ```
 
 ### 7.4 Parser Registry
 
-The parser registry provides a centralized interface for selecting and executing document parsers.
+The parser registry provides centralized parser selection and execution.
 
-It also supports registration of additional parser implementations.
+New parser implementations can be registered without redesigning downstream extraction and storage components.
 
-Relevant source files:
+Implementation:
 
-- [Parser Registry](src/pdi/parsers/registry.py)
-- [Format Detector](src/pdi/parsers/detector.py)
 - [Base Parser](src/pdi/parsers/base.py)
+- [Format Detector](src/pdi/parsers/detector.py)
+- [Parser Registry](src/pdi/parsers/registry.py)
 
-### 7.5 PDF Processing
+### 7.5 PDF Parsing
 
-The PDF parser extracts available textual and structural information.
+The PDF parser supports:
 
-Its capabilities include:
+- Page-level processing.
+- Text-block extraction.
+- Bounding-box preservation.
+- Table detection.
+- Table-cell extraction.
+- Empty-page reporting.
+- OCR requirement identification.
 
-- Page-level document processing
-- Text-block extraction
-- Bounding-box preservation
-- Table detection and extraction
-- Empty-page reporting
-- OCR requirement identification
+Image-only PDFs are not processed through OCR.
 
-Image-only PDFs and pages without usable text are reported as incomplete rather than silently treated as successful extraction.
+Documents without usable textual content are retained with an appropriate incomplete processing status and diagnostic warnings.
 
-OCR is not currently implemented.
+Implementation: [pdf_parser.py](src/pdi/parsers/pdf_parser.py)
 
-### 7.6 DOCX Processing
+### 7.6 DOCX Parsing
 
-The DOCX parser handles:
+The DOCX parser supports:
 
-- Main document paragraphs
-- Document tables
-- Merged-cell handling
-- Headers
-- Footers
-- Text boxes in the underlying document XML
+- Main document paragraphs.
+- Tables and merged cells.
+- Headers.
+- Footers.
+- Text boxes represented in document XML.
+- Structural source references.
 
-The parser attempts to avoid repeated observations caused by merged table cells and duplicate XML representations.
+The implementation attempts to avoid duplicate observations that can arise from merged cells and repeated document structures.
 
-### 7.7 HTML Processing
+Implementation: [docx_parser.py](src/pdi/parsers/docx_parser.py)
 
-The HTML parser preserves document content and extracts structured table information.
+### 7.7 HTML Parsing
 
-It supports:
+The HTML parser supports:
 
-- Table rows and columns
-- Row spans
-- Column spans
-- Merged-cell positions
-- Text outside tables
+- Document-level textual content.
+- Structured tables.
+- Row and column positions.
+- Row spans.
+- Column spans.
+- Merged-cell interpretation.
+- Text outside tables.
 
-The original HTML source remains available as part of the parsed document representation.
+Implementation: [html_parser.py](src/pdi/parsers/html_parser.py)
+
+### 7.8 TXT Parsing
+
+The TXT parser preserves original UTF-8 content and provides source-text offsets.
+
+Invalid UTF-8 input is reported through explicit processing errors.
+
+Implementation: [txt_parser.py](src/pdi/parsers/txt_parser.py)
 
 ---
 
 ## 8. Unified Document Representation
 
-Every parser produces a shared structured document model.
-
-### 8.1 Core Data Models
+### 8.1 Core Data Contracts
 
 | Model | Responsibility |
 |---|---|
-| SourceLocation | Position of an observation in the original source |
-| TextBlock | Original extracted text and location |
-| TableCell | Individual table cell and structural metadata |
-| DocumentTable | Collection of related table cells |
+| SourceLocation | Original source coordinates and structural references |
+| TextBlock | Extracted source text and its location |
+| TableCell | Individual table observation |
+| DocumentTable | Structured collection of table cells |
 | ParsedDocument | Unified parsed document representation |
-| ExtractedEntity | Raw entity mention with source evidence |
-| ExtractedRelationship | Relationship between raw entity mentions |
-| ExtractionResult | Document-level extraction output |
+| ExtractedEntity | Raw entity observation |
+| ExtractedRelationship | Evidence-backed entity relationship |
+| ExtractionResult | Document-level extraction result |
 
-### 8.2 Parsed Document Properties
-
-The unified document representation can contain:
+### 8.2 Parsed Document Contract
 
 ```text
 ParsedDocument
@@ -487,30 +534,38 @@ ParsedDocument
     metadata
 ```
 
-This representation reduces coupling between file-specific parsing and downstream extraction logic.
+A consistent document contract reduces coupling between format-specific parsers and information extraction components.
 
-### 8.3 Source Location
+### 8.3 Source Location Contract
 
-The `SourceLocation` model supports:
-
-| Field | Meaning |
+| Field | Description |
 |---|---|
-| file_name | Source document |
+| file_name | Original document filename |
 | page | PDF page reference |
 | paragraph | Paragraph reference |
 | table | Table identifier |
 | row | Table row |
 | column | Table column |
-| start_offset | Starting character offset |
-| end_offset | Ending character offset |
+| start_offset | Starting character position |
+| end_offset | Exclusive ending character position |
 | bbox | Spatial bounding box |
 | section | Document section |
 
 Not every source format provides every location field.
 
-Offsets can be document-relative or local to an individual block or table cell.
+Character offsets may refer to the complete document text or to a specific block or table cell.
 
-The extraction metadata distinguishes these cases where applicable.
+Relevant extraction metadata distinguishes source-location contexts where applicable.
+
+### 8.4 Processing Statuses
+
+| Status | Meaning |
+|---|---|
+| success | Processing completed successfully |
+| partial | Processing or supported information recovery was incomplete |
+| failed | Processing could not be completed |
+
+Warnings and errors are preserved as part of the document representation.
 
 Implementation:
 
@@ -523,39 +578,38 @@ Implementation:
 
 ### 9.1 Language-Specific Challenges
 
-Persian documents may contain different Unicode representations of visually similar text.
+Persian document processing requires careful handling of:
 
-Typical problems include:
+- Persian and Arabic character variants.
+- Persian and Arabic digits.
+- Unicode presentation forms.
+- Zero-width characters.
+- Bidirectional formatting controls.
+- Non-breaking spaces.
+- Combining marks.
+- Repeated whitespace.
+- Numerical separators.
+- Visually reversed PDF text.
 
-- Arabic and Persian character variants
-- Persian and Arabic digits
-- Unicode presentation forms
-- Zero-width characters
-- Bidirectional formatting controls
-- Non-breaking spaces
-- Inconsistent numeric separators
-- Repeated whitespace
-- Visually reversed PDF text
-
-Without preprocessing, equivalent expressions may be interpreted as different values.
+Equivalent textual expressions may have different underlying Unicode representations.
 
 ### 9.2 Unicode Normalization
 
-The normalization subsystem applies:
+The Persian normalization subsystem applies relevant transformations such as:
 
-- Unicode compatibility normalization
-- Arabic-to-Persian character mapping
-- Persian and Arabic digit conversion
-- Numeric separator normalization
-- Removal of selected formatting characters
-- Removal of non-spacing combining marks
-- Whitespace normalization
+| Transformation | Purpose |
+|---|---|
+| Unicode compatibility normalization | Standardize equivalent character representations |
+| Arabic-to-Persian mapping | Reduce character variations |
+| Digit conversion | Standardize Persian and Arabic digits |
+| Separator normalization | Improve numerical matching |
+| Formatting character removal | Improve text consistency |
+| Whitespace normalization | Reduce representation differences |
+| Combining mark removal | Improve pattern compatibility |
 
 ### 9.3 Source-Preserving Normalization
 
-Unlike destructive preprocessing, PDI maintains references between normalized characters and their corresponding original source positions.
-
-For example:
+Example using synthetic text:
 
 ```text
 Original:
@@ -565,48 +619,55 @@ Normalized:
 شرکت نمونه 1403/05/13
 ```
 
-The normalized representation is used by extraction and matching algorithms.
+The normalized representation is used for matching and contextual interpretation.
 
-The original representation remains available for inspection and evidence retrieval.
+The original source representation remains available for evidence retrieval.
 
 ### 9.4 Offset Mapping
 
 ```mermaid
 flowchart TD
-    A["Original text"] --> B["Persian normalization"]
+    A["Original source text"] --> B["Persian normalizer"]
     B --> C["Normalized text"]
     B --> D["Original span mapping"]
     C --> E["Pattern matching"]
-    E --> F["Normalized match offsets"]
-    F --> G["Original source offsets"]
-    D --> G
-    G --> H["Evidence-backed extraction"]
+    E --> F["Normalized match"]
+    F --> D
+    D --> G["Recovered source evidence"]
 ```
 
-This mechanism allows an extraction rule to operate on normalized text while recovering the corresponding original substring.
+The normalized character sequence retains mappings to original source spans.
+
+This supports recovery of the original substring associated with a normalized extraction result.
+
+For an extracted span, the preserved source text can be expressed as:
+
+```text
+original_text = source_text[start_offset:end_offset]
+```
+
+The applicable source text depends on the location context of the observation.
 
 ### 9.5 Persian PDF Reading Order
 
-Some PDF documents contain visually arranged Persian words and characters that do not follow logical reading order.
+Some PDF files contain Persian text stored in visual rather than logical reading order.
 
-PDI implements a dedicated heuristic interpretation layer.
+The PDF interpretation layer uses domain-specific heuristics to:
 
-The interpreter:
+1. Normalize candidate text.
+2. Generate candidate reversed representations.
+3. Preserve numeric token order where applicable.
+4. Identify recognizable contextual markers.
+5. Select a candidate reading order.
 
-1. Normalizes candidate header text.
-2. Generates a candidate reversed representation.
-3. Preserves numeric token order where applicable.
-4. Compares recognizable domain-specific header markers.
-5. Selects the candidate reading order supported by the heuristic.
+The interpreted representation does not overwrite the original source evidence.
 
-This process does not modify the original extracted evidence.
-
-It is not a general-purpose document layout reconstruction algorithm.
+This mechanism is heuristic and is not a general-purpose document layout reconstruction algorithm.
 
 Implementation:
 
-- [Persian Normalizer](src/pdi/preprocessing/persian.py)
-- [PDF Text Interpreter](src/pdi/preprocessing/pdf_text.py)
+- [PersianNormalizer](src/pdi/preprocessing/persian.py)
+- [PDFTextInterpreter](src/pdi/preprocessing/pdf_text.py)
 
 ---
 
@@ -614,22 +675,23 @@ Implementation:
 
 ### 10.1 Extraction Strategy
 
-The extraction engine combines:
+PDI implements deterministic domain-specific information extraction.
 
-- Regular-expression patterns
-- Domain-specific Persian linguistic rules
-- Document structure
-- Table context
-- Identifier associations
-- Corporate header recognition
-- Contextual role recognition
-- Corpus-informed refinement rules
+The system combines:
 
-The system uses deterministic information extraction rather than generative text completion.
+- Regular expression recognition.
+- Persian text normalization.
+- Structural document interpretation.
+- Contextual table analysis.
+- Entity identification rules.
+- Evidence location recovery.
+- Extraction refinement.
+
+The implementation does not depend on a separately trained neural Named Entity Recognition model.
 
 ### 10.2 Supported Entity Categories
 
-| Entity Type | Description | Recorded Mentions |
+| Entity Type | Meaning | Recorded Mentions |
 |---|---|---:|
 | organisation | Organisation or corporate name | 72 |
 | person | Personal name | 27 |
@@ -637,13 +699,13 @@ The system uses deterministic information extraction rather than generative text
 | amount | Financial amount | 11 |
 | national_id | Corporate national identifier | 31 |
 | national_code | Personal national code | 27 |
-| registration_number | Corporate registration number | 12 |
+| registration_number | Registration number | 12 |
 | role | Organisational role | 66 |
 | percentage | Percentage value | 35 |
 | share_count | Number of shares | 10 |
-| Total | Raw entity mentions | 359 |
+| **Total** | **Raw observations** | **359** |
 
-These values represent extracted observations, not independently validated true-positive counts.
+Recorded counts describe extracted observations rather than independently validated true positives.
 
 ### 10.3 Extraction Engine Hierarchy
 
@@ -655,68 +717,62 @@ flowchart TD
     D --> E["RelationshipExtractor"]
 ```
 
-Each stage extends the extraction capabilities of the previous stage.
+Each extraction stage extends the capabilities of the preceding implementation.
 
 ### 10.4 Scalar Extraction
 
-Scalar extraction identifies structured expressions such as:
+Scalar extraction identifies structured expressions including:
 
-- Dates
-- Financial amounts
-- National identifiers
-- Personal national codes
-- Registration numbers
-- Percentages
-- Share counts
-- Organisational roles
+- Dates.
+- Financial amounts.
+- Corporate identifiers.
+- Personal identifiers.
+- Registration numbers.
+- Percentages.
+- Share counts.
+- Organisational roles.
 
-Regular expressions operate over normalized Persian text.
+Patterns operate over normalized source text.
 
-Matches are mapped back to original source spans before persistence.
+Matched spans are mapped back to their original source representation.
 
 ### 10.5 Named Entity Extraction
 
-Named entity extraction focuses on contextual identification of people and organisations.
+Named entity extraction uses domain-specific context.
 
-The implementation incorporates rules for:
+Supported recognition patterns include:
 
-- Corporate announcement headers
-- Identifier-associated personal names
-- Legal and administrative expressions
-- Board-member descriptions
-- Auditor references
-- Organisational names in structured tables
-
-This component is a domain-specific rule-based extractor.
-
-It does not use a separately trained neural named entity recognition model.
+- Corporate announcement headers.
+- Identifier-associated personal names.
+- Administrative expressions.
+- Board-member descriptions.
+- Auditor references.
+- Organisation names within structured tables.
 
 ### 10.6 Extraction Refinement
 
-Refinement rules address observed extraction issues such as:
+Refinement rules address selected observed issues:
 
-- Overextended organisation names
-- Incorrect classification of aggregate table labels
-- Corporate identifier wording variations
-- Specific financial amount expressions
-- Duplicate mention identifiers
+- Overextended organisation boundaries.
+- Incorrect classification of aggregate table labels.
+- Alternative identifier terminology.
+- Selected financial expression patterns.
+- Duplicate raw mention identifiers.
 
-The refinement stage improves the handling of selected document patterns.
+The refinement layer improves supported document patterns but does not guarantee generalization to unseen document collections.
 
-It does not guarantee generalization to arbitrary unseen documents.
+### 10.7 Historical Extraction Evolution
 
-### 10.7 Extraction Engine Evolution
-
-| Development Stage | Extraction Approach | Raw Mentions |
+| Development Stage | Approach | Raw Mentions |
 |---|---|---:|
 | V1 | Scalar extraction | 188 |
 | V2 | Context-aware extraction | 279 |
 | V3 | Named entity extraction | 354 |
 | V5 | Refined extraction and relationships | 359 |
 
-The increase in extracted mentions reflects expanded extraction coverage.
+These historical development stages describe extraction evolution, not published software release versions.
 
-It should not be interpreted as a measured improvement in precision, recall or F1-score without independent annotations.
+An increase in mention count does not independently establish improved precision or recall.
 
 ### 10.8 Extracted Entity Contract
 
@@ -730,20 +786,15 @@ ExtractedEntity
     metadata
 ```
 
-Each extracted entity retains its source text and extraction method.
-
 ### 10.9 Deterministic Mention Identifiers
 
-Entity identifiers are generated using a SHA-256 digest over a structured representation containing information such as:
+Raw mention identifiers are generated using SHA-256-based construction.
 
-- Source file hash
-- Entity category
-- Extracted source text
-- Source location
+Relevant identity inputs include the document hash, entity category, source text, and source location.
 
 Deterministic identifiers support repeated processing and evidence traceability.
 
-They are not anonymization or encryption mechanisms.
+They do not provide anonymization or encryption.
 
 Implementation:
 
@@ -756,71 +807,60 @@ Implementation:
 
 ## 11. Context-Aware Extraction
 
-### 11.1 Tabular Information
+### 11.1 Tabular Information Interpretation
 
-Financial and administrative documents frequently express information through tables rather than complete sentences.
+Numerical and textual values in corporate documents frequently depend on their structural context.
 
-Individual numeric values may be ambiguous without their associated row and column context.
+An isolated numerical value may represent:
 
-For example, a numeric value can represent:
+- A financial amount.
+- A corporate identifier.
+- A percentage.
+- A share count.
+- A registration number.
+- An unrelated table index.
 
-- A financial amount
-- A registration identifier
-- A percentage
-- A share count
-- An unrelated table index
-
-PDI supplements scalar extraction with contextual table interpretation.
+PDI uses contextual interpretation to reduce ambiguity between these categories.
 
 ### 11.2 Structural Context
 
 The contextual extractor considers available information such as:
 
-- Header labels
-- Table columns
-- Row membership
-- Neighbouring cells
-- Document-specific terminology
-- Candidate reading order
-- Associated identifiers
+- Header labels.
+- Column positions.
+- Row membership.
+- Neighbouring cells.
+- Document terminology.
+- Associated identifiers.
+- Candidate reading order.
 
-### 11.3 Contextual Interpretation Example
+### 11.3 Conceptual Example
 
-Conceptual illustration using fictional values:
+The following example contains fictional values.
 
 | Organisation | Role | Share Count |
 |---|---|---:|
 | Fictional Company A | Board member | 1,000 |
 
-The numeric value is interpreted using its column heading rather than being treated as an unrestricted numeric expression.
+The numeric value is interpreted using the associated column heading rather than being treated as an unrestricted numeric expression.
 
-### 11.4 Raw Versus Interpreted Information
+### 11.4 Raw and Interpreted Representations
 
-The system distinguishes between:
-
-| Representation | Purpose |
+| Representation | Responsibility |
 |---|---|
 | Original cell text | Source evidence |
 | Normalized cell text | Pattern matching |
-| Interpreted reading order | Contextual extraction |
+| Interpreted reading order | Contextual processing |
 | Entity category | Structured interpretation |
-| Original source location | Traceability |
+| Original source location | Evidence traceability |
 
-The original source remains available even when the interpreted representation differs.
-
-Implementation:
-
-[Contextual Extractor](src/pdi/extraction/contextual_extractor.py)
+Implementation: [ContextualExtractor](src/pdi/extraction/contextual_extractor.py)
 
 ---
 
 ## 12. Relationship Extraction
 
-### 12.1 Relationship Model
-
-Relationships connect extracted raw entity mentions using supporting document evidence.
-
-A relationship can include:
+### 12.1 Relationship Contract
 
 ```text
 ExtractedRelationship
@@ -835,26 +875,26 @@ ExtractedRelationship
     metadata
 ```
 
-### 12.2 Supported Relationship Types
+### 12.2 Implemented Relationship Types
 
-| Relationship Type | Source | Target | Raw Count |
+| Relationship Type | Source | Target | Recorded Count |
 |---|---|---|---:|
 | holds_position | Person | Organisation | 31 |
 | represents | Person | Organisation | 20 |
 | audits | Auditing organisation | Organisation | 5 |
 | has_national_id | Organisation | Identifier mention | 31 |
 | has_national_code | Person | Identifier mention | 27 |
-| Total | | | 114 |
+| **Total** | | | **114** |
 
 ### 12.3 Relationship Semantics
 
-#### Organisational Position
+#### Organisational positions
 
 ```text
 Person -> holds_position -> Organisation
 ```
 
-Represents an observed organisational position associated with the source evidence.
+Represents an organisational position supported by extracted document evidence.
 
 #### Representation
 
@@ -862,9 +902,9 @@ Represents an observed organisational position associated with the source eviden
 Person -> represents -> Organisation
 ```
 
-Represents an explicitly extracted representation relationship.
+Represents an observed representation relationship.
 
-Representation should not automatically be interpreted as employment.
+Representation does not necessarily imply employment.
 
 #### Auditing
 
@@ -874,206 +914,187 @@ Auditing Organisation -> audits -> Organisation
 
 Represents an extracted auditor association.
 
-#### Identifier Association
+#### Identifier associations
 
 ```text
 Organisation -> has_national_id -> Identifier
-Person       -> has_national_code -> Identifier
+Person -> has_national_code -> Identifier
 ```
 
-These relationships establish the direct identifier associations used during identity resolution.
+These associations provide identity evidence for entity resolution.
 
-### 12.4 Relationship Evidence
+### 12.4 Evidence Preservation
 
-Relationship extraction attempts to preserve:
+Relationship observations retain:
 
-- Source and target mention references
-- Supporting source text
-- Document identity
-- Document location
-- Organisational role
-- Associated date when available
+- Source mention references.
+- Target mention references.
+- Supporting source text.
+- Document identity.
+- Document location.
+- Organisational role.
+- Associated date when available.
+- Relevant metadata.
 
-Dates are not assigned when the relevant association cannot be established by the implemented rules.
+Dates are not assigned when the implemented extraction rules cannot establish a supported association.
 
-### 12.5 Relationship Identifiers
+### 12.5 Deterministic Relationship Identifiers
 
-Relationship identifiers are derived deterministically from structured relationship evidence.
+Relationship identifiers are constructed from structured relationship evidence.
 
-They incorporate the associated mentions, relationship type, role, location and supporting context.
+The identity construction incorporates relevant mention references, relationship semantics, source location, role, and contextual evidence.
 
 ### 12.6 Raw and Canonical Relationships
 
-The recorded reference run contains:
+The recorded relationship distribution can be summarized as:
 
 ```text
 Raw relationships             = 114
-
 Corporate identifier links    = 31
 Personal identifier links     = 27
-
-Canonical analytical relations = 56
+Canonical relationships       = 56
 ```
 
-Identifier associations remain available in raw storage and are used to resolve identities.
+Identifier associations remain available in raw storage.
 
-They are not duplicated as ordinary organisational relationships in the canonical analytics layer.
+They support canonical identity construction but are not duplicated as ordinary organisational relationships in the canonical analytics layer.
 
-Implementation:
-
-[Relationship Extractor](src/pdi/extraction/relationship_extractor.py)
+Implementation: [RelationshipExtractor](src/pdi/extraction/relationship_extractor.py)
 
 ---
 
 ## 13. Entity Resolution
 
-### 13.1 Entity Resolution Objectives
+### 13.1 Resolution Objectives
 
-The resolution subsystem transforms individual person and organisation mentions into canonical identities.
+The entity resolution subsystem transforms individual raw mentions into canonical person and organisation identities.
 
-The system aims to avoid:
+Its objectives include:
 
-- Duplicate canonical identities
-- Incorrect name-based merging
-- Loss of alternative names
-- Unnecessary destruction of source observations
-- Loss of cross-document relationship evidence
+- Reducing duplicate canonical identities.
+- Avoiding inappropriate identity merging.
+- Preserving alternative names.
+- Maintaining source observations.
+- Reconstructing cross-document relationships.
+- Preserving ambiguous observations.
 
-### 13.2 Identifier-First Strategy
+### 13.2 Identifier-First Resolution
 
-Explicitly associated identifiers receive priority over name-based evidence.
-
-The principal identifiers are:
-
-| Entity Category | Preferred Identifier |
+| Entity Category | Preferred Identity Evidence |
 |---|---|
 | Organisation | Corporate national identifier |
 | Person | Personal national code |
 
-The implementation validates identifier structure and length.
+Explicitly associated identifiers receive priority over name-based evidence.
 
-Complete checksum validation is not currently implemented.
+Identifier structure and length are considered, but comprehensive national identifier checksum validation is not currently implemented.
 
 ### 13.3 Resolution Decision Flow
 
 ```mermaid
 flowchart TD
     A["Raw entity mention"] --> B{"Conflicting identifiers?"}
-    B -->|Yes| C["Preserve separate identity"]
+    B -->|Yes| C["Preserve conflict"]
     B -->|No| D{"Explicit identifier?"}
-    D -->|Yes| E["Identifier-based resolution"]
+    D -->|Yes| E["Identifier-based identity"]
     D -->|No| F{"Organisation?"}
-    F -->|No| G["Unresolved person identity"]
+    F -->|No| G["Unresolved person"]
     F -->|Yes| H{"Unique identifier-backed name?"}
     H -->|Yes| I["Exact-name association"]
-    H -->|No| J{"Conflicting name matches?"}
+    H -->|No| J{"Ambiguous name?"}
     J -->|Yes| K["Preserve ambiguity"]
     J -->|No| L["Name-only identity"]
 ```
 
 ### 13.4 Resolution Methods
 
-| Method | Meaning |
+| Resolution Method | Interpretation |
 |---|---|
-| explicit_identifier | Direct identifier-backed identity |
-| unique_exact_name_match | Unambiguous normalized organisation-name match to an identifier-backed identity |
-| name_only_unverified | Organisation resolved using normalized name only |
-| identifier_conflict | Conflicting explicit identifier claims |
-| ambiguous_name | Multiple identifier-backed organisation candidates |
-| unresolved_person | Person without reliable identifier evidence |
-| unresolved | Insufficient usable identity evidence |
+| explicit_identifier | Direct identifier-backed resolution |
+| unique_exact_name_match | Unique normalized organisation-name association |
+| name_only_unverified | Organisation identity based on normalized name |
+| identifier_conflict | Conflicting identifier evidence |
+| ambiguous_name | Multiple possible identifier-backed candidates |
+| unresolved_person | Person without sufficient identity evidence |
+| unresolved | Insufficient usable identity information |
 
-The resolution method is retained for traceability.
+The selected resolution method is retained for traceability.
 
 ### 13.5 Organisation Name Normalization
 
-Organisation matching incorporates normalization of selected naming variations.
+Organisation matching considers selected transformations involving:
 
-Examples of handled transformations include:
+- Persian Unicode normalization.
+- Whitespace standardization.
+- Selected punctuation removal.
+- Leading corporate-name prefixes.
+- Selected trailing legal-form descriptions.
 
-- Persian character normalization
-- Whitespace normalization
-- Selected punctuation removal
-- Removal of the leading corporate name prefix
-- Removal of selected trailing legal-form descriptions
+Name-based matching remains a potential source of incorrect identity associations.
 
-This normalization supports matching but may also introduce incorrect associations when distinct organisations normalize to the same name.
+### 13.6 Conservative Personal Resolution
 
-### 13.6 Personal Identity Resolution
+Individuals without reliable identifier evidence are not automatically merged solely because their names match.
 
-The resolver does not merge unidentified individuals solely because their names match.
-
-An unidentified person remains a separate observation unless reliable identity evidence supports a merge.
-
-This conservative policy reduces the risk of inappropriate identity consolidation.
+This reduces inappropriate identity consolidation but may preserve multiple observations of the same real-world person.
 
 ### 13.7 Alias Preservation
 
-Alternative entity names are preserved as aliases.
-
-Conceptual example using fictional organisation names:
-
 ```mermaid
 flowchart TD
-    A["Company A - Legal name"] --> D["Canonical organisation"]
-    B["Company A - Abbreviated name"] --> D
-    C["Company A - Previous name"] --> D
+    A["Fictional legal name"] --> D["Canonical organisation"]
+    B["Fictional abbreviated name"] --> D
+    C["Fictional historical name"] --> D
 ```
 
-When supported by identifier evidence, multiple names can be mapped to a shared canonical identity.
+Alternative entity names remain available through canonical alias records.
 
-### 13.8 Canonical Identity Generation
+### 13.8 Canonical Identity Construction
 
-Canonical identifiers are generated deterministically using SHA-256-based construction.
+Canonical identities are constructed deterministically.
 
-Depending on the resolution path, the identity key may incorporate:
+Depending on the resolution path, relevant identity inputs may include:
 
-- Entity category
-- Explicit identifier
-- Normalized organisation name
-- Unique source mention
-- Conflict or unresolved identity marker
+- Entity category.
+- Explicit identifier.
+- Normalized organisation name.
+- Unique mention reference.
+- Conflict or unresolved identity marker.
 
-### 13.9 Canonical Display Name
+### 13.9 Canonical Display Names
 
-Canonical display names are selected deterministically.
+Canonical display names are selected through deterministic identity-name selection and stable ordering.
 
-The implementation prioritizes identifier-backed observations and applies stable ordering to available name candidates.
-
-Alternative names remain accessible in the alias table.
+Alternative observed names remain accessible as aliases.
 
 ### 13.10 Relationship Reconstruction
 
-After identity resolution, raw relationship endpoints are mapped to their canonical identities.
+Raw relationship endpoints are mapped to corresponding canonical identities.
 
-The relationship key includes relevant source information so that observations from different documents can remain distinguishable.
+Source information is retained so that historical observations from different documents remain distinguishable.
 
-This supports preservation of separate historical observations instead of collapsing every repeated relationship into a single timeless fact.
+The implementation does not treat every repeated relationship as a single timeless fact.
 
-### 13.11 Date and Role Normalization
+### 13.11 Role and Date Normalization
 
-The resolver normalizes selected organisational role variations and date representations.
+The resolver supports selected organisational role and date normalization rules.
 
-Date normalization includes support for selected Persian date formats and conservative handling of ambiguous short years.
-
-Full Persian calendar validation, including complete leap-year handling, is not implemented.
+Complete Persian calendar validation and comprehensive temporal relationship modeling are not implemented.
 
 ### 13.12 Recorded Resolution Results
 
-| Metric | Count |
+| Metric | Recorded Count |
 |---|---:|
 | Canonical entities | 66 |
-| People | 24 |
-| Organisations | 42 |
+| Canonical people | 24 |
+| Canonical organisations | 42 |
 | Aliases | 73 |
 | Canonical relationships | 56 |
-| Recorded resolution warnings | 0 |
+| Resolution warnings | 0 |
 
-A recorded warning count of zero does not establish that every identity association is correct.
+A warning count of zero does not establish that every resolved identity is semantically correct.
 
-Implementation:
-
-[Entity Resolver](src/pdi/resolution/entity_resolver.py)
+Implementation: [EntityResolver](src/pdi/resolution/entity_resolver.py)
 
 ---
 
@@ -1081,93 +1102,78 @@ Implementation:
 
 ### 14.1 Evidence-Preserving Architecture
 
-Evidence preservation is a central design principle of PDI.
-
-The system maintains explicit links between:
-
-- Original document
-- Document hash
-- Structured source location
-- Raw extracted entity
-- Raw relationship
-- Canonical identity
-- Canonical relationship
-- Supporting relationship evidence
+PDI maintains explicit associations between source documents, raw observations, and canonical analytical entities.
 
 ```mermaid
 flowchart TD
-    A["Source document"] --> B["Text or table evidence"]
+    A["Source document"] --> B["Source text or table evidence"]
     B --> C["Raw entity mention"]
-    C --> D["Raw relationship"]
-    C --> E["Canonical identity"]
+    C --> D["Canonical identity"]
+    C --> E["Raw relationship"]
     D --> F["Canonical relationship"]
-    E --> F
-    D --> G["Relationship evidence mapping"]
+    E --> G["Evidence mapping"]
     F --> G
 ```
 
-### 14.2 Evidence Boundary
-
-Canonical resolution does not overwrite persisted raw extraction records.
-
-The system distinguishes between:
+### 14.2 Evidence Boundaries
 
 | Layer | Nature of Information |
 |---|---|
 | Source document | Original input |
-| Parsed representation | Format-specific extracted content |
-| Raw mention | Rule-based observation |
-| Canonical identity | Resolution result |
+| Parsed document | Format-specific extracted content |
+| Raw mention | Extracted source observation |
+| Raw relationship | Evidence-backed association |
+| Canonical identity | Entity resolution result |
 | Canonical relationship | Structured analytical interpretation |
 
-This distinction enables investigation of how structured information was derived.
+Canonical resolution does not overwrite persisted raw extraction records.
 
 ### 14.3 Document Hashing
 
-Source file hashes support identification of document content.
+SHA-256 hashes support document-content identification and consistency verification.
 
-The raw storage layer compares document and extraction hashes before saving associated records.
+The raw storage layer checks agreement between parsed document hashes and extraction hashes.
 
-Manifest loading also checks that recorded hashes agree with the corresponding raw document payloads.
+Manifest loading also checks agreement between document identities and persisted payloads.
 
-These consistency checks are not cryptographically authenticated proof of storage integrity.
+These checks do not constitute cryptographically authenticated proof of storage integrity.
 
 ### 14.4 Provenance Capabilities
 
-| Feature | Supported |
+| Evidence Feature | Availability |
 |---|---|
-| Source filename | Yes |
-| Original extracted text | Yes |
-| Source SHA-256 hash | Yes |
-| PDF page reference | Where available |
-| PDF bounding box | Where available |
-| Paragraph reference | Where available |
-| Table and row reference | Where available |
-| Column reference | Where available |
-| Character offset | Where available |
-| Extraction method | Yes |
+| Source filename | Available |
+| Original extracted text | Available |
+| Document SHA-256 hash | Available |
+| PDF page | Where available |
+| Bounding box | Where available |
+| Paragraph position | Where available |
+| Table identifier | Where available |
+| Row and column position | Where available |
+| Source character offsets | Where available |
+| Extraction method | Available |
 | Resolution method | Where applicable |
-| Supporting relationship evidence | Yes |
+| Relationship evidence | Available |
 
 ---
 
 ## 15. Raw JSON Storage
 
-### 15.1 Storage Design
+### 15.1 Storage Architecture
 
 Raw JSON represents the authoritative persisted extraction boundary.
 
-Each processed document is serialized into an individual JSON artifact.
+Each processed document is serialized into a separate JSON artifact.
 
-The storage schema is versioned.
+The storage representation uses a versioned schema.
 
 ```text
 Schema version: 1.0
 ```
 
-### 15.2 Document JSON Structure
+### 15.2 Simplified JSON Example
 
-Illustrative simplified representation using fictional data:
+The following example uses fictional information and illustrates the high-level storage structure.
 
 ```json
 {
@@ -1198,31 +1204,29 @@ Illustrative simplified representation using fictional data:
 }
 ```
 
-The example illustrates the high-level structure and does not represent a complete exported payload.
-
 ### 15.3 Storage Validation
 
-Before persistence, the raw storage layer checks:
+The raw storage layer validates:
 
-- Filename consistency
-- Document hash consistency
-- Unique entity mention identifiers
-- Unique raw relationship identifiers
-- Valid source mention references
-- Valid target mention references
-- Valid date references where applicable
+- Filename consistency.
+- Document hash consistency.
+- Unique entity identifiers.
+- Unique relationship identifiers.
+- Valid source mention references.
+- Valid target mention references.
+- Valid date references where applicable.
 
 ### 15.4 Atomic File Replacement
 
-JSON artifacts are written to temporary files before replacing their final destinations.
+Individual JSON artifacts are written through temporary files before replacing their final destinations.
 
-This approach reduces the risk of leaving partially written individual JSON files.
+This reduces the risk of partially written individual artifacts.
 
-It does not make the entire multi-file corpus export one atomic transaction.
+The complete multi-file corpus export is not a single atomic transaction.
 
 ### 15.5 Corpus Manifest
 
-The manifest records:
+The corpus manifest records fields including:
 
 ```text
 schema_version
@@ -1235,20 +1239,19 @@ relationship_counts
 documents
 ```
 
-The structured database is constructed using the manifest-listed raw artifacts.
+Database reconstruction uses manifest-listed artifacts.
 
-This prevents unrelated stale JSON files from automatically becoming part of the active database build.
+Unrelated stale JSON files are not automatically treated as active corpus records.
 
 ### 15.6 Independent Raw Export
 
-Raw extraction can be executed without constructing the relational database.
+The extraction layer can be executed independently of database construction.
 
-This enables extraction-level inspection and debugging independently of canonical identity resolution.
+```bash
+python scripts/export_raw.py corpus/
+```
 
-Implementation:
-
-- [Raw JSON Store](src/pdi/storage/json_store.py)
-- [Raw Export Script](scripts/export_raw.py)
+Implementation: [RawJSONStore](src/pdi/storage/json_store.py)
 
 ---
 
@@ -1256,160 +1259,137 @@ Implementation:
 
 ### 16.1 Database Technology
 
-PDI uses SQLite as its structured intelligence storage layer.
+PDI uses SQLite to construct a local relational intelligence database.
 
-SQLite provides a local relational database without requiring a separate database server.
+The generated database supports structured storage, relational consistency, canonical identities, evidence associations, and SQL analytics.
 
 ### 16.2 Database Schema
 
-The generated database contains ten principal tables.
+| Table | Responsibility | Recorded Rows |
+|---|---|---:|
+| documents | Document metadata | 20 |
+| canonical_entities | Canonical identity records | 66 |
+| people | Canonical personal identities | 24 |
+| organisations | Canonical organisational identities | 42 |
+| aliases | Alternative entity names | 73 |
+| raw_mentions | Original extracted entity observations | 359 |
+| raw_relationships | Original relationship observations | 114 |
+| relationships | Canonical analytical relationships | 56 |
+| relationship_evidence | Canonical-to-raw evidence mapping | 56 |
+| resolution_warnings | Resolution diagnostics | 0 |
 
-| Table | Responsibility |
-|---|---|
-| documents | Document identity and processing metadata |
-| canonical_entities | Resolved entity identities |
-| people | Canonical personal identities |
-| organisations | Canonical organisational identities |
-| aliases | Alternative canonical entity names |
-| raw_mentions | Original extracted entity observations |
-| raw_relationships | Original relationship observations |
-| relationships | Canonical analytical relationships |
-| relationship_evidence | Mapping between canonical and raw relationships |
-| resolution_warnings | Recorded resolution warnings |
-
-### 16.3 Entity Relationship Diagram
+### 16.3 Conceptual Entity Relationship Diagram
 
 ```mermaid
 erDiagram
     DOCUMENTS ||--o{ RAW_MENTIONS : contains
     DOCUMENTS ||--o{ RAW_RELATIONSHIPS : contains
     DOCUMENTS ||--o{ RELATIONSHIPS : supports
-
     CANONICAL_ENTITIES ||--o| PEOPLE : specializes
     CANONICAL_ENTITIES ||--o| ORGANISATIONS : specializes
     CANONICAL_ENTITIES ||--o{ ALIASES : has
     CANONICAL_ENTITIES o|--o{ RAW_MENTIONS : resolves
-
     RAW_MENTIONS ||--o{ RAW_RELATIONSHIPS : source
     RAW_MENTIONS ||--o{ RAW_RELATIONSHIPS : target
-
     CANONICAL_ENTITIES ||--o{ RELATIONSHIPS : source
     CANONICAL_ENTITIES ||--o{ RELATIONSHIPS : target
-
     RELATIONSHIPS ||--o{ RELATIONSHIP_EVIDENCE : supported_by
     RAW_RELATIONSHIPS ||--o{ RELATIONSHIP_EVIDENCE : provides
 ```
 
+This diagram describes the principal conceptual relationships.
+
+The implementation in `sqlite_store.py` defines the complete physical database schema.
+
 ### 16.4 Raw Mention Storage
 
-The raw mention table retains:
+Raw mention records preserve relevant information including:
 
-- Mention identifier
-- Entity category
-- Raw source text
-- Interpreted readable text
-- Source document
-- Canonical identity reference
-- Extraction method
-- Resolution method
-- Source location
-- Additional metadata
+- Mention identifier.
+- Entity category.
+- Raw source text.
+- Interpreted readable text.
+- Source document.
+- Canonical identity reference.
+- Extraction method.
+- Resolution method.
+- Original source location.
+- Additional metadata.
 
 ### 16.5 Canonical Relationship Storage
 
-The relationship table represents structured relationships between canonical entities.
+Canonical relationships preserve relevant information including:
 
-It includes information such as:
+- Canonical source identity.
+- Canonical target identity.
+- Relationship type.
+- Organisational role.
+- Original date.
+- Normalized date.
+- Source document.
 
-- Canonical source identity
-- Canonical target identity
-- Relationship type
-- Role
-- Original date
-- Normalized date
-- Source document
-
-Supporting extraction evidence is linked separately through `relationship_evidence`.
+Supporting raw evidence is linked through the `relationship_evidence` table.
 
 ### 16.6 Identifier Representation
 
-National identifiers and personal codes are stored as text rather than numeric database values.
+Corporate identifiers and personal national codes are persisted as text.
 
-This preserves leading zeros and avoids inappropriate numeric conversion.
+This preserves leading zeros and avoids inappropriate numerical conversion.
 
 ### 16.7 Database Indexes
-
-The database schema includes indexes for commonly accessed fields.
 
 | Index | Indexed Attribute |
 |---|---|
 | idx_mentions_type | Entity category |
 | idx_mentions_source | Source document |
 | idx_mentions_canonical | Canonical identity |
-| idx_relationship_source | Canonical source identity |
-| idx_relationship_target | Canonical target identity |
-| idx_relationship_type | Relationship category |
+| idx_relationship_source | Canonical source |
+| idx_relationship_target | Canonical target |
+| idx_relationship_type | Relationship type |
 | idx_relationship_date | Normalized date |
 
 ### 16.8 Referential Integrity
 
-The schema defines:
+The database schema incorporates:
 
-- Primary keys
-- Foreign keys
-- Unique identifier constraints
-- Composite primary keys
-- Non-null constraints
+- Primary keys.
+- Foreign keys.
+- Unique identifier constraints.
+- Composite primary keys.
+- Non-null constraints.
 
-SQLite foreign key enforcement is enabled during database construction.
+Foreign key enforcement is enabled during relational reconstruction.
 
 ### 16.9 Atomic Database Reconstruction
 
 ```mermaid
 flowchart TD
-    A["Persisted raw JSON"] --> B["Load manifest and artifacts"]
-    B --> C["Resolve entity identities"]
-    C --> D["Create temporary SQLite database"]
+    A["Raw JSON artifacts"] --> B["Load corpus manifest"]
+    B --> C["Resolve entities"]
+    C --> D["Create temporary database"]
     D --> E["Populate relational tables"]
-    E --> F["Foreign key and integrity checks"]
+    E --> F["Integrity validation"]
     F --> G{"Validation successful?"}
     G -->|Yes| H["Replace previous database"]
     G -->|No| I["Preserve previous database"]
 ```
 
-A fresh database is constructed during each build.
+A fresh temporary SQLite database is constructed during each build.
 
-The previous successful database is replaced only after validation succeeds.
+The previous database is replaced after successful construction and validation.
 
-### 16.10 Recorded Database Contents
+### 16.10 Recorded Integrity Results
 
-| Table | Recorded Rows |
-|---|---:|
-| documents | 20 |
-| canonical_entities | 66 |
-| people | 24 |
-| organisations | 42 |
-| aliases | 73 |
-| raw_mentions | 359 |
-| raw_relationships | 114 |
-| relationships | 56 |
-| relationship_evidence | 56 |
-| resolution_warnings | 0 |
-
-### 16.11 Database Integrity Results
-
-| Check | Recorded Result |
+| Validation | Historical Result |
 |---|---|
 | SQLite integrity check | ok |
 | Foreign key violations | 0 |
-| Raw mention preservation | Verified in recorded tests |
-| Relationship evidence preservation | Verified in recorded tests |
+| Raw mention preservation | Verified by recorded tests |
+| Relationship evidence preservation | Verified by recorded tests |
 | Identifier uniqueness | Enforced by database constraints |
-| Logical reconstruction | Verified in recorded tests |
+| Logical reconstruction | Verified by recorded tests |
 
-Implementation:
-
-[SQLite Store](src/pdi/storage/sqlite_store.py)
+Implementation: [SQLiteStore](src/pdi/storage/sqlite_store.py)
 
 ---
 
@@ -1417,18 +1397,13 @@ Implementation:
 
 ### 17.1 Analytical Objectives
 
-The relational intelligence layer supports investigation of cross-document organisational relationships.
+The relational intelligence layer supports analysis of canonical people, organisations, and recorded relationships.
 
-The included queries identify:
-
-- People associated with multiple organisations
-- People holding positions in multiple companies
-- Distinct organisations associated with a canonical identity
-- Supporting source documents
+The project includes two predefined analytical SQL queries.
 
 ### 17.2 People Connected to Multiple Organisations
 
-The following query identifies canonical people connected to more than one distinct organisation through recorded position or representation relationships.
+This query identifies people connected to more than one distinct organisation through organisational positions or representation relationships.
 
 ```sql
 SELECT
@@ -1472,13 +1447,11 @@ Recorded result:
 People connected to multiple organisations: 17
 ```
 
-Source:
-
-[multi_organisation_people.sql](queries/multi_organisation_people.sql)
+Source: [multi_organisation_people.sql](queries/multi_organisation_people.sql)
 
 ### 17.3 People Holding Positions in Multiple Companies
 
-A more restrictive query considers organisational positions only.
+This query applies a more restrictive relationship definition based on `holds_position`.
 
 ```sql
 SELECT
@@ -1515,45 +1488,39 @@ ORDER BY
 Recorded result:
 
 ```text
-People with positions in multiple companies: 1
+People holding positions in multiple companies: 1
 ```
 
-Source:
-
-[multiple_board_positions.sql](queries/multiple_board_positions.sql)
+Source: [multiple_board_positions.sql](queries/multiple_board_positions.sql)
 
 ### 17.4 Analytical Interpretation
 
-The two queries apply different relationship semantics.
-
-| Query | Included Relationships |
+| Query | Included Relationship Types |
 |---|---|
 | Multi-organisation connections | holds_position, represents |
 | Multiple company positions | holds_position |
 
-A representation relationship does not necessarily imply an employment relationship.
+Representation and employment are not equivalent relationship categories.
 
-Historical observations also do not necessarily establish simultaneous current positions.
+Historical relationships do not necessarily establish simultaneous or currently active organisational positions.
 
-Query results should be interpreted together with supporting document evidence and available dates.
+Results must be interpreted together with source evidence and available dates.
 
 ---
 
 ## 18. Interactive Intelligence Dashboard
 
-PDI provides an optional local Streamlit interface for exploring the structured database and original extraction evidence.
+### 18.1 Presentation Architecture
 
-The dashboard is a presentation layer rather than a dependency of the core extraction architecture.
-
-### 18.1 Dashboard Architecture
+The optional Streamlit dashboard is designed as an independent intelligence exploration layer.
 
 ```mermaid
 flowchart TD
-    A["Streamlit application"] --> B["Read-only SQLite access"]
+    A["Streamlit dashboard"] --> B["Read-only SQLite connection"]
     A --> C["Raw JSON evidence"]
     A --> D["Source document previews"]
     A --> E["Execution and test reports"]
-    B --> F["Interactive analytics"]
+    B --> F["Interactive exploration"]
     C --> F
     D --> F
     E --> F
@@ -1561,117 +1528,79 @@ flowchart TD
 
 ### 18.2 Dashboard Modules
 
-| Module | Features |
+| Module | Responsibility |
 |---|---|
-| Overview | Document processing coverage and extraction statistics |
-| Document Explorer | Text, tables, PDF previews, entity mentions and raw JSON |
-| Entity Explorer | Canonical identities, aliases and source evidence |
-| Relationship Explorer | Interactive relationship networks and supporting context |
-| SQL Analytics | Predefined analytical queries and CSV export |
-| Quality and Diagnostics | Test summaries, database integrity and known limitations |
+| Overview | Aggregate processing and extraction statistics |
+| Document Explorer | Original document evidence and parsed structures |
+| Entity Explorer | Canonical people, organisations, and aliases |
+| Relationship Explorer | Relationship networks and supporting evidence |
+| SQL Analytics | Predefined relational queries and CSV export |
+| Quality and Diagnostics | Processing status, test reports, and limitations |
 
 ### 18.3 Overview
 
-The overview provides database-driven information about:
+The overview presents database-driven information including:
 
-- Processed documents
-- Document processing statuses
-- Raw entity counts
-- Canonical entities
-- Relationship categories
-- Organisational and personal identity counts
+- Document counts.
+- Document processing statuses.
+- Raw entity counts.
+- Canonical identity counts.
+- Organisation and person statistics.
+- Relationship distributions.
 
 ### 18.4 Document Explorer
 
-The document explorer enables inspection of:
+The document exploration interface supports inspection of available:
 
-- Original extracted Persian text
-- Document metadata
-- PDF previews where available
-- Structured tables
-- Raw entity mentions
-- Extracted relationships
-- Source locations
-- Processing warnings
-- Raw JSON artifacts
+- Original extracted text.
+- Document metadata.
+- PDF previews.
+- Parsed tables.
+- Raw entity mentions.
+- Raw relationships.
+- Persisted JSON evidence.
 
 ### 18.5 Entity Explorer
 
-The entity explorer provides access to:
+The entity exploration interface provides access to canonical identities and associated observations.
 
-- Canonical personal identities
-- Canonical organisational identities
-- Alternative names
-- Associated identifiers
-- Original mentions
-- Resolution methods
-- Source documents
-
-Search functionality uses the project's normalization logic to improve matching across Persian text variations.
+The interface supports selected search and filtering capabilities and presents alternative entity names and source evidence.
 
 ### 18.6 Relationship Explorer
 
-The relationship explorer supports graphical investigation of connected entities.
+Relationships are visualized through interactive Plotly network representations.
 
-It provides:
-
-- Interactive relationship graphs
-- Relationship category inspection
-- Canonical source and target identities
-- Source document references
-- Supporting extraction evidence
-
-The graphs are visual representations of relational records.
-
-The project does not require a dedicated graph database.
+The interface supports exploration of canonical relationships and associated document evidence.
 
 ### 18.7 SQL Analytics
 
-The analytics interface presents the included analytical queries and their results.
+The analytics workspace provides access to predefined relationship queries.
 
-Features include:
-
-- Multi-organisation relationship analysis
-- Multiple-position analysis
-- Query result tables
-- CSV export
-- SQL inspection
+Selected tabular results can be exported as CSV.
 
 ### 18.8 Quality and Diagnostics
 
-The diagnostic interface presents available information about:
+The quality workspace provides access to available execution reports, processing diagnostics, integrity information, and historical test summaries.
 
-- Recorded automated test results
-- Database integrity
-- Foreign key validation
-- Document-level processing coverage
-- Known limitations
+### 18.9 Local Dashboard Configuration
 
-Test reports displayed by the dashboard reflect available stored reports rather than automatically executing the entire test suite.
-
-### 18.9 Interface Design
-
-The application incorporates:
-
-- Dark analytical interface
-- Persian right-to-left document rendering
-- Plotly visualizations
-- Interactive filtering
-- Evidence-oriented exploration
-- Read-only database access
-- Local execution
-
-### 18.10 Local Configuration
-
-The Streamlit application is configured with:
-
-| Property | Value |
+| Configuration | Value |
 |---|---|
+| Framework | Streamlit |
+| Visualization | Plotly |
 | Server address | 127.0.0.1 |
-| Port | 8501 |
+| Default port | 8501 |
 | Theme | Dark |
-| Usage statistics | Disabled |
 | Database connection | Read-only |
+| Streamlit usage statistics | Disabled |
+
+### 18.10 Dashboard Validation Status
+
+The dashboard implementation is included in the repository.
+
+The first GitHub Actions execution identified a Python indentation error in `app.py` during source compilation.
+
+The current execution status should therefore be checked through GitHub Actions before treating the dashboard as successfully validated in a new revision.
 
 Implementation:
 
@@ -1682,167 +1611,205 @@ Implementation:
 
 ## 19. Reference Corpus and Results
 
-### 19.1 Reference Corpus Composition
+### 19.1 Corpus Composition
 
-| File Format | Number of Documents |
+The reference collection contains heterogeneous Persian documents.
+
+| Format | Documents |
 |---|---:|
 | PDF | 10 |
 | TXT | 8 |
 | DOCX | 1 |
 | HTML with XLS extension | 1 |
-| Total | 20 |
-
-The reference corpus includes heterogeneous Persian documents with textual and tabular structures.
+| **Total** | **20** |
 
 ### 19.2 Processing Coverage
 
-| Status | Documents | Percentage |
+| Processing Status | Documents | Percentage |
 |---|---:|---:|
 | Success | 19 | 95% |
 | Partial | 1 | 5% |
 | Failed | 0 | 0% |
+| Total | 20 | 100% |
 
-The partially processed document requires OCR for additional usable content.
+The partially processed document requires OCR to recover additional information.
 
-A successful processing status indicates pipeline completion. It does not establish that all information in the corresponding document was extracted correctly.
+The document remains represented in the processing manifest and database rather than being silently discarded.
 
-### 19.3 Observed Execution Performance
+### 19.3 Successful Processing Rate
+
+```text
+Successful processing rate =
+    Successfully processed documents / Total input documents
+
+Successful processing rate = 19 / 20 = 95%
+```
+
+This metric represents processing completion.
+
+It is not information extraction accuracy.
+
+### 19.4 Recorded Execution Performance
 
 | Measurement | Recorded Value |
-|---|---:|
+|---|---|
 | Corpus size | 20 documents |
-| End-to-end execution time | 2.047 seconds |
-| Execution architecture | Local |
-| External AI service calls | Not required |
-| GPU | Not required |
+| Pipeline execution time | 2.047 seconds |
+| Execution model | Local |
+| External LLM calls | Not required |
+| GPU acceleration | Not required |
+| Remote database server | Not required |
 
-The execution time includes the recorded processing pipeline, entity resolution, database construction and predefined SQL queries.
+The recorded execution time includes document processing, raw persistence, entity resolution, database construction, and predefined SQL queries.
 
-The optional dashboard runs separately.
+The optional dashboard is evaluated separately.
 
-These results are environment-specific and do not constitute a formal scalability benchmark.
+These measurements do not establish production-scale throughput.
 
-### 19.4 Extraction Evaluation Boundaries
+### 19.5 Selected Fact Recovery
 
-A fully annotated independent reference dataset is not available.
+The historical qualitative evaluation documented selected recognition examples involving expected person and representative observations.
 
-Consequently, the project does not claim corpus-wide:
+| Measurement | Recorded Count |
+|---|---:|
+| Selected expected observations | 27 |
+| Selected recovered observations | 23 |
 
-- Extraction precision
-- Extraction recall
-- Entity recognition F1-score
-- Relationship extraction accuracy
-- Entity resolution accuracy
+The selected examples were not an exhaustive or randomly sampled evaluation dataset.
 
-Recorded extraction counts, processing statuses and software test results are separate measurements from predictive or extraction accuracy.
+Their ratio must not be presented as corpus-wide recall.
 
-### 19.5 Research and Engineering Value
+### 19.6 Documented Extraction Errors
 
-The observed results demonstrate that the implemented architecture can:
+The engineering validation report identifies three specific historical extraction errors.
 
-- Process heterogeneous Persian documents.
-- Persist structured source observations.
-- Build cross-document identity representations.
-- Construct a relational intelligence database.
-- Execute analytical queries over recorded relationships.
-- Provide evidence-oriented interactive exploration.
+| Error ID | Error Category | Historical Status |
+|---|---|---|
+| EXT-001 | Numerical category misclassification | Unresolved |
+| EXT-002 | Identifier category misclassification | Unresolved |
+| EXT-003 | Incorrect organisation boundary | Unresolved |
 
-Broader generalization requires additional evaluation.
+These examples do not represent the total number of extraction errors.
+
+### 19.7 Information Extraction Evaluation
+
+Future independent extraction evaluation should use annotated reference observations.
+
+```text
+Precision = TP / (TP + FP)
+
+Recall = TP / (TP + FN)
+
+F1 = 2 * Precision * Recall / (Precision + Recall)
+```
+
+Where:
+
+- TP represents correctly extracted observations.
+- FP represents incorrect extracted observations.
+- FN represents missed reference observations.
+
+The following metrics have not been established for the complete corpus:
+
+- Entity extraction precision.
+- Entity extraction recall.
+- Entity extraction F1-score.
+- Relationship extraction F1-score.
+- Canonical identity resolution accuracy.
+
+Detailed document-level and aggregate evaluation is available in [CHECK.md](CHECK.md).
 
 ---
 
 ## 20. Software Architecture and Engineering
 
-### 20.1 Separation of Concerns
+### 20.1 Component Responsibilities
 
-The implementation separates parsing, preprocessing, extraction, identity resolution, persistence, database construction and analytics.
+| Component | Architectural Responsibility |
+|---|---|
+| FileFormatDetector | Content-based format identification |
+| ParserRegistry | Parser dispatch |
+| PersianNormalizer | Evidence-preserving normalization |
+| PDFTextInterpreter | Heuristic PDF reading-order interpretation |
+| ScalarExtractor | Structured expression extraction |
+| ContextualExtractor | Structural and contextual interpretation |
+| NamedEntityExtractor | Person and organisation recognition |
+| RefinedExtractor | Extraction refinement |
+| RelationshipExtractor | Relationship construction |
+| RawJSONStore | Raw evidence persistence |
+| EntityResolver | Canonical identity construction |
+| SQLiteStore | Relational reconstruction |
+| run.py | Pipeline orchestration |
+| app.py | Interactive presentation |
 
-This design limits unnecessary coupling between individual components.
+### 20.2 Separation of Concerns
 
-### 20.2 Extensibility
+Parsing, preprocessing, extraction, resolution, storage, analytics, and presentation are implemented as distinct responsibilities.
 
-The parser registry provides a mechanism for integrating additional supported document formats.
+This organization supports independent investigation and modification of individual components.
 
-The layered extraction architecture enables new contextual rules to be introduced without replacing the complete document-processing framework.
+### 20.3 Extensibility
 
-### 20.3 Data Contracts
+The parser registry supports registration of additional parser implementations.
 
-Python dataclasses define shared document and extraction representations.
-
-These representations establish consistent inter-component contracts.
+The layered extraction architecture supports extension of recognition rules without replacement of the entire document-processing system.
 
 ### 20.4 Error Handling
 
-The system uses explicit processing statuses.
+The implementation retains explicit processing statuses, warnings, errors, and diagnostics.
 
-| Status | Interpretation |
-|---|---|
-| success | Document parser completed successfully |
-| partial | Usable content exists, but extraction is incomplete |
-| failed | Document processing could not be completed |
-
-Warnings and errors remain available within persisted document artifacts.
-
-Unsupported document formats are represented explicitly rather than silently omitted.
+Unsupported document formats and incomplete processing outcomes are represented rather than silently omitted.
 
 ### 20.5 Deterministic Processing
 
 Deterministic behavior is supported through:
 
-- Stable document discovery order
-- Rule-based extraction
-- Structured source-location mapping
-- Deterministic mention identifiers
-- Deterministic canonical identity construction
-- Stable alias ordering
-- Manifest-driven database reconstruction
-
-These properties support logical reproducibility under consistent inputs and compatible execution environments.
+- Stable document discovery.
+- Rule-based extraction.
+- Structured source mappings.
+- Deterministic mention identifiers.
+- Deterministic canonical identity construction.
+- Stable alias ordering.
+- Manifest-driven reconstruction.
 
 ### 20.6 Storage Reliability
 
-The storage implementation uses:
+Storage reliability mechanisms include:
 
-- Temporary JSON files
-- Atomic individual-file replacement
-- Manifest-based reconstruction
-- Temporary relational database construction
-- Foreign key validation
-- SQLite integrity checks
-- Replacement of the database after successful validation
+- Individual temporary JSON files.
+- Atomic individual-file replacement.
+- Manifest validation.
+- Temporary SQLite database construction.
+- Referential integrity verification.
+- Replacement after successful database validation.
 
-### 20.7 Architectural Boundaries
-
-| Concern | Responsible Component |
-|---|---|
-| Format identification | FileFormatDetector |
-| Parser dispatch | ParserRegistry |
-| Persian normalization | PersianNormalizer |
-| PDF reading order | PDFTextInterpreter |
-| Scalar entity extraction | ScalarExtractor |
-| Contextual extraction | ContextualExtractor |
-| Named entity extraction | NamedEntityExtractor |
-| Extraction refinement | RefinedExtractor |
-| Relationship construction | RelationshipExtractor |
-| Canonical identity construction | EntityResolver |
-| Raw evidence persistence | RawJSONStore |
-| Relational construction | SQLiteStore |
-| Pipeline orchestration | run.py |
-| Interactive exploration | app.py |
-
-### 20.8 Engineering Trade-offs
+### 20.7 Engineering Trade-Offs
 
 | Decision | Benefit | Limitation |
 |---|---|---|
-| Rule-based extraction | Explainability and local execution | Domain-specific extraction rules |
+| Rule-based extraction | Explainability and local execution | Domain-specific coverage |
 | Identifier-first resolution | Stronger identity evidence | Depends on correct identifier association |
-| Conservative personal resolution | Reduces inappropriate merging | May preserve duplicate real-world identities |
-| Normalized organisation matching | Handles naming variations | May incorrectly merge similar organisations |
-| Raw JSON evidence layer | Inspectable extraction provenance | Additional storage requirements |
-| SQLite reconstruction | Simple local reproducibility | Not designed for distributed write workloads |
-| Local dashboard | Accessible analytical exploration | No dedicated multi-user authentication |
+| Conservative person matching | Reduces inappropriate merging | May retain duplicate real-world identities |
+| Organisation name normalization | Handles selected naming variations | May introduce ambiguous matches |
+| Raw evidence storage | Supports provenance and inspection | Additional storage requirements |
+| SQLite reconstruction | Simplifies local reproducibility | Limited distributed write architecture |
+| Local dashboard | Accessible interactive exploration | No dedicated multi-user authentication |
 
-These decisions reflect the goals of a local, evidence-oriented document intelligence prototype.
+### 20.8 Engineering Quality Gates
+
+| Quality Gate | Validation Mechanism |
+|---|---|
+| Python syntax | compileall |
+| Dependency consistency | pip check |
+| Persian normalization | pytest |
+| Parsing behavior | pytest |
+| Extraction behavior | pytest |
+| Raw storage consistency | pytest |
+| Database integrity | SQLite checks |
+| Relationship evidence | Integration tests |
+| Automated repository validation | GitHub Actions |
+
+The complete architectural rationale is available in [DECISIONS.md](DECISIONS.md).
 
 ---
 
@@ -1851,14 +1818,20 @@ These decisions reflect the goals of a local, evidence-oriented document intelli
 ```text
 persian-document-intelligence/
 |
+|-- .github/
+|   `-- workflows/
+|       `-- ci.yml
+|
 |-- .streamlit/
 |   `-- config.toml
 |
 |-- src/
 |   `-- pdi/
+|       |-- __init__.py
 |       |-- models.py
 |       |
 |       |-- parsers/
+|       |   |-- __init__.py
 |       |   |-- base.py
 |       |   |-- detector.py
 |       |   |-- registry.py
@@ -1868,10 +1841,12 @@ persian-document-intelligence/
 |       |   `-- html_parser.py
 |       |
 |       |-- preprocessing/
+|       |   |-- __init__.py
 |       |   |-- persian.py
 |       |   `-- pdf_text.py
 |       |
 |       |-- extraction/
+|       |   |-- __init__.py
 |       |   |-- models.py
 |       |   |-- patterns.py
 |       |   |-- scalar_extractor.py
@@ -1881,13 +1856,16 @@ persian-document-intelligence/
 |       |   `-- relationship_extractor.py
 |       |
 |       |-- resolution/
+|       |   |-- __init__.py
 |       |   `-- entity_resolver.py
 |       |
 |       |-- storage/
+|       |   |-- __init__.py
 |       |   |-- json_store.py
 |       |   `-- sqlite_store.py
 |       |
 |       `-- pipeline/
+|           `-- __init__.py
 |
 |-- scripts/
 |   |-- export_raw.py
@@ -1910,20 +1888,24 @@ persian-document-intelligence/
 |
 |-- corpus/
 |-- outputs/
+|
 |-- app.py
 |-- run.py
 |-- requirements.txt
 |-- .gitignore
+|-- UNDERSTANDING.md
+|-- DECISIONS.md
+|-- CHECK.md
 `-- README.md
 ```
 
-The tree highlights the primary software implementation and runtime directory layout.
+The tree highlights the main implementation and engineering documentation.
 
-Package initialization files and internal working documentation are omitted for readability.
+Individual source documents, generated artifacts, and historical working documents are not enumerated.
 
-The `pipeline/` package is currently a placeholder. End-to-end orchestration is implemented in `run.py`.
+The `pipeline/` package is currently a placeholder.
 
-Input documents and generated artifacts should remain local unless their distribution is explicitly authorized.
+End-to-end pipeline orchestration is implemented in `run.py`.
 
 ---
 
@@ -1931,19 +1913,22 @@ Input documents and generated artifacts should remain local unless their distrib
 
 ### 22.1 Prerequisites
 
-- Python 3.10
-- pip
-- Git
-- Access to authorized input documents
+- Python 3.10.
+- Git.
+- pip.
+- Access to authorized source documents.
 
-The recorded development environment used Python 3.10.11 on Windows.
+The recorded local development environment used Python 3.10.11 on Windows.
 
-No GPU or external AI API credentials are required for the core pipeline.
+The core pipeline does not require a GPU or external AI API credentials.
 
 ### 22.2 Clone the Repository
 
 ```bash
 git clone https://github.com/mahmmooudian/persian-document-intelligence.git
+```
+
+```bash
 cd persian-document-intelligence
 ```
 
@@ -1971,21 +1956,21 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Validate dependency consistency:
+### 22.5 Validate Dependencies
 
 ```bash
 python -m pip check
 ```
 
-The requirements file contains the recorded dependency versions.
+The dependency file contains recorded package versions.
 
-Exact dependency availability and cross-platform compatibility have not been independently verified for every environment.
+Exact behavior across every operating system and future dependency environment is not guaranteed.
 
-Use a compatible Python environment and document any dependency changes when comparing execution results.
+### 22.6 Prepare Input Documents
 
-### 22.5 Prepare Input Documents
+Place documents that you are authorized to process inside an appropriate local input directory.
 
-Place documents that you are authorized to process inside a local corpus directory.
+Illustrative structure:
 
 ```text
 corpus/
@@ -1995,45 +1980,41 @@ corpus/
     example_04.html
 ```
 
-The filenames above are illustrative.
-
-Avoid including confidential source documents in public repository copies.
+Avoid adding unauthorized or confidential source documents to publicly distributed repository copies.
 
 ---
 
 ## 23. Usage and Programmatic API
 
-### 23.1 Run the Complete Pipeline
+### 23.1 Execute the Complete Pipeline
 
-From the project root:
+From the repository root:
 
 ```bash
 python run.py corpus/
 ```
 
-This command performs:
+The command executes:
 
-1. Recursive document discovery.
-2. File format detection.
+1. Document discovery.
+2. Format detection.
 3. Document parsing.
 4. Persian preprocessing.
 5. Entity extraction.
 6. Relationship extraction.
-7. Raw JSON export.
+7. Raw JSON persistence.
 8. Entity resolution.
 9. SQLite database construction.
-10. SQL query execution.
-11. Pipeline report generation.
+10. SQL analytics.
+11. Execution report generation.
 
-### 23.2 Custom Output Directory
+### 23.2 Use a Custom Output Directory
 
 ```bash
 python run.py corpus/ --output local_outputs/
 ```
 
-The command-line pipeline supports a custom output directory.
-
-The dashboard uses the default `outputs/` directory unless its paths are changed in the application configuration.
+The dashboard uses the default output directory unless its application paths are modified.
 
 ### 23.3 Inspect Command-Line Options
 
@@ -2041,45 +2022,51 @@ The dashboard uses the default `outputs/` directory unless its paths are changed
 python run.py --help
 ```
 
-### 23.4 Run Raw Extraction Independently
+### 23.4 Execute Raw Extraction Independently
 
 ```bash
 python scripts/export_raw.py corpus/
 ```
 
-Custom raw output directory:
+With a custom raw output directory:
 
 ```bash
 python scripts/export_raw.py corpus/ --output local_outputs/raw/
 ```
 
-### 23.5 Generate Extraction Audits
+### 23.5 Generate Extraction Diagnostics
 
 ```bash
 python scripts/audit_extractions.py
 ```
 
-The diagnostic scripts support inspection of existing documents and extraction artifacts.
+Additional diagnostic scripts are available under `scripts/`.
 
-Their execution may require the corresponding default corpus or generated outputs.
+These scripts may require the corresponding default corpus or generated output artifacts.
 
 ### 23.6 Launch the Dashboard
 
-First, generate the structured database in the default output directory.
+Generate the structured database:
 
 ```bash
 python run.py corpus/
 ```
 
-Then launch the application:
+Validate the dashboard source:
+
+```bash
+python -m compileall -q app.py
+```
+
+After source validation succeeds, launch the application:
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Open:
+Open the local dashboard:
 
-[http://localhost:8501](http://localhost:8501)
+[http://127.0.0.1:8501](http://127.0.0.1:8501)
 
 ### 23.7 Programmatic Format Detection
 
@@ -2116,7 +2103,9 @@ print("Text blocks:", len(document.text_blocks))
 print("Tables:", len(document.tables))
 ```
 
-### 23.9 Persian Normalization
+Use an existing authorized document in place of the illustrative filename.
+
+### 23.9 Persian Text Normalization
 
 ```python
 from src.pdi.preprocessing.persian import PersianNormalizer
@@ -2129,15 +2118,15 @@ result = PersianNormalizer.normalize(source)
 print(result.text)
 ```
 
-Expected output:
+Expected normalized output:
 
 ```text
 شرکت نمونه 1403
 ```
 
-The result also contains the original text and source offset mapping.
+The normalization result also contains the original text and source mappings.
 
-### 23.10 Information and Relationship Extraction
+### 23.10 Entity and Relationship Extraction
 
 ```python
 from pathlib import Path
@@ -2166,7 +2155,7 @@ print("Status:", result.status)
 
 ### 23.11 Reconstruct the SQLite Database
 
-The database can be reconstructed independently from existing raw JSON artifacts.
+The relational database can be reconstructed independently from valid raw artifacts and their manifest.
 
 ```python
 from pathlib import Path
@@ -2187,9 +2176,7 @@ print(report["foreign_key_violations"])
 print(report["counts"])
 ```
 
-This operation requires valid raw artifacts and their corresponding manifest.
-
-### 23.12 Query the Local Database
+### 23.12 Read-Only Database Access
 
 ```python
 import sqlite3
@@ -2207,7 +2194,6 @@ uri = database.resolve().as_uri() + "?mode=ro"
 with closing(
     sqlite3.connect(uri, uri=True)
 ) as connection:
-
     count = connection.execute(
         "SELECT COUNT(*) FROM canonical_entities"
     ).fetchone()[0]
@@ -2216,6 +2202,8 @@ with closing(
 ```
 
 ### 23.13 Runtime Output Structure
+
+Illustrative generated structure:
 
 ```text
 outputs/
@@ -2230,12 +2218,13 @@ outputs/
 |
 `-- reports/
     |-- pipeline_report.json
-    `-- final_tests.xml
+    |-- final_tests.xml
+    `-- audit/
 ```
 
-The pipeline generates the raw artifacts, manifest, database and pipeline report.
+The main pipeline generates raw artifacts, the corpus manifest, the database, and the pipeline report.
 
-A separate test execution is required to produce a new JUnit XML test report.
+JUnit test reports and extraction audit outputs require their respective separate executions.
 
 ---
 
@@ -2243,106 +2232,120 @@ A separate test execution is required to produce a new JUnit XML test report.
 
 ### 24.1 Testing Strategy
 
-PDI includes automated tests covering multiple architectural layers.
+PDI includes automated tests across multiple architectural layers.
 
-The test suite investigates both individual component behavior and integrated pipeline functionality.
+The test suite covers selected component behavior, integrated processing, evidence preservation, and relational consistency.
 
-### 24.2 Recorded Test Results
+### 24.2 Historical Test Results
 
-| Test Module | Recorded Passing Cases |
+| Test Category | Recorded Passing Cases |
 |---|---:|
 | Document parsing | 36 |
 | Persian normalization | 28 |
 | Information extraction | 20 |
 | Raw JSON storage | 12 |
 | Database integration | 24 |
-| Total | 120 |
+| **Total** | **120** |
 
-Recorded local result:
+The recorded JUnit report contains:
 
-```text
-120 passed in 11.19s
-```
+| Result | Count |
+|---|---:|
+| Tests | 120 |
+| Failures | 0 |
+| Errors | 0 |
+| Skipped | 0 |
 
-This represents a historical recorded execution, not a guarantee that every subsequent revision or environment passes the complete suite.
+These are historical recorded results.
 
-### 24.3 Parser Testing
+They do not independently verify every subsequent code revision.
 
-Parser tests investigate:
+### 24.3 Document Parsing Tests
 
-- Format detection
-- Supported document parsing
-- Text extraction
-- Table extraction
-- Source location preservation
-- Document processing statuses
+Coverage includes selected verification of:
 
-### 24.4 Persian Normalization Testing
+- File format detection.
+- Source hashing.
+- UTF-8 handling.
+- PDF page processing.
+- PDF source references.
+- DOCX structures.
+- HTML table interpretation.
+- Unsupported or invalid document handling.
 
-Normalization tests investigate:
+### 24.4 Persian Normalization Tests
 
-- Arabic and Persian character conversion
-- Persian digit conversion
-- Arabic digit conversion
-- Unicode compatibility forms
-- Whitespace processing
-- Original source preservation
-- Normalized-to-original offset mapping
+Coverage includes:
 
-### 24.5 Extraction Testing
+- Persian character variants.
+- Arabic character variants.
+- Digit normalization.
+- Unicode compatibility forms.
+- Separator normalization.
+- Whitespace normalization.
+- Original source recovery.
+- Source-offset consistency.
+- Normalization idempotency.
 
-Extraction tests investigate selected examples of:
+### 24.5 Information Extraction Tests
 
-- Scalar extraction
-- Contextual table extraction
-- Person recognition
-- Organisation recognition
-- Identifier extraction
-- Relationship extraction
-- Selected refinement rules
+Coverage includes selected verification of:
 
-### 24.6 Raw Storage Testing
+- Scalar extraction.
+- Date recognition.
+- Financial expression recognition.
+- Identifier recognition.
+- Original source offsets.
+- Contextual table extraction.
+- Deterministic extraction.
+- Entity identifier consistency.
 
-Storage tests investigate:
+### 24.6 Raw Storage Tests
 
-- JSON serialization
-- Schema structure
-- Document hash consistency
-- Entity identifier uniqueness
-- Relationship reference consistency
-- Manifest creation
-- Raw evidence preservation
+Coverage includes:
 
-### 24.7 Database Integration Testing
+- JSON persistence.
+- JSON loading.
+- Original source preservation.
+- Entity reference consistency.
+- Relationship reference consistency.
+- Corpus manifests.
+- Partial document preservation.
+- Repeated export behavior.
 
-Database tests investigate:
+### 24.7 Database Integration Tests
 
-- Schema construction
-- Canonical entity generation
-- Corporate alias resolution
-- Cross-document person resolution
-- Relationship preservation
-- SQL query behavior
-- Foreign key integrity
-- Logical database reconstruction
+Coverage includes:
 
-### 24.8 Run the Complete Test Suite
+- Database reconstruction.
+- SQLite integrity.
+- Foreign key integrity.
+- Document counts.
+- Identifier uniqueness.
+- Raw mention preservation.
+- Relationship evidence preservation.
+- Alias resolution.
+- Cross-document identity resolution.
+- SQL query behavior.
+- Leading-zero preservation.
+
+### 24.8 Execute the Complete Test Suite
 
 ```bash
 python -m pytest tests/ -q
 ```
 
-Some tests depend on specific reference corpus documents and generated artifacts.
+Some tests require the original authorized reference corpus.
 
-A source-only or privacy-sanitized repository copy may require replacement synthetic fixtures before the entire original test suite can run.
+A source-only copy without the reference documents cannot reproduce all corpus-dependent integration tests.
 
-### 24.9 Run Normalization Tests
+### 24.9 Execute Normalization Tests
 
 ```bash
 python -m pytest tests/test_normalization.py -v
 ```
 
-### 24.10 Run Database Integration Tests
+### 24.10 Execute Database Integration Tests
 
 ```bash
 python -m pytest tests/test_database.py -v
@@ -2350,171 +2353,239 @@ python -m pytest tests/test_database.py -v
 
 ### 24.11 Generate a JUnit XML Report
 
-After creating the output report directory:
+Create the report directory if it does not already exist.
+
+```bash
+python -c "from pathlib import Path; Path('outputs/reports').mkdir(parents=True, exist_ok=True)"
+```
+
+Generate the report:
 
 ```bash
 python -m pytest tests/ -q --junitxml=outputs/reports/final_tests.xml
 ```
 
-### 24.12 Verify Python Source Syntax
+### 24.12 Validate Python Source Syntax
 
 ```bash
-python -m compileall src scripts tests app.py run.py
+python -m compileall -q src scripts tests app.py run.py
 ```
 
-### 24.13 Continuous Integration Status
+### 24.13 Continuous Integration
 
-The repository contains an automated test suite intended for local execution.
+The repository includes a GitHub Actions workflow named `Engineering CI`.
 
-A GitHub Actions continuous integration workflow is not currently configured in the inspected repository revision.
+The workflow is triggered by:
 
-### 24.14 Evaluation Boundaries
+- Push events targeting the `main` branch.
+- Pull requests targeting the `main` branch.
+- Manual workflow execution.
 
-Passing implementation tests demonstrates expected behavior for tested scenarios.
+The workflow uses the following configuration:
 
-It does not establish:
+| Configuration | Implementation |
+|---|---|
+| Runner | ubuntu-latest |
+| Python | 3.10 |
+| Workflow permissions | contents: read |
+| Timeout | 20 minutes |
+| Dependency caching | pip |
+| Concurrency control | Enabled |
+| Superseded run cancellation | Enabled |
+| UTF-8 environment | Enabled |
+| Checkout credential persistence | Disabled |
 
-- Perfect extraction accuracy.
-- Complete entity resolution correctness.
-- Generalization to unseen document layouts.
-- Production-grade security.
-- Correct interpretation of every financial or legal statement.
+### 24.14 Automated CI Validation Scope
+
+```mermaid
+flowchart TD
+    A["Push or pull request"] --> B["Checkout source"]
+    B --> C["Python environment"]
+    C --> D["Dependency installation"]
+    D --> E["Dependency validation"]
+    E --> F["Python syntax validation"]
+    F --> G["Normalization tests"]
+    G --> H["Scalar extraction tests"]
+    H --> I["Parser regression tests"]
+```
+
+The automated workflow includes:
+
+| CI Stage | Responsibility |
+|---|---|
+| Source checkout | Retrieve required repository files |
+| Python setup | Configure the Python environment |
+| Dependency installation | Install declared dependencies |
+| Dependency consistency | Detect incompatible dependency installations |
+| Syntax validation | Compile Python source files |
+| Normalization testing | Validate Persian preprocessing |
+| Scalar extraction testing | Validate selected extraction behavior |
+| Parser regression testing | Validate selected document-processing behavior |
+
+The workflow intentionally selects tests that do not require loading the original document corpus.
+
+Sparse checkout limits the files populated into the workflow working tree. It is not an independent security boundary.
+
+The full corpus-dependent integration suite remains available for authorized local execution.
+
+### 24.15 Current CI Status
+
+GitHub Actions provides the authoritative execution status for the current workflow revision.
+
+The first observed CI execution successfully completed dependency installation and dependency consistency validation but detected an indentation error in `app.py` during Python source compilation.
+
+Subsequent test stages were skipped during that execution.
+
+A successful CI result must be established through a subsequent successful workflow run after correction.
+
+[![Engineering CI](https://github.com/mahmmooudian/persian-document-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/mahmmooudian/persian-document-intelligence/actions/workflows/ci.yml)
+
+- Workflow: [.github/workflows/ci.yml](.github/workflows/ci.yml)
+- Execution history: [GitHub Actions](https://github.com/mahmmooudian/persian-document-intelligence/actions)
+
+### 24.16 Evaluation Boundaries
+
+Automated software tests verify selected implementation behavior.
+
+A successful test suite does not establish complete extraction correctness.
+
+Independent annotated evaluation remains necessary to establish information extraction and entity resolution accuracy.
+
+Detailed validation methodology and historical results are documented in [CHECK.md](CHECK.md).
 
 ---
 
 ## 25. Reproducibility
 
-### 25.1 Reproducible Processing
+### 25.1 Reproducibility Design
 
-The core processing pipeline uses deterministic extraction and resolution methods.
+The core processing pipeline uses deterministic extraction and resolution mechanisms.
 
-For consistent inputs and compatible software environments, the project aims to produce equivalent logical extraction and database outputs.
+The project aims to reproduce equivalent logical results under consistent inputs and compatible execution environments.
 
 ### 25.2 Reproducibility Components
 
 | Component | Mechanism |
 |---|---|
-| Source document identity | SHA-256 hashes |
-| Document processing order | Deterministic sorting |
-| Information extraction | Explicit rules |
-| Mention identity | Deterministic digest |
-| Canonical identity | Deterministic construction |
-| Raw extraction storage | Versioned JSON |
-| Database reconstruction | Manifest-driven build |
-| Relational integrity | SQLite validation |
-| Software environment | Pinned dependency record |
-| Behavior verification | Automated tests |
+| Document identity | SHA-256 hashing |
+| Processing order | Deterministic document sorting |
+| Extraction behavior | Explicit domain rules |
+| Source mapping | Original span references |
+| Mention identity | Deterministic identifier construction |
+| Canonical identity | Deterministic resolution |
+| Raw persistence | Versioned JSON |
+| Structured reconstruction | Manifest-driven SQLite build |
+| Relational validation | Integrity and foreign key checks |
+| Dependency information | Pinned requirements |
+| Automated validation | pytest and GitHub Actions |
 
 ### 25.3 Logical Reconstruction
 
-The structured database can be regenerated from persisted raw JSON records without reparsing every original document.
+The structured database can be regenerated from valid persisted raw JSON records without reparsing every source document.
 
-This supports independent investigation of:
+Repeated reconstruction creates a fresh database rather than appending duplicate observations to an existing database.
 
-- Entity resolution
-- Database construction
-- Query semantics
-- Relationship evidence mapping
-
-Repeated reconstruction does not append duplicate records to an existing database.
+Logical equivalence does not necessarily imply byte-for-byte identical database files or execution reports.
 
 ### 25.4 Reproducibility Boundaries
 
-Exact reproduction of the historical reference-corpus results requires the corresponding authorized source files or raw artifacts.
+Exact reproduction of historical reference-corpus measurements requires the corresponding authorized source documents or valid raw artifacts.
 
-A source-only repository permits inspection and execution of the implementation using suitable local inputs.
-
-It does not independently reproduce historical results when the original corpus is unavailable.
+Different dependency versions, parser implementations, document collections, and execution environments may produce different results.
 
 ### 25.5 Local Execution
 
-The core processing pipeline does not require:
+The core pipeline does not require:
 
-- External large language models
-- Commercial AI APIs
-- Hosted inference services
-- GPU acceleration
-- Remote database servers
+- GPU acceleration.
+- Hosted model inference.
+- Commercial AI APIs.
+- External LLM services.
+- Remote database servers.
 
-Dependencies may require network access during initial installation.
+Network connectivity may be required during initial dependency installation.
 
 ---
 
 ## 26. Known Limitations
 
-The current system is a functional document intelligence prototype.
+The project is an engineering prototype with explicitly documented limitations.
 
-Its limitations are intentionally documented.
+### 26.1 Optical Character Recognition
 
-### 26.1 OCR
+OCR is not implemented.
 
-Image-only PDF processing is not supported.
-
-Documents without usable text may require an independent OCR solution.
+Image-only documents may require an independent OCR processing stage.
 
 ### 26.2 Persian PDF Reading Order
 
-Reading-order recovery relies on heuristic interpretation.
+Reading-order recovery is heuristic.
 
-Complex layouts and mixed-direction text can still produce incorrect interpretations.
+Complex layouts and mixed-direction text may produce incorrect interpretations.
 
-### 26.3 Financial Information Extraction
+### 26.3 Financial Extraction
 
-Complex financial statements, monetary units and numeric classifications are incompletely handled.
+Financial statement interpretation and monetary unit normalization remain incomplete.
 
 ### 26.4 Shareholding Relationships
 
-Financial ownership and shareholding relationships are not comprehensively represented in the current canonical relationship model.
+Shareholding and ownership relationships are not comprehensively represented.
 
 ### 26.5 Identifier Validation
 
-Identifier validation is structural.
+Structural identifier checks are implemented.
 
-Complete national identifier checksum validation is not implemented.
+Comprehensive national identifier checksum validation is not implemented.
 
-### 26.6 Date Validation
+### 26.6 Persian Calendar Validation
 
-Date normalization supports selected patterns but does not fully implement Persian calendar rules.
+Selected date patterns are supported.
 
-### 26.7 Entity Boundary Errors
+Complete Persian calendar and leap-year validation are not implemented.
 
-Domain-specific rules may incorrectly identify the boundaries of person names, organisation names or financial expressions.
+### 26.7 Entity Boundary Recognition
+
+Rule-based recognition may incorrectly identify organisation names, personal names, or financial expression boundaries.
 
 ### 26.8 Entity Resolution Ambiguity
 
-Exact normalized organisation-name matching may produce incorrect associations.
+Name-based organisation matching can produce incorrect associations.
 
-Conservative person resolution may also leave multiple unresolved observations for one real-world person.
+Conservative personal resolution may retain duplicate real-world identities.
 
-### 26.9 Historical Relationship Interpretation
+### 26.9 Historical Relationship Modeling
 
-Current and historical roles are not comprehensively distinguished.
+Historical and current organisational roles are not comprehensively distinguished.
 
-The presence of a recorded relationship does not establish that the relationship remains active.
+An extracted relationship does not independently establish that the relationship remains active.
 
-### 26.10 Native Spreadsheet Support
+### 26.10 Native Spreadsheet Parsing
 
-HTML content using an XLS extension is supported.
+HTML content with an XLS extension is supported.
 
-General legacy binary XLS and native XLSX parsing are not currently implemented in the parser registry.
+Native binary XLS and XLSX parsing are not implemented in the current parser registry.
 
 ### 26.11 Independent Accuracy Evaluation
 
-A complete independently annotated evaluation corpus is not available.
+A complete independently annotated reference corpus is not available.
 
-Corpus-wide precision, recall, F1-score and entity resolution accuracy are not claimed.
+Corpus-wide extraction precision, recall, F1-score, and identity resolution accuracy are not established.
 
 ### 26.12 Scalability
 
-The reference results were obtained from a relatively small document collection.
-
-Distributed ingestion, large-scale concurrent processing and production-scale throughput have not been established.
+Production-scale throughput, distributed ingestion, and large-scale concurrent workloads have not been established.
 
 ### 26.13 Multi-User Deployment
 
-The application is designed for local execution.
+Dedicated authentication, authorization, and multi-tenant isolation are not implemented.
 
-Dedicated authentication, authorization and multi-tenant isolation are not implemented.
+### 26.14 Continuous Integration Validation
+
+The workflow currently validates a selected corpus-independent test scope.
+
+Complete cross-platform testing and automatic execution of a privacy-safe full integration suite remain development objectives.
+
+The live CI badge and workflow history should be consulted for the status of the current revision.
 
 ---
 
@@ -2522,136 +2593,212 @@ Dedicated authentication, authorization and multi-tenant isolation are not imple
 
 ### 27.1 Local-First Processing
 
-The pipeline processes documents locally without requiring external AI inference services.
+PDI processes documents locally without requiring transmission of source content to external AI inference providers.
 
-This reduces the need to transmit document content to third-party model providers.
+Local execution does not independently guarantee complete data security.
 
-Local processing alone does not guarantee complete data security.
-
-### 27.2 Data Sensitivity
+### 27.2 Sensitive Information
 
 Corporate and administrative documents may contain:
 
-- Personal identifiers
-- Corporate identifiers
-- Financial information
-- Organisational relationships
-- Private correspondence
-- Other confidential information
+- Personal identifiers.
+- Corporate identifiers.
+- Financial information.
+- Organisational relationships.
+- Confidential correspondence.
+- Other sensitive information.
 
-Only process documents that you are authorized to access.
+Only documents that the operator is authorized to access and process should be used.
 
 ### 27.3 Dashboard Access
 
 The dashboard is configured to bind to localhost.
 
-Its database connection uses read-only mode.
+Its SQLite connection uses read-only mode.
 
-These controls do not provide comprehensive authentication or authorization.
+These controls are not substitutes for authentication, authorization, or comprehensive application security.
 
-The application should not be exposed publicly without appropriate access controls and additional security review.
+The dashboard should not be exposed publicly without appropriate access controls and additional security review.
 
-### 27.4 Data Storage Considerations
+### 27.4 Storage Considerations
 
-Raw JSON artifacts and SQLite databases can contain original extracted text and sensitive identifiers.
+Raw JSON, SQLite databases, execution reports, and extracted evidence may contain sensitive source information.
 
-The project does not implement encryption at rest or comprehensive automatic redaction.
+The current implementation does not provide comprehensive automatic redaction or application-level encryption at rest.
 
-Deterministic SHA-256 identifiers are not substitutes for encryption or anonymization.
+Deterministic SHA-256-based identifiers must not be treated as anonymization mechanisms.
 
 ### 27.5 Public Distribution
 
-Before distributing a repository copy, ensure that the following content is removed or appropriately sanitized:
+Before distributing repository contents, evaluate whether the source documents, generated artifacts, fixtures, and historical commits are authorized for redistribution.
 
-- Original confidential documents
-- Raw extraction artifacts
-- Generated relational databases
-- Reports containing personal identifiers
-- Sensitive test fixtures
-- Local secrets and credentials
-- Confidential material retained in Git history
+Particular attention should be paid to:
 
-Public demonstrations should use synthetic, appropriately licensed or explicitly authorized documents.
+- Original source documents.
+- Raw JSON extraction artifacts.
+- Generated relational databases.
+- Reports containing personal identifiers.
+- Corpus-dependent test fixtures.
+- Local secrets.
+- Sensitive information retained in Git history.
 
-### 27.6 Interpretation Responsibility
+Public demonstrations should use synthetic, appropriately licensed, or explicitly authorized documents.
 
-Extracted facts and inferred identity associations may contain errors.
+### 27.6 Continuous Integration Security
 
-They should not be treated as authoritative legal, financial or personal intelligence without independent verification.
+The CI workflow uses:
+
+- Read-only repository permissions.
+- Disabled checkout credential persistence.
+- Execution timeouts.
+- Concurrency control.
+- Selected corpus-independent tests.
+
+The workflow does not intentionally execute the original corpus-dependent integration tests or upload generated document evidence as CI artifacts.
+
+These measures do not provide complete repository confidentiality or eliminate software supply-chain risks.
+
+### 27.7 Interpretation Responsibility
+
+Extracted observations and canonical identity associations may contain errors.
+
+Analytical outputs should not be treated as independently authoritative legal, financial, or personal intelligence without appropriate source verification.
 
 ---
 
 ## 28. Future Development
 
-The following items describe possible technical extensions rather than implemented capabilities.
+The following items represent planned or possible engineering extensions rather than implemented capabilities.
 
 | Development Direction | Objective |
 |---|---|
-| Local OCR integration | Process scanned and image-only documents |
-| Native XLS and XLSX parsers | Extend spreadsheet format support |
-| Advanced Persian layout analysis | Improve mixed-direction document interpretation |
+| Local OCR integration | Support image-only documents |
+| Native XLS and XLSX parsers | Expand spreadsheet support |
+| Advanced Persian layout analysis | Improve document reading-order interpretation |
 | Identifier checksum validation | Strengthen identifier quality checks |
-| Financial unit normalization | Improve monetary consistency |
-| Persian calendar validation | Strengthen date processing |
-| Shareholding extraction | Expand financial relationship coverage |
-| Temporal relationship modeling | Distinguish historical and current observations |
+| Financial unit normalization | Improve monetary interpretation |
+| Persian calendar validation | Improve date consistency |
+| Shareholding extraction | Extend financial relationship coverage |
+| Temporal relationship modeling | Distinguish historical and active relationships |
 | Human review workflows | Investigate ambiguous identities |
-| Annotated evaluation corpus | Measure extraction precision, recall and F1-score |
-| Synthetic public test fixtures | Improve privacy-safe reproducibility |
-| Batch processing improvements | Investigate larger document collections |
-| Automated CI workflows | Strengthen ongoing engineering validation |
-| Structured API | Support integration with external applications |
-| Data redaction | Improve safe evidence export |
+| Annotated evaluation corpus | Establish precision, recall, and F1-score |
+| Synthetic regression fixtures | Enable privacy-safe integration testing |
+| Batch processing improvements | Evaluate larger document collections |
+| Extended CI coverage | Strengthen automated integration validation |
+| Cross-platform testing | Evaluate Windows and Linux compatibility |
+| Structured API | Support external application integration |
+| Evidence redaction | Improve safe evidence export |
 | Access control | Support authorized multi-user deployments |
+| Dependency security review | Strengthen software supply-chain controls |
+| Release management | Establish versioned engineering milestones |
+
+### 28.1 Recommended Engineering Priorities
+
+| Priority | Development Area |
+|---|---|
+| P1 | Resolve current source validation failures |
+| P1 | OCR and identifier classification improvements |
+| P1 | Synthetic regression fixtures |
+| P1 | Independent extraction quality evaluation |
+| P1 | Sensitive data handling |
+| P2 | Financial extraction improvements |
+| P2 | Expanded relationship semantics |
+| P2 | Temporal relationship interpretation |
+| P2 | Native spreadsheet support |
+| P3 | Performance evaluation and scalability |
+| P3 | Structured API and deployment architecture |
+
+Priorities represent engineering recommendations rather than measured risk probabilities.
 
 ---
 
 ## 29. Technology Stack
 
-| Technology | Purpose |
+### 29.1 Core Technologies
+
+| Technology | Responsibility |
 |---|---|
-| Python | Core application and data engineering |
-| PyMuPDF | PDF parsing and document structure |
+| Python | Core software implementation |
+| PyMuPDF | PDF parsing and structural extraction |
 | python-docx | DOCX parsing |
-| Beautiful Soup | HTML and table parsing |
+| Beautiful Soup | HTML and table processing |
 | Regular expressions | Deterministic information extraction |
-| Python Unicode utilities | Persian text normalization |
-| Dataclasses | Structured data models |
-| SHA-256 | Deterministic identifiers and document hashing |
+| Unicode utilities | Persian text normalization |
+| Dataclasses | Shared data contracts |
+| SHA-256 | Document hashing and deterministic identifiers |
 | JSON | Raw evidence persistence |
-| SQLite | Relational intelligence database |
-| SQL | Organisational relationship analytics |
-| Pandas | Tabular data processing |
+| SQLite | Relational data storage |
+| SQL | Analytical queries |
+| Pandas | Tabular exploration |
 | Streamlit | Interactive dashboard |
-| Plotly | Interactive visualizations |
+| Plotly | Interactive visualization |
 | Pytest | Automated software testing |
 | Git | Version control |
+| GitHub Actions | Continuous integration |
 
-The dependency record also includes openpyxl.
+### 29.2 Recorded Dependency Versions
 
-Native XLSX parsing is not currently exposed through the parser registry.
+| Dependency | Recorded Version |
+|---|---|
+| PyMuPDF | 1.28.2 |
+| python-docx | 1.2.0 |
+| openpyxl | 3.1.5 |
+| beautifulsoup4 | 4.15.0 |
+| pytest | 9.2.0 |
+| streamlit | 1.65.0 |
+| plotly | 7.2.0 |
+| pandas | 2.3.3 |
+
+The authoritative dependency declarations are maintained in [requirements.txt](requirements.txt).
+
+The dependency record includes `openpyxl`, but native XLSX parsing is not currently exposed through the parser registry.
 
 ---
 
 ## 30. Development Transparency
 
-Persian Document Intelligence was developed through an iterative engineering workflow involving:
+Persian Document Intelligence has been developed through an iterative engineering workflow involving:
 
-- Problem analysis
-- Corpus inspection
-- Modular architecture design
-- Implementation
-- Extraction refinement
-- Automated testing
-- Database validation
-- Evidence inspection
-- Technical documentation
+1. Problem formulation.
+2. Data understanding.
+3. Requirements analysis.
+4. Architecture design.
+5. Parser implementation.
+6. Persian preprocessing.
+7. Information extraction development.
+8. Contextual extraction refinement.
+9. Relationship construction.
+10. Entity resolution.
+11. Evidence storage.
+12. Relational database construction.
+13. SQL analytics.
+14. Interactive interface development.
+15. Automated testing.
+16. Engineering validation.
+17. Continuous integration.
+18. Technical documentation.
 
-AI-assisted development tools, including ChatGPT, were used to support architecture discussions, implementation drafts, debugging, test development and documentation.
+AI-assisted development tools, including ChatGPT, have been used to support architecture discussions, implementation drafts, debugging, test development, and technical documentation.
 
-The runtime extraction pipeline does not depend on ChatGPT or another external generative AI service.
+The runtime extraction and resolution pipeline does not depend on ChatGPT or another external generative AI service.
 
-Recorded results are presented alongside their evaluation limitations to support transparent technical review.
+Historical measurements are reported together with their evaluation boundaries.
+
+Unimplemented functionality is identified explicitly.
+
+### 30.1 Engineering Documentation
+
+- [Data Understanding and Engineering Requirements](UNDERSTANDING.md)
+- [Architecture Decision Records](DECISIONS.md)
+- [Engineering Validation and Quality Report](CHECK.md)
+- [Continuous Integration Workflow](.github/workflows/ci.yml)
+
+### 30.2 Repository Activity
+
+- [Commit history](https://github.com/mahmmooudian/persian-document-intelligence/commits/main/)
+- [Pull requests](https://github.com/mahmmooudian/persian-document-intelligence/pulls)
+- [GitHub Actions](https://github.com/mahmmooudian/persian-document-intelligence/actions)
+- [Releases](https://github.com/mahmmooudian/persian-document-intelligence/releases)
 
 ---
 
@@ -2663,16 +2810,17 @@ Recorded results are presented alongside their evaluation limitations to support
 
 Research and engineering interests:
 
-- Artificial Intelligence
-- Natural Language Processing
-- Document Intelligence
-- Information Extraction
-- Entity Resolution
-- Data Engineering
-- Relational Data Modeling
-- Machine Learning
-- Explainable AI Systems
-- Software Architecture
+- Artificial Intelligence.
+- Natural Language Processing.
+- Document Intelligence.
+- Information Extraction.
+- Entity Resolution.
+- Data Engineering.
+- Relational Data Modeling.
+- Machine Learning.
+- Explainable AI.
+- Software Architecture.
+- Reliable AI Systems.
 
 ### Professional Links
 
@@ -2682,25 +2830,29 @@ Research and engineering interests:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge)](https://mahmmooudian.github.io/)
 
-### Related Projects
+### Related Engineering Projects
 
-- [Adaptive Document Intelligence RAG](https://github.com/mahmmooudian/adaptive-document-intelligence-rag)
-- [Controlled Order Agent](https://github.com/mahmmooudian/controlled-order-agent)
-- [Water Network AI Analyzer](https://github.com/mahmmooudian/water-network-ai-analyzer)
-- [Med-AGCNet V2](https://github.com/mahmmooudian/Med-AGCNet-V2)
+| Project | Research and Engineering Focus |
+|---|---|
+| [Adaptive Document Intelligence RAG](https://github.com/mahmmooudian/adaptive-document-intelligence-rag) | Retrieval-Augmented Generation and grounded document intelligence |
+| [Controlled Order Agent](https://github.com/mahmmooudian/controlled-order-agent) | Governed AI agents and controlled tool execution |
+| [Water Network AI Analyzer](https://github.com/mahmmooudian/water-network-ai-analyzer) | Hydraulic modeling, machine learning, and optimization |
+| [Med-AGCNet V2](https://github.com/mahmmooudian/Med-AGCNet-V2) | Medical image classification and deep learning research |
 
 ---
 
 ## 32. License and Data Rights
 
-No explicit source-code license is currently provided in the inspected repository.
+No explicit source-code license is currently provided in this repository.
 
-Third-party libraries and external documents remain subject to their respective licenses and usage conditions.
+Third-party software libraries remain subject to their respective licenses.
 
-Source-code availability does not automatically grant permission to redistribute confidential or third-party document contents.
+Source documents, extracted evidence, generated datasets, and other external materials remain subject to their applicable rights and usage conditions.
+
+Public availability of repository contents does not automatically grant permission to redistribute third-party documents or confidential information.
 
 ---
 
-**Persian Document Intelligence**
+**Persian Document Intelligence (PDI)**
 
-*Evidence Preservation · Deterministic NLP · Entity Resolution · Relational Analytics · Modular Data Engineering*
+*Evidence Preservation · Deterministic NLP · Entity Resolution · Relational Analytics · Reproducible Data Engineering*
