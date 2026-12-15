@@ -447,7 +447,7 @@ with st.sidebar:
             "Entity Explorer",
             "Relationship Explorer",
             "SQL Analytics",
-            "Quality Assessment",
+            "Quality & Diagnostics",
         ],
         label_visibility="collapsed",
     )
@@ -467,9 +467,9 @@ with st.sidebar:
         "Deterministic extraction · Local processing"
     )
 
-    st.warning(
-        "Private assessment data. "
-        "Do not expose this dashboard publicly."
+        st.warning(
+        "Document data may contain sensitive information. "
+        "Use this workspace only with authorized documents."
     )
 
     if st.button(
@@ -1517,7 +1517,7 @@ def sql_analytics():
 
     hero(
         "SQL Analytics",
-        "Execute the assessment queries against the relational database.",
+        "Explore organisational relationships through structured SQL analytics.",
     )
 
     options = {
@@ -1617,7 +1617,7 @@ def sql_analytics():
 def quality_assessment():
 
     hero(
-        "Quality Assessment",
+        "Quality & Diagnostics",
         "Software verification, processing coverage and known limitations.",
     )
 
@@ -1688,12 +1688,9 @@ def quality_assessment():
         """
     )
 
-    section("Assessment Documentation")
+    section("Engineering Documentation")
 
     documentation = [
-        "UNDERSTANDING.md",
-        "CHECK.md",
-        "DECISIONS.md",
         "README.md",
     ]
 
@@ -1730,7 +1727,7 @@ PAGES = {
     "Entity Explorer": entity_explorer,
     "Relationship Explorer": relationship_explorer,
     "SQL Analytics": sql_analytics,
-    "Quality Assessment": quality_assessment,
+    "Quality & Diagnostics": quality_assessment,
 }
 
 PAGES[page]()
@@ -1738,11 +1735,11 @@ PAGES[page]()
 
 st.markdown(
     """
-    <div class="footer">
-        PERSIAN DOCUMENT INTELLIGENCE<br>
-        Data & AI Engineer Practical Assessment<br>
-        Local · Evidence-preserving · Deterministic
-    </div>
+ <div class="footer">
+    PERSIAN DOCUMENT INTELLIGENCE<br>
+    Designed and Developed by Amir Mohammad Mahmoudian<br>
+    Document Intelligence · Data Engineering · Evidence-Preserving NLP
+</div>
     """,
     unsafe_allow_html=True,
 )
