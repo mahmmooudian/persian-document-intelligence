@@ -1,52 +1,248 @@
-# Extraction Quality Assessment
+# Engineering Validation & Quality Report
 
-## 1. Evaluation Overview
+## Persian Document Intelligence (PDI)
 
-**Project:** Persian Document Intelligence
+**Software Validation · Information Extraction Evaluation · Data Integrity · Error Analysis · Reproducibility**
 
-**Evaluation date:** December 4, 2026
+---
 
-**Evaluated implementation:** Git commit `abde7de`
+## 1. Executive Summary
 
-**Dataset:** 20 Persian corporate, legal, and financial documents.
+This document presents the recorded engineering validation, qualitative extraction evaluation and known limitations of Persian Document Intelligence.
 
-**Evaluation approach:** Document-level review of extracted text, table content, entity mentions, relationships, source evidence, and selected canonical identities.
+The evaluation investigates the behavior of the complete document intelligence workflow, including:
 
-The evaluation uses the generated audit reports and observations from the original corpus inspection. AI assistance was used to compare extraction results and identify potential errors.
+- Document ingestion and parsing
+- Persian language normalization
+- Scalar and named entity extraction
+- Contextual table interpretation
+- Relationship extraction
+- Source evidence preservation
+- Cross-document entity resolution
+- Relational database construction
+- SQL analytics
+- Automated software verification
 
-This report distinguishes successful technical execution from semantic extraction quality. It does not claim that every extracted mention is correct or that every relevant source fact has been recovered.
+The report intentionally distinguishes between successful technical execution and semantic extraction quality.
 
-## 2. Evaluation Methodology
+A successfully processed document does not necessarily contain complete or correct extracted information.
 
-The following information categories were considered:
+Similarly, passing automated software tests does not establish perfect real-world information extraction accuracy.
 
-- Organisations
-- People
-- Dates
-- Financial amounts
-- National identifiers
-- Registration numbers
-- Organisational roles
-- Percentages
-- Share counts
-- Relationships
+---
 
-The evaluation distinguishes between:
+## 2. Evaluation Metadata
 
-- **Correct extraction:** A source-supported value extracted with an appropriate information type.
-- **Incorrect extraction:** A value assigned an incorrect type, boundary, or semantic interpretation.
-- **Missed extraction:** Relevant information present in the source but absent from the extracted results.
-- **Unresolved information:** Extracted information that cannot confidently be associated with a specific entity or relationship.
+| Property | Recorded Value |
+|---|---|
+| Project | Persian Document Intelligence |
+| Historical evaluation date | December 4, 2026 |
+| Evaluated implementation | Git commit `abde7de` |
+| Reference corpus | 20 Persian documents |
+| Evaluation approach | Qualitative document-level review |
+| Processing architecture | Deterministic and local |
+| Primary database | SQLite |
+| Test framework | Pytest |
+| Independent annotated benchmark | Not available |
 
-Repeated mentions are retained in the raw extraction layer. They are not automatically treated as duplicate errors.
+This report consolidates historical evaluation observations and recorded execution results.
 
-The current review is qualitative and includes selected verified examples. A fully annotated independent gold-standard dataset has not been completed.
+It does not represent a new full execution of every experiment against the latest repository revision.
 
-Consequently, corpus-wide precision, recall, and F1-score are not reported.
+---
 
-## 3. Document-Level Evaluation
+## 3. Evaluation Objectives
 
-| Document | Raw mentions | Raw relationships | Processing status |
+The validation framework investigates five principal engineering dimensions.
+
+| Dimension | Objective |
+|---|---|
+| Functional correctness | Verify expected software behavior |
+| Extraction quality | Investigate selected source-supported facts and extraction errors |
+| Data provenance | Verify preservation of original extraction evidence |
+| Relational integrity | Validate structured database relationships |
+| Reproducibility | Investigate consistency across repeated processing |
+
+Additional objectives include:
+
+1. Identify unsupported document structures.
+2. Investigate Persian-specific extraction problems.
+3. Distinguish raw observations from canonical identities.
+4. Evaluate identifier-based identity associations.
+5. Validate selected analytical query results.
+6. Document unresolved information.
+7. Establish a prioritized improvement roadmap.
+
+---
+
+## 4. Evaluation Methodology
+
+### 4.1 Evaluation Workflow
+
+```mermaid
+flowchart TD
+    A["Reference document corpus"] --> B["Document parsing"]
+    B --> C["Inspect text and table evidence"]
+    C --> D["Inspect entity extraction"]
+    D --> E["Inspect relationships"]
+    E --> F["Review canonical identities"]
+    F --> G["Validate relational database"]
+    G --> H["Evaluate analytical queries"]
+    H --> I["Document errors and limitations"]
+```
+
+Automated tests complement the qualitative document review.
+
+### 4.2 Extraction Classification
+
+| Classification | Definition |
+|---|---|
+| Correct extraction | Source-supported value assigned an appropriate information type |
+| Incorrect extraction | Value assigned an incorrect type, boundary or semantic interpretation |
+| Missed extraction | Relevant source information absent from extracted results |
+| Incomplete extraction | Information recovered without its complete contextual attributes |
+| Unresolved information | Observation without sufficient identity or relationship evidence |
+
+### 4.3 Processing Statuses
+
+Processing status is evaluated independently of semantic extraction quality.
+
+| Status | Meaning |
+|---|---|
+| Success | Processing workflow completed |
+| Partial | Processing incomplete or relevant content unavailable |
+| Failed | Processing could not be completed |
+
+### 4.4 Review Boundaries
+
+The original evaluation used:
+
+- Document-level inspection.
+- Generated extraction audit reports.
+- Selected source-to-output comparisons.
+- Relational database inspection.
+- SQL query verification.
+- Automated software tests.
+
+AI-assisted review was used to support selected comparisons and identify potential extraction errors.
+
+The reference review is not an independently annotated gold-standard evaluation.
+
+Consequently, complete corpus-wide precision, recall and F1-score are not reported.
+
+### 4.5 Evidence Privacy
+
+This report retains aggregate measurements, error categories and technical observations.
+
+Individual personal names, personal identifiers, confidential financial values and unnecessary source-specific identifying details are not reproduced in the report.
+
+Full evidence should only be inspected through authorized document artifacts.
+
+---
+
+## 5. Reference Corpus
+
+### 5.1 Corpus Composition
+
+| File Format | Documents |
+|---|---:|
+| PDF | 10 |
+| TXT | 8 |
+| DOCX | 1 |
+| HTML with XLS extension | 1 |
+| Total | 20 |
+
+### 5.2 Document Characteristics
+
+The reference corpus includes:
+
+- Corporate change notices.
+- Board appointments.
+- Auditor appointments.
+- Registered capital increases.
+- Financial statements.
+- Shareholder information.
+- Meeting invitations.
+- Material information disclosures.
+- Securities issuance information.
+
+### 5.3 Principal Data Challenges
+
+- Heterogeneous document structures.
+- Persian Unicode inconsistencies.
+- Complex table layouts.
+- Mixed numerical separators.
+- Missing identifiers.
+- Historical organisation names.
+- Reversed PDF reading order.
+- Image-based PDF content.
+- Ambiguous entity relationships.
+- Incomplete temporal information.
+
+---
+
+## 6. Recorded Engineering Baseline
+
+| Metric | Result |
+|---|---:|
+| Input documents | 20 |
+| Successfully processed | 19 |
+| Partially processed | 1 |
+| Failed documents | 0 |
+| Raw entity mentions | 359 |
+| Raw relationships | 114 |
+| Canonical entities | 66 |
+| Canonical organisations | 42 |
+| Canonical people | 24 |
+| Entity aliases | 73 |
+| Canonical relationships | 56 |
+| Relationship evidence records | 56 |
+| Foreign key violations | 0 |
+| Resolution warnings | 0 |
+| Recorded automated tests passed | 120 / 120 |
+| Recorded pipeline execution time | 2.047 seconds |
+
+The recorded measurements describe the reference execution environment and corpus.
+
+They do not establish production-scale throughput, generalization performance or complete semantic correctness.
+
+---
+
+## 7. Document Processing Coverage
+
+### 7.1 Processing Results
+
+| Processing Status | Document Count | Percentage |
+|---|---:|---:|
+| Success | 19 | 95% |
+| Partial | 1 | 5% |
+| Failed | 0 | 0% |
+| Total | 20 | 100% |
+
+### 7.2 Processing Coverage Formula
+
+```text
+Successful Processing Rate =
+    Successfully Processed Documents / Total Documents
+
+Successful Processing Rate = 19 / 20 = 95%
+```
+
+This metric represents processing completion rather than extraction accuracy.
+
+### 7.3 Partial Document Processing
+
+The partially processed PDF contained no usable extractable text under the implemented parsing method.
+
+OCR is not currently implemented.
+
+The document was retained in the processing manifest and database with warnings rather than being silently discarded.
+
+---
+
+## 8. Document-Level Extraction Results
+
+| Document | Raw Mentions | Raw Relationships | Status |
 |---|---:|---:|---|
 | doc_01.docx | 18 | 0 | Success |
 | doc_02.txt | 30 | 13 | Success |
@@ -68,685 +264,1605 @@ Consequently, corpus-wide precision, recall, and F1-score are not reported.
 | doc_18.txt | 16 | 5 | Success |
 | doc_19.txt | 37 | 17 | Success |
 | doc_20.txt | 35 | 22 | Success |
-| **Total** | **359** | **114** | **19 successful, 1 partial** |
+| Total | 359 | 114 | 19 successful, 1 partial |
 
-The processing status indicates whether the document parsing and extraction workflow completed. It does not represent semantic completeness.
+### Interpretation
 
-## 4. Individual Document Review
+Document-level extraction counts provide visibility into processing coverage.
 
-### doc_01.docx — Lease Bond Issuance Authorisation
+They should not be interpreted as verified true-positive counts.
 
-**Expected information**
+A document with zero extracted relationships may contain relevant relationships that the current implementation does not support.
 
-The document identifies the issuer, financing beneficiary, guarantor, auditor, underwriters, market makers, sales agent, payment agent, bond amount, rental income rate, and supporting share information.
+---
 
-**Correctly extracted**
+## 9. Individual Document Quality Review
 
-- شرکت واسط مالی شهریور پنجم
-- شرکت گروه پتروشیمی تابان فردا
-- شرکت تأمین سرمایه کاردان
-- شرکت تأمین سرمایه سپهر
-- Bond amount of 25,000,000 million rials.
-- Rental income rate of 23 percent.
-- Share count of 3,840,245,776.
-- Date of 29/11/1403.
+### 9.1 doc_01.docx — Lease Bond Issuance Authorisation
 
-**Missed or incomplete**
-
-- بانک تجارت as guarantor.
-- موسسه حسابرسی و خدمات مالی حافظ گام.
-- The Kardan fixed-income investment fund.
-- The underlying share issuer.
-- Financing and service-provider relationships.
-
-**Assessment**
-
-Financial and organisational mentions were partially recovered, including values stored in Word tables and text boxes. However, the relationship extractor does not currently support the complete financing structure.
-
-### doc_02.txt — Brokerage Management Changes
+| Property | Result |
+|---|---:|
+| Raw mentions | 18 |
+| Raw relationships | 0 |
+| Processing status | Success |
 
 **Expected information**
 
-Three appointed individuals, three corresponding national codes, the principal company, two represented organisations, corporate identifiers, appointment roles, and relevant dates.
+- Issuer and financing beneficiary.
+- Guarantor.
+- Auditor.
+- Underwriters.
+- Market makers.
+- Sales and payment agents.
+- Bond amount.
+- Rental income rate.
+- Supporting share information.
 
-**Correctly extracted**
+**Correctly recovered observations**
 
-- Three named individuals.
-- Three personal national codes.
-- Corporate identifiers and registration numbers.
+- Selected organisational names.
+- Bond amount.
+- Rental income rate.
+- Share count.
+- Relevant date information.
+- Information contained in Word text boxes and tables.
+
+**Missed or incomplete information**
+
+- Selected guarantor and investment-fund entities.
+- Underlying share issuer.
+- Complete financing relationships.
+- Service-provider relationships.
+
+**Quality assessment**
+
+Structural document parsing and selected scalar extraction succeeded.
+
+The complete financing structure is not represented by the current relationship model.
+
+**Recommended improvement**
+
+Introduce a domain-specific financial instrument and service-provider relationship model.
+
+---
+
+### 9.2 doc_02.txt — Brokerage Management Changes
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 30 |
+| Raw relationships | 13 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Three appointed individuals.
+- Three associated personal identifiers.
+- Corporate identifiers and registration references.
 - Four position relationships.
 - Two representation relationships.
-- Meeting, authorisation, expiration, and publication dates.
+- Meeting, authorisation, expiration and publication dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The appointment expiration date is extracted as a date mention but is not represented as a separate end-date field in the structured relationship model.
+- Appointment expiration is not represented through a separate relationship end-date attribute.
+- Generic roles included in signature-authorisation clauses may remain as raw role mentions.
 
-Generic role mentions in signature-authorisation clauses are retained as raw mentions but should not be interpreted as additional appointments.
+**Quality assessment**
 
-**Assessment**
+The selected appointment and representation facts were recovered.
 
-Strong recovery of the principal appointment and representation facts.
+Generic extracted role mentions must not automatically be interpreted as additional appointments.
 
-### doc_03.xls — Financial Statements
+**Recommended improvement**
 
-**Expected information**
+Introduce explicit temporal attributes and contextual distinction between appointments and signature permissions.
 
-Financial statement periods, balance-sheet values, income statement values, cash-flow figures, and percentage changes.
+---
 
-**Correctly extracted**
+### 9.3 doc_03.xls — Financial Statements
 
-- 16 date mentions.
-- 23 percentage mentions.
-- The underlying HTML tables and their cell locations.
-
-**Missed or incomplete**
-
-No monetary amount entities were extracted, despite the presence of financial values.
-
-Examples include:
-
-- Total assets: 45,216,804 million rials.
-- Total liabilities: 18,944,044 million rials.
-- Net profit: 14,844,914 million rials.
-
-Negative percentage values represented with parentheses also require additional handling.
-
-The reporting organisation could not be confidently identified from the available evidence and was therefore not linked to another corporate identity.
-
-**Assessment**
-
-The parser successfully handles HTML content stored with an XLS extension. Semantic financial extraction remains substantially incomplete.
-
-### doc_04.pdf — Material Information Amendment, Group A
+| Property | Result |
+|---|---:|
+| Raw mentions | 39 |
+| Raw relationships | 0 |
+| Processing status | Success |
 
 **Expected information**
 
-The disclosure issuer, relevant dates, registered capital information, and organisations involved in the dividend-income adjustment.
+- Financial statement periods.
+- Balance-sheet values.
+- Income statement values.
+- Cash-flow figures.
+- Financial percentage changes.
 
-**Correctly extracted**
+**Correctly recovered observations**
 
-- شرکت گروه پتروشیمی تابان فردا.
+- Sixteen date mentions.
+- Twenty-three percentage mentions.
+- Structured HTML tables.
+- Table-cell source locations.
+
+**Missed or incomplete information**
+
+- Monetary financial values.
+- Asset and liability amounts.
+- Net profit amounts.
+- Negative percentage values expressed using parentheses.
+- Reliable association with the reporting organisation.
+
+**Quality assessment**
+
+Content-based detection correctly identified the document as HTML.
+
+Structural extraction succeeded, but semantic financial amount extraction was substantially incomplete.
+
+**Recommended improvement**
+
+Introduce financial table header interpretation, monetary unit propagation, accounting-style negative-value recognition and explicit financial statement schemas.
+
+---
+
+### 9.4 doc_04.pdf — Material Information Amendment, Group A
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 4 |
+| Raw relationships | 0 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Principal disclosure issuer.
 - Three date mentions.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-- The organisations associated with the dividend-income explanation.
+- Organisations referenced in the financial explanation.
 - Registered capital values.
-- The relationship between the disclosure and the preceding announcement.
+- Dividend-income adjustment context.
+- Relationship to the preceding disclosure.
 
-**Assessment**
+**Quality assessment**
 
-The principal issuer was identified, but the financial explanation was not converted into structured facts or relationships.
+The principal issuer was identified, but the financial explanation remained unstructured.
 
-### doc_05.txt — Corporate Board Appointments
+**Recommended improvement**
 
-**Expected information**
+Add disclosure-reference extraction and domain-specific financial event relationships.
 
-The company, three individuals, personal national codes, company identifiers, management roles, meeting date, and publication date.
+---
 
-**Correctly extracted**
+### 9.5 doc_05.txt — Corporate Board Appointments
 
-- نیرو گستران پارمیدا.
+| Property | Result |
+|---|---:|
+| Raw mentions | 18 |
+| Raw relationships | 9 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Principal company.
 - Three named individuals.
-- Three personal national codes.
+- Three associated personal identifiers.
 - Four position relationships.
-- Corporate identifier and registration number mentions.
+- Corporate identifiers and registration mentions.
 - Two dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The two-year appointment duration is not represented as a structured temporal attribute.
+The two-year appointment duration was not represented as a structured temporal attribute.
 
-**Assessment**
+**Quality assessment**
 
-The main appointments and identity associations were successfully extracted.
+Selected board appointment and identity association facts were successfully extracted.
 
-### doc_06.pdf — CEO Appointment
+**Recommended improvement**
 
-**Expected information**
+Introduce relationship duration and validity-period representations.
 
-The reporting company, CEO name, national code, appointment date, and management relationship.
+---
 
-**Correctly extracted**
+### 9.6 doc_06.pdf — CEO Appointment
 
-- شرکت پخش دارویی اکسیر.
-- محمدمهدی رمضانی پور.
-- Personal national code.
-- Meeting date of 1403/10/22.
-- CEO relationship.
+| Property | Result |
+|---|---:|
+| Raw mentions | 9 |
+| Raw relationships | 2 |
+| Processing status | Success |
 
-**Assessment**
+**Correctly recovered observations**
 
-The context-aware table extractor recovered the central appointment information despite Persian PDF reading-order difficulties.
+- Reporting organisation.
+- Appointed executive.
+- Associated personal identifier.
+- Meeting date.
+- Executive position relationship.
 
-Educational qualifications were outside the main extraction scope.
+**Quality assessment**
 
-### doc_07.txt — Auditor Appointments
+Context-aware table extraction recovered the principal appointment facts despite Persian PDF reading-order difficulties.
 
-**Expected information**
+Educational qualifications were outside the primary extraction scope.
 
-The brokerage company, primary and alternate auditors, their corporate identifiers, the designated newspaper, regulator, registrar, and relevant dates.
+**Recommended improvement**
 
-**Correctly extracted**
+Expand layout-aware evaluation across additional executive appointment structures.
 
-- کارگزاری بورس آثل.
+---
+
+### 9.7 doc_07.txt — Auditor Appointments
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 16 |
+| Raw relationships | 5 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Principal brokerage organisation.
 - Two auditing organisations.
 - Corporate identifiers.
 - Two auditing relationships.
-- دنیای اقتصاد.
+- Designated newspaper mention.
 - Regulatory and registration organisations.
 - Relevant dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The designated-newspaper relationship and auditor appointment duration are not represented as structured relationships.
+- Newspaper designation relationship.
+- Auditor appointment duration.
 
-**Assessment**
+**Quality assessment**
 
-The principal auditor appointments and brokerage identity were successfully recovered.
+The principal auditor appointments and organisation identity were recovered.
 
-### doc_08.pdf — Capital Increase Disclosure
+**Recommended improvement**
 
-**Expected information**
+Introduce additional appointment categories and temporal relationship attributes.
 
-Corporate identity, financial values, dates, and capital-increase information.
+---
 
-**Extraction result**
+### 9.8 doc_08.pdf — Capital Increase Disclosure
 
-- Zero entity mentions.
-- Zero relationships.
-- Processing status: partial.
-
-**Reason**
-
-The PDF parser found no extractable text. OCR is not implemented in the current pipeline.
-
-The document remains present in the manifest and database with explicit warnings.
-
-**Assessment**
-
-This document was not successfully processed at the semantic level. Its expected values must be checked directly against the original visual document.
-
-### doc_09.pdf — Board and Representative Changes
+| Property | Result |
+|---|---:|
+| Raw mentions | 0 |
+| Raw relationships | 0 |
+| Processing status | Partial |
 
 **Expected information**
 
-The reporting company, seven current representatives, their personal identifiers, represented organisations, corporate identifiers, roles, meeting dates, and historical representative information.
+- Corporate identity.
+- Financial amounts.
+- Dates.
+- Capital-increase details.
 
-**Correctly extracted**
+**Observed result**
+
+No usable text was extracted.
+
+The current parser does not implement OCR.
+
+**Quality assessment**
+
+The document was not successfully processed at the semantic level.
+
+Its existence and incomplete status were preserved in the manifest and relational database.
+
+**Recommended improvement**
+
+Add a local OCR processing branch and independently validate OCR output against the source document.
+
+---
+
+### 9.9 doc_09.pdf — Board and Representative Changes
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 34 |
+| Raw relationships | 28 |
+| Processing status | Success |
+
+**Correctly recovered observations**
 
 - Seven current representative names.
-- Seven personal national codes.
+- Seven associated personal identifiers.
 - Seven represented organisations.
 - Seven corresponding corporate identifiers.
-- The principal company.
+- Principal reporting company.
 - Seven position relationships.
 - Seven representation relationships.
 - Two document dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The temporal distinction between previous and newly appointed representatives is not explicitly represented in the relationship schema.
+- Explicit distinction between previous and newly appointed representatives.
+- Reliable assignment of document dates to individual board relationships.
 
-The two available document dates were not assigned automatically to the extracted board relationships.
+**Quality assessment**
 
-**Assessment**
+The current representative rows were recovered, but the temporal relationship model remains incomplete.
 
-The current representative rows were recovered successfully, but the historical and temporal model is incomplete.
+**Recommended improvement**
 
-### doc_10.txt — Brokerage Auditor Changes
+Introduce role-transition events and explicit document-date association rules.
 
-**Expected information**
+---
 
-The brokerage company, primary auditing organisation, individual alternate auditor, corresponding identifiers, designated newspaper, and dates.
+### 9.10 doc_10.txt — Brokerage Auditor Changes
 
-**Correctly extracted**
+| Property | Result |
+|---|---:|
+| Raw mentions | 14 |
+| Raw relationships | 5 |
+| Processing status | Success |
 
-- کارگزاری بورس اثل.
-- موسسه حسابرسی هشیار ممیز.
-- مظفر شفیعی.
+**Correctly recovered observations**
+
+- Principal brokerage.
+- Primary auditing organisation.
+- Individual alternate auditor.
 - Corporate and personal identifiers.
-- Primary and alternate auditor relationships.
+- Auditor relationships.
 - Three dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-Newspaper designation and appointment duration are not structured as relationships.
+- Newspaper designation as a structured relationship.
+- Appointment duration.
 
-**Assessment**
+**Quality assessment**
 
-The principal identity and auditing facts were recovered. The brokerage identity was subsequently merged with its alternative names using its national identifier.
+Principal identity and auditing facts were recovered.
 
-### doc_11.txt — Registered Capital Increase
+Identifier-based resolution associated the brokerage with its alternative organisation names.
 
-**Expected information**
+**Recommended improvement**
 
-Corporate identity, registration number, meeting and authorisation dates, original capital, increased capital, share count, and nominal share value.
+Expand auditing relationship attributes and distinguish historical appointment validity.
 
-**Correctly extracted**
+---
 
-- سرمایه گذاری آتیه اندیشان مس.
-- Original capital of 3,000 billion rials.
-- Increased capital of 4,000 billion rials.
-- Four billion shares.
-- Nominal share value of 1,000 rials.
+### 9.11 doc_11.txt — Registered Capital Increase
 
-**Missed or incomplete**
+| Property | Result |
+|---|---:|
+| Raw mentions | 13 |
+| Raw relationships | 2 |
+| Processing status | Success |
 
-- Authorisation date of 5/12/99.
-- Structured capital-increase event linking the amounts to the company.
-- The retained-earnings financing attribute.
+**Correctly recovered observations**
 
-**Assessment**
+- Corporate identity.
+- Original registered capital amount.
+- Increased capital amount.
+- Share count.
+- Nominal share value.
 
-Important financial values were recovered, but the date pattern does not cover every short-year date format.
+**Missed or incomplete information**
 
-### doc_12.pdf — Material Information Amendment, Group B
+- Selected short-year authorisation date.
+- Structured capital-increase event.
+- Retained-earnings financing attribute.
 
-**Expected information**
+**Quality assessment**
 
-The reporting company, dates, capital information, related organisations, and the previous disclosure reference.
+Important financial values were recovered as separate observations.
 
-**Correctly extracted**
+The date extractor does not cover every short-year date pattern.
 
-- شرکت گروه پتروشیمی تابان فردا.
+**Recommended improvement**
+
+Introduce additional date patterns and a structured capital-increase event representation.
+
+---
+
+### 9.12 doc_12.pdf — Material Information Amendment, Group B
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 4 |
+| Raw relationships | 0 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Reporting company.
 - Three date mentions.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The organisations mentioned in the dividend-income explanation and the cross-disclosure relationship were not extracted.
+- Organisations referenced in the dividend-income explanation.
+- Related financial context.
+- Cross-disclosure relationship.
 
-**Assessment**
+**Quality assessment**
 
-Similar to doc_04.pdf, the issuer was recognized but the financial explanation remains unstructured.
+The disclosure issuer was recognized, but the financial explanation was not converted into structured relationships.
 
-### doc_13.pdf — Annual General Meeting Invitation
+**Recommended improvement**
 
-**Expected information**
+Expand contextual extraction for linked corporate disclosures.
 
-The brokerage company, national identifier, meeting date, publication date, financial year-end, and meeting agenda.
+---
 
-**Correctly extracted**
+### 9.13 doc_13.pdf — Annual General Meeting Invitation
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 7 |
+| Raw relationships | 0 |
+| Processing status | Success |
+
+**Correctly recovered observations**
 
 - Four date mentions.
 
 **Incorrect extraction**
 
-The corporate national identifier 10101548510 was classified as a registration number.
+A corporate national identifier was classified as a registration number.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The principal company name and correctly typed corporate identifier were not recovered.
+- Principal company name.
+- Correctly classified corporate identifier.
 
-No appointment relationship was inferred from the invitation agenda. This is appropriate because the invitation does not establish that the proposed appointments have occurred.
+**Quality assessment**
 
-**Assessment**
+Date extraction succeeded, but corporate identity extraction was incomplete.
 
-Date extraction succeeded, but corporate identity extraction was incomplete and included a classification error.
+No appointment relationship was inferred from the meeting agenda.
 
-### doc_14.pdf — Historical Board Representative Changes
+This conservative behavior is appropriate because an invitation does not establish that a proposed appointment has occurred.
 
-**Expected information**
+**Recommended improvement**
 
-Seven corporate board organisations, their identifiers, previous representatives, the explicitly named new representative, and role information.
+Introduce layout-aware label-to-value association and identifier-specific validation.
 
-**Correctly extracted**
+---
 
-- The reporting company.
-- حسین بهادری جهرمی.
-- His national code.
-- The associated represented organisation and its identifier.
+### 9.14 doc_14.pdf — Historical Board Representative Changes
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 15 |
+| Raw relationships | 4 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Principal reporting company.
+- One newly appointed representative.
+- Associated personal identifier.
+- Associated represented organisation.
+- Corporate identifier.
 - Position and representation relationships.
-- Two document dates.
+- Two dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-Six additional organisational rows were not recovered as complete identity associations because they lacked a newly appointed representative with a personal identifier.
+- Six additional organisational rows.
+- Complete corporate identity associations for historical rows.
+- Systematic recovery of previous representative names.
 
-Previous representative names were not systematically extracted.
+**Quality assessment**
 
-**Assessment**
+The extractor recovered the row matching its current identifier-based contextual assumptions.
 
-The extractor recovered the row matching its identifier-based assumptions but missed other relevant historical and corporate information.
+Further historical and corporate information remained unresolved.
 
-### doc_15.pdf — Extraordinary General Meeting Decisions
+**Recommended improvement**
 
-**Expected information**
+Support corporate board-row extraction independently of newly appointed person identifiers.
 
-The reporting company, six shareholder organisations, ownership percentages, share counts, four meeting officials, personal identifiers, and approved capital-increase information.
+---
 
-**Correctly extracted**
+### 9.15 doc_15.pdf — Extraordinary General Meeting Decisions
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 34 |
+| Raw relationships | 0 |
+| Processing status | Success |
+
+**Correctly recovered observations**
 
 - Six shareholder organisation names.
-- Share counts including 800,200,000 and 3,199,795,801.
-- Ownership percentages of 20.01 and 79.99.
+- Selected share counts.
+- Selected ownership percentages.
 - Meeting-related dates.
 - Some capital-increase information.
 
 **Incorrect extraction**
 
-The value 4,000,000,000 was incorrectly extracted as a percentage in addition to its valid share-count extraction.
+A large share-count value was incorrectly classified as a percentage in addition to its valid share-count classification.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-- The principal company name.
+- Principal reporting company.
 - Four meeting officials and their personal identifiers.
 - Explicit shareholder relationships.
-- Complete financial event attributes and monetary values.
+- Complete financial event attributes.
+- Additional monetary values.
 
-The displayed amount “5.000 میلیارد ریال” also requires locale-aware numeric interpretation before conversion into a standardized monetary value.
+Some financial values also require locale-aware numeric and monetary unit interpretation.
 
-**Assessment**
+**Quality assessment**
 
-Shareholder table extraction partially succeeded. Cross-line percentage matching and incomplete financial and personal entity recognition remain important weaknesses.
+Shareholder table extraction partially succeeded.
 
-### doc_16.pdf — CEO Appointment
+Cross-line percentage matching and incomplete financial and personal entity extraction remain important weaknesses.
 
-**Expected information**
+**Recommended improvement**
 
-The reporting company, appointed CEO, national code, appointment date, and CEO relationship.
+Apply context-specific numerical validation, shareholder relationship modeling and improved entity boundary recognition.
 
-**Correctly extracted**
+---
 
-- شرکت گروه پتروشیمی تابان فردا.
-- امیر قرنلی.
-- Personal national code.
-- Meeting date of 1403/05/13.
-- CEO relationship.
+### 9.16 doc_16.pdf — CEO Appointment
 
-**Assessment**
+| Property | Result |
+|---|---:|
+| Raw mentions | 9 |
+| Raw relationships | 2 |
+| Processing status | Success |
 
-The principal appointment facts were recovered using split-table context and Persian reading-order interpretation.
+**Correctly recovered observations**
 
-### doc_17.pdf — Registered Capital Increase
+- Principal reporting company.
+- Appointed executive.
+- Associated personal identifier.
+- Meeting date.
+- Executive position relationship.
 
-**Expected information**
+**Quality assessment**
 
-The company, previous capital, registered increased capital, retained-earnings contribution, authorisation date, decision date, and registration date.
+Split-table context and Persian reading-order interpretation recovered the principal appointment facts.
 
-**Correctly extracted**
+**Recommended improvement**
 
-- شرکت تأمین سرمایه کاردان.
-- Previous capital: 25,000,000 million rials.
-- Increased capital: 30,000,000 million rials.
-- Retained-earnings contribution: 5,000,000 million rials.
+Validate the same mechanism against additional unseen PDF appointment layouts.
+
+---
+
+### 9.17 doc_17.pdf — Registered Capital Increase
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 7 |
+| Raw relationships | 0 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Reporting company.
+- Previous registered capital.
+- Increased registered capital.
+- Retained-earnings contribution.
 - Three relevant dates.
 
-**Missed or incomplete**
+**Missed or incomplete information**
 
-The financial values are retained as separate raw mentions rather than a structured capital-increase event.
+The financial values remain separate raw mentions rather than a complete capital-increase event.
 
-**Assessment**
+**Quality assessment**
 
-The reversed-amount extraction rule recovered important values that the initial extraction engine had missed.
+The reversed-amount extraction mechanism recovered financial values missed by the initial extraction engine.
 
-### doc_18.txt — Auditor Appointments
+**Recommended improvement**
 
-**Expected information**
+Associate related financial amounts, dates and company identities through a structured event model.
 
-The company, primary and alternate auditing organisations, corporate identifiers, relevant dates, designated newspaper, and regulatory organisations.
+---
 
-**Correctly extracted**
+### 9.18 doc_18.txt — Auditor Appointments
 
-- تأمین سرمایه کاردان.
-- مؤسسه حسابرسی بیات رایان.
-- مؤسسه حسابرسی آزمون پرداز ایران مشهود.
+| Property | Result |
+|---|---:|
+| Raw mentions | 16 |
+| Raw relationships | 5 |
+| Processing status | Success |
+
+**Correctly recovered observations**
+
+- Principal company.
+- Primary and alternate auditing organisations.
 - Corporate identifiers.
 - Two auditing relationships.
 - Four dates.
 
 **Incorrect extraction**
 
-The newspaper was extracted as:
+The newspaper organisation name includes additional descriptive Persian words.
 
-`دنیای اقتصاد بعنوان روزنامه کثیرالانتشار`
+The extracted entity boundary is longer than the intended organisation name.
 
-The intended organisation name is:
+**Quality assessment**
 
-`دنیای اقتصاد`
+The principal auditor relationships are supported by the source.
 
-**Assessment**
+The newspaper entity boundary remains incorrect.
 
-The main auditor relationships are supported by the source. The newspaper entity boundary remains incorrect.
+**Recommended improvement**
 
-### doc_19.txt — Board Appointments
+Expand organisation-boundary expressions to support joined and separated Persian legal-language forms.
 
-**Expected information**
+---
 
-The reporting company, five individuals, five personal identifiers, five represented organisations, management roles, and meeting-related dates.
+### 9.19 doc_19.txt — Board Appointments
 
-**Correctly extracted**
+| Property | Result |
+|---|---:|
+| Raw mentions | 37 |
+| Raw relationships | 17 |
+| Processing status | Success |
+
+**Correctly recovered observations**
 
 - Five individuals.
-- Five personal national codes.
+- Five associated personal identifiers.
 - Five represented organisations.
 - Six position relationships.
 - Five representation relationships.
-- Corporate identity and relevant dates.
+- Corporate identity information.
+- Relevant dates.
 
-**Assessment**
+**Quality assessment**
 
-The document provides strong evidence for cross-document identity resolution.
+The document provides selected evidence supporting cross-document personal identity resolution.
 
-The person منصور سلطانی is identified as chairman of تأمین سرمایه کاردان on 1398/02/22.
+A person identified in this document was subsequently associated with a historical observation from another corporate document.
 
-### doc_20.txt — Historical Board Appointments
+**Recommended improvement**
 
-**Expected information**
+Retain distinct temporal attributes and further validate cross-document identity associations.
 
-The reporting company, five individuals, five personal identifiers, five represented organisations, their corporate identifiers, roles, and dates.
+---
 
-**Correctly extracted**
+### 9.20 doc_20.txt — Historical Board Appointments
+
+| Property | Result |
+|---|---:|
+| Raw mentions | 35 |
+| Raw relationships | 22 |
+| Processing status | Success |
+
+**Correctly recovered observations**
 
 - Five individuals.
-- Five personal national codes.
+- Five associated personal identifiers.
 - Six corporate identifier mentions.
 - Six position relationships.
 - Five representation relationships.
 - Three relevant dates.
 
-**Assessment**
+**Quality assessment**
 
-The additional corporate identifier rule recovered identifiers introduced using the expression “شماره ملی”.
+Additional corporate identifier terminology supported recovery of identifier associations missed by earlier extraction rules.
 
-The person منصور سلطانی is identified as a board member of سرمایه گذاری آتیه اندیشان مس on 1392/09/05.
+Together with doc_19.txt, the document provides selected evidence for cross-company personal identity resolution.
 
-This document and doc_19.txt support the required cross-company identity query.
+**Recommended improvement**
 
-## 5. Verified Incorrect Extraction Examples
+Expand historical appointment modeling and independently validate temporal relationship interpretation.
 
-### Error 1 — Share Count Incorrectly Classified as Percentage
+---
 
-**Document:** doc_15.pdf
+## 10. Aggregate Entity Extraction Analysis
 
-**Audit reference:** E019
+### 10.1 Entity Category Distribution
 
-**Actual extracted value:** `4000000000 %`
-
-**Expected interpretation:** A total share count of 4,000,000,000.
-
-**Root cause:** The PDF text reading order places a percentage symbol next to a share-count value. The percentage regular expression does not sufficiently validate the numeric range or surrounding table context.
-
-**Status:** Unresolved in the evaluated version.
-
-**Potential improvement:** Prefer structured table-cell interpretation and apply category-specific validation. Ownership percentages should normally be bounded between zero and 100, unlike some financial percentage-change values.
-
-### Error 2 — National Identifier Classified as Registration Number
-
-**Document:** doc_13.pdf
-
-**Audit reference:** E005
-
-**Actual extracted type:** registration_number
-
-**Actual extracted value:** `10101548510`
-
-**Expected type:** national_id
-
-**Root cause:** The PDF parser returns labels and values in an inconsistent order. The registration-number rule associates the value with the wrong preceding label.
-
-**Status:** Unresolved in the evaluated version.
-
-**Potential improvement:** Use layout-aware label-to-value association and identifier-specific structural validation.
-
-### Error 3 — Incorrect Organisation Boundary
-
-**Document:** doc_18.txt
-
-**Actual extracted name:** `دنیای اقتصاد بعنوان روزنامه کثیرالانتشار`
-
-**Expected name:** `دنیای اقتصاد`
-
-**Root cause:** The organisation-boundary expression does not correctly handle the joined spelling “بعنوان”.
-
-**Status:** Unresolved in the evaluated version.
-
-**Potential improvement:** Expand boundary rules to support both joined and separated Persian legal-language expressions.
-
-## 6. Extraction Totals by Information Category
-
-| Category | Raw extracted mentions |
+| Entity Category | Raw Mentions |
 |---|---:|
 | Organisations | 72 |
 | People | 27 |
 | Dates | 68 |
 | Financial amounts | 11 |
-| National IDs | 31 |
-| National codes | 27 |
+| Corporate national identifiers | 31 |
+| Personal national codes | 27 |
 | Registration numbers | 12 |
-| Roles | 66 |
+| Organisational roles | 66 |
 | Percentages | 35 |
 | Share counts | 10 |
-| **Total** | **359** |
+| Total | 359 |
 
-These are observed extraction totals rather than manually verified true-positive counts.
+### 10.2 Extraction Interpretation
 
-For the selected fact comparisons above:
+The recorded distribution demonstrates the range of supported information categories.
 
-- doc_02 contains three named appointees; all three were extracted.
-- doc_05 contains three named appointees; all three were extracted.
-- doc_09 contains seven current representative rows; all seven were extracted.
-- doc_15 contains four named meeting officials; none were extracted.
-- doc_19 contains five named appointees; all five were extracted.
-- doc_20 contains five named appointees; all five were extracted.
+A high category count does not necessarily imply high precision.
 
-These selected checks do not constitute an exhaustive corpus-wide evaluation.
+A low category count does not necessarily imply that the corresponding information is uncommon in the corpus.
 
-## 7. Relationship Extraction Summary
+For example, financial amount extraction produced relatively few mentions despite the presence of complex financial statements.
 
-| Relationship category | Raw count |
+This indicates an important coverage limitation.
+
+### 10.3 Development Progression
+
+| Extraction Stage | Raw Mentions |
+|---|---:|
+| Initial scalar extraction | 188 |
+| Context-aware extraction | 279 |
+| Named entity extraction | 354 |
+| Refined extraction | 359 |
+
+The progression reflects expanded extraction behavior.
+
+Without independent annotations, changes in mention counts cannot be interpreted as measured improvements in precision or recall.
+
+---
+
+## 11. Selected Fact Recovery Checks
+
+The original qualitative review documented selected person and representative recognition examples.
+
+| Document | Expected Individuals or Representatives | Recovered |
+|---|---:|---:|
+| doc_02.txt | 3 | 3 |
+| doc_05.txt | 3 | 3 |
+| doc_09.pdf | 7 | 7 |
+| doc_15.pdf | 4 | 0 |
+| doc_19.txt | 5 | 5 |
+| doc_20.txt | 5 | 5 |
+| Selected total | 27 | 23 |
+
+### Interpretation
+
+The selected comparisons contain 23 recovered observations out of 27 expected observations.
+
+These examples were selected during qualitative investigation.
+
+They are not a randomly sampled or exhaustively annotated corpus-level evaluation.
+
+Therefore, their ratio must not be presented as the system's overall person recognition recall.
+
+The examples demonstrate both successful recognition behavior and an important failure case involving meeting officials.
+
+---
+
+## 12. Verified Extraction Error Register
+
+### 12.1 Error Register Overview
+
+| Error ID | Document | Error Type | Historical Status |
+|---|---|---|---|
+| EXT-001 | doc_15.pdf | Numerical category misclassification | Unresolved |
+| EXT-002 | doc_13.pdf | Identifier category misclassification | Unresolved |
+| EXT-003 | doc_18.txt | Incorrect organisation boundary | Unresolved |
+
+These are three specifically documented incorrect-extraction examples.
+
+They do not represent the total number of errors in the corpus.
+
+---
+
+### EXT-001 — Share Count Misclassified as Percentage
+
+**Document**
+
+`doc_15.pdf`
+
+**Historical audit reference**
+
+`E019`
+
+**Actual behavior**
+
+A valid share-count value was additionally extracted as a percentage.
+
+**Expected behavior**
+
+The value should be classified as a share count according to its table context.
+
+**Root cause**
+
+PDF reading-order inconsistencies placed a percentage symbol adjacent to a share-count value.
+
+The percentage pattern did not sufficiently validate the category-specific numerical range or surrounding table context.
+
+**Impact**
+
+- Incorrect additional scalar observation.
+- Potentially misleading numerical analytics.
+- Reduced reliability of financial information extraction.
+
+**Recommended remediation**
+
+1. Improve structured table-cell interpretation.
+2. Validate ownership percentages using category-specific ranges.
+3. Preserve the distinction between ownership percentages and financial percentage changes.
+4. Prevent cross-cell or cross-line associations without supporting context.
+5. Introduce a synthetic regression fixture.
+
+**Historical status**
+
+Unresolved in the evaluated implementation.
+
+---
+
+### EXT-002 — National Identifier Misclassified as Registration Number
+
+**Document**
+
+`doc_13.pdf`
+
+**Historical audit reference**
+
+`E005`
+
+**Actual behavior**
+
+```text
+Extracted type: registration_number
+```
+
+**Expected behavior**
+
+```text
+Expected type: national_id
+```
+
+The underlying identifier is intentionally omitted.
+
+**Root cause**
+
+PDF extraction returned labels and values in an inconsistent reading order.
+
+The registration-number pattern incorrectly associated the numeric value with the preceding label.
+
+**Impact**
+
+- Incorrect identifier category.
+- Reduced corporate identity resolution reliability.
+- Missing correctly typed corporate identity evidence.
+
+**Recommended remediation**
+
+1. Associate values with spatially corresponding labels.
+2. Introduce identifier-specific structural validation.
+3. Expand context-aware extraction.
+4. Investigate conflicting identifier classifications.
+5. Add a regression fixture representing reversed PDF labels.
+
+**Historical status**
+
+Unresolved in the evaluated implementation.
+
+---
+
+### EXT-003 — Incorrect Organisation Boundary
+
+**Document**
+
+`doc_18.txt`
+
+**Actual behavior**
+
+The extracted newspaper organisation name contains additional descriptive Persian words.
+
+**Expected behavior**
+
+Only the source-supported newspaper name should be retained as the organisation entity.
+
+**Root cause**
+
+The organisation-boundary pattern does not comprehensively handle joined and separated Persian legal-language expressions.
+
+**Impact**
+
+- Incorrect organisation name.
+- Potentially incorrect canonical organisation identity.
+- Reduced alias matching quality.
+
+**Recommended remediation**
+
+1. Expand boundary patterns.
+2. Support joined and separated Persian terminology.
+3. Investigate optional legal-language descriptors.
+4. Validate entity boundaries using synthetic examples.
+5. Introduce targeted regression tests.
+
+**Historical status**
+
+Unresolved in the evaluated implementation.
+
+---
+
+## 13. Relationship Extraction Evaluation
+
+### 13.1 Raw Relationship Distribution
+
+| Relationship Category | Count |
 |---|---:|
 | has_national_id | 31 |
 | has_national_code | 27 |
 | holds_position | 31 |
 | represents | 20 |
 | audits | 5 |
-| **Total** | **114** |
+| Total | 114 |
 
-Of these relationships:
+### 13.2 Relationship Categories
 
-- 58 are identifier associations.
-- 56 are organisational, position, representation, or auditing relationships.
+```text
+Raw relationships = 114
 
-Financial and shareholder relationships are not comprehensively implemented.
+Identifier associations = 31 + 27 = 58
 
-## 8. Entity Resolution Evaluation
+Organisational analytical relationships =
+    31 + 20 + 5 = 56
+```
 
-### Corporate Alias Resolution
+Identifier associations support entity resolution.
 
-The following organisation names were resolved into one canonical organisation using the same corporate national identifier:
+The identifier links remain available within raw evidence storage rather than being represented as ordinary organisation-to-organisation or person-to-organisation relationships.
 
-- کارگزاری بورس آثل
-- کارگزاری بورس اثل
-- کارگزاری توسعه معاملات کیان
+### 13.3 Relationship Semantics
 
-All three aliases were verified through a SQLite query.
+The system distinguishes between:
 
-### Cross-Document Person Resolution
+- Organisational positions.
+- Representation relationships.
+- Auditing relationships.
+- Corporate identifier associations.
+- Personal identifier associations.
 
-The same person, منصور سلطانی, was resolved across doc_19.txt and doc_20.txt using a shared national code.
+These categories must not be interpreted as interchangeable.
 
-The structured database retains his distinct positions in:
+Representation does not necessarily establish employment.
 
-- تأمین سرمایه کاردان
-- سرمایه گذاری آتیه اندیشان مس
+Historical observations do not necessarily establish an active current position.
 
-The position-specific SQL query returned this person with two distinct companies.
+### 13.4 Missing Relationship Coverage
 
-The broader SQL query returned 17 people associated with multiple organisations through position or representation relationships.
+The current implementation does not comprehensively represent:
 
-These results demonstrate the intended resolution and query behavior, rather than exhaustive correctness of every corporate connection.
+- Financial transactions.
+- Financing arrangements.
+- Bond service-provider structures.
+- Shareholder relationships.
+- Ownership transitions.
+- Historical role changes.
+- Appointment durations.
+- Disclosure-reference relationships.
 
-## 9. Structured Database Results
+---
+
+## 14. Entity Resolution Evaluation
+
+### 14.1 Corporate Alias Resolution
+
+The historical review verified that three different organisation-name representations were associated with one canonical organisation using a shared corporate identifier.
+
+```mermaid
+flowchart TD
+    A["Organisation alias A"] --> D["Canonical organisation"]
+    B["Organisation alias B"] --> D
+    C["Organisation alias C"] --> D
+```
+
+The original identity and aliases are not reproduced in this report.
+
+### 14.2 Verification
+
+The alias associations were inspected using SQLite queries.
+
+The selected example demonstrates the intended identifier-first resolution behavior.
+
+It does not establish that every organisation association in the corpus is correct.
+
+### 14.3 Cross-Document Personal Resolution
+
+The original evaluation identified the same personal identity across two separate documents using a shared personal identifier.
+
+Distinct organisational position observations were retained.
+
+```mermaid
+flowchart TD
+    A["Document A person mention"] --> C["Canonical person"]
+    B["Document B person mention"] --> C
+    C --> D["Company A position"]
+    C --> E["Company B position"]
+```
+
+This representation preserves separate source observations rather than assuming a single current organisational role.
+
+### 14.4 Recorded Resolution Results
 
 | Metric | Count |
 |---|---:|
-| Documents | 20 |
 | Canonical entities | 66 |
 | Organisations | 42 |
 | People | 24 |
-| Aliases | 73 |
-| Raw mentions | 359 |
-| Raw relationships | 114 |
-| Resolved organisational relationships | 56 |
-| Relationship evidence records | 56 |
+| Entity aliases | 73 |
+| Resolution warnings | 0 |
+
+### 14.5 Resolution Quality Boundaries
+
+A zero-warning result does not prove that all entity associations are correct.
+
+Known risks include:
+
+- Incorrect identifier extraction.
+- Ambiguous organisation names.
+- Missing identifiers.
+- Heuristic organisation-name matching.
+- Incomplete historical context.
+
+An independently annotated entity resolution dataset is required for quantitative resolution accuracy measurement.
+
+---
+
+## 15. SQL Analytics Verification
+
+### 15.1 Multi-Organisation Query
+
+The broader analytical query identifies people connected to more than one organisation through position or representation relationships.
+
+```text
+Recorded result: 17 canonical people
+```
+
+Implementation:
+
+[multi_organisation_people.sql](queries/multi_organisation_people.sql)
+
+### 15.2 Multiple Company Positions Query
+
+The more restrictive query identifies people holding recorded positions in more than one distinct company.
+
+```text
+Recorded result: 1 canonical person
+```
+
+Implementation:
+
+[multiple_board_positions.sql](queries/multiple_board_positions.sql)
+
+### 15.3 Analytical Distinction
+
+| Query | Relationship Categories |
+|---|---|
+| Multi-organisation connections | holds_position, represents |
+| Multiple company positions | holds_position |
+
+### 15.4 Verification Boundaries
+
+The query results demonstrate the behavior of SQL analytics over the generated canonical relationships.
+
+They do not independently establish that every underlying extracted relationship is semantically correct.
+
+Neither query should be interpreted as proof of simultaneous current employment.
+
+---
+
+## 16. Relational Database Validation
+
+### 16.1 Database Record Counts
+
+| Table | Recorded Rows |
+|---|---:|
+| documents | 20 |
+| canonical_entities | 66 |
+| organisations | 42 |
+| people | 24 |
+| aliases | 73 |
+| raw_mentions | 359 |
+| raw_relationships | 114 |
+| relationships | 56 |
+| relationship_evidence | 56 |
+| resolution_warnings | 0 |
+
+### 16.2 Integrity Verification
+
+| Validation Check | Recorded Result |
+|---|---|
+| SQLite integrity check | ok |
 | Foreign key violations | 0 |
+| Raw mention preservation | Passed in recorded tests |
+| Raw relationship preservation | Passed in recorded tests |
+| Canonical identifier uniqueness | Verified in recorded tests |
+| Relationship evidence preservation | Passed in recorded tests |
+| Logical database reconstruction | Passed in recorded tests |
 
-SQLite integrity checks returned `ok`.
+### 16.3 SQLite Integrity Commands
 
-Two consecutive full pipeline executions produced identical record counts.
+The following commands can be used to inspect relational integrity:
 
-The automated rebuild test also confirmed identical logical database contents across repeated builds.
+```sql
+PRAGMA integrity_check;
+```
 
-No resolution warnings were generated, but this does not establish that all heuristic identity associations are correct.
+```sql
+PRAGMA foreign_key_check;
+```
 
-## 10. Automated Testing Results
+For a valid reference database, the recorded integrity output was:
 
-| Test category | Passed |
+```text
+integrity_check: ok
+
+foreign_key_check:
+No violating rows
+```
+
+### 16.4 Automated Reconstruction
+
+The database is reconstructed from manifest-associated raw JSON artifacts.
+
+The current implementation creates a temporary database and validates it before replacing the previous successful database.
+
+### 16.5 Repeated Execution Verification
+
+The historical report records:
+
+- Identical database record counts across two consecutive full pipeline executions.
+- Identical logical database contents in the automated rebuild test.
+
+Logical reproducibility does not necessarily imply byte-for-byte identical SQLite database files across different environments.
+
+### 16.6 Semantic Validation Boundary
+
+Database integrity ensures consistency of implemented relational constraints.
+
+It does not establish the factual correctness of every entity or relationship.
+
+---
+
+## 17. Automated Software Testing
+
+### 17.1 Recorded Final Test Results
+
+| Test Category | Passing Cases |
 |---|---:|
 | Document parsing | 36 |
 | Persian normalization | 28 |
 | Information extraction | 20 |
 | Raw JSON storage | 12 |
 | Database integration | 24 |
-| **Total** | **120** |
+| Total | 120 |
 
-**Full test execution time:** 11.19 seconds.
+### 17.2 Recorded Test Execution
 
-The test suite verifies software behavior, selected extraction examples, provenance preservation, referential integrity, identity resolution, and idempotency.
+```text
+120 passed in 11.19s
+```
 
-The 100% test pass rate must not be interpreted as 100% information extraction accuracy.
+The historical JUnit report recorded no failed, skipped or errored tests.
 
-## 11. Unprocessed and Unresolved Information
+The result belongs to the recorded test execution and must not be interpreted as a fresh verification of every subsequent code revision.
 
-The following limitations remain:
+### 17.3 Automated Test Coverage
 
-- doc_08.pdf requires OCR and was not semantically processed.
-- Financial statement amounts in doc_03.xls remain largely unextracted.
-- The reporting organisation in doc_03.xls could not be confidently linked.
-- Financing and shareholder relationship extraction is incomplete.
-- Historical and current representative relationships are not fully distinguished.
-- Some Persian PDF labels and values remain incorrectly ordered.
-- Identifier checksum validation is not implemented.
-- Date validation is incomplete.
-- Monetary unit interpretation is not fully standardized.
-- Exact-name organisation resolution without identifiers remains heuristic.
+| Test File | Validation Scope |
+|---|---|
+| test_parsers.py | Document parsing and source preservation |
+| test_normalization.py | Persian normalization and offset mapping |
+| test_extraction.py | Selected entity and relationship extraction behavior |
+| test_json_store.py | JSON consistency and evidence persistence |
+| test_database.py | Identity resolution, SQL queries and relational integrity |
 
-Unsupported or ambiguous information is not deliberately completed using external assumptions.
+### 17.4 Component Verification
 
-## 12. Final Assessment
+Document parsing checks investigate:
 
-The implemented system provides a working, reproducible, local pipeline for heterogeneous Persian corporate documents.
+- Format detection.
+- Text extraction.
+- Table handling.
+- Source metadata.
+- Document failure handling.
 
-Its strongest capabilities are multi-format parsing, source preservation, deterministic information extraction, identifier-based entity resolution, and relational querying.
+Normalization checks investigate:
 
-The system performs particularly well on the tested Persian legal notices and selected structured PDF appointment tables.
+- Persian and Arabic character variants.
+- Numeric conversion.
+- Unicode normalization.
+- Whitespace processing.
+- Original source-span recovery.
 
-Its principal weaknesses involve complex financial tables, scanned documents, Persian PDF reading order, entity boundaries, and historical relationship interpretation.
+Extraction checks investigate:
 
-The current implementation should be regarded as an evidence-preserving prototype rather than a production-grade financial intelligence system.
+- Scalar information recognition.
+- Selected contextual interpretation.
+- Person and organisation recognition.
+- Relationship construction.
+- Selected refinement rules.
 
-Further improvement should prioritize OCR, layout-aware extraction, domain-specific financial event models, temporal relationship modeling, and an independently annotated evaluation dataset.
+### 17.5 Integration Verification
 
-The known extraction errors are intentionally documented rather than concealed by successful automated test results.
+Integration tests investigate:
+
+- Raw evidence preservation.
+- Manifest-driven persistence.
+- Canonical identity construction.
+- Alias resolution.
+- Cross-document personal identity resolution.
+- Relationship evidence mapping.
+- SQL query outputs.
+- Relational integrity.
+- Logical reconstruction.
+
+### 17.6 Verification Commands
+
+Run the complete test suite:
+
+```bash
+python -m pytest tests/ -q
+```
+
+Run individual test modules:
+
+```bash
+python -m pytest tests/test_parsers.py -v
+python -m pytest tests/test_normalization.py -v
+python -m pytest tests/test_extraction.py -v
+python -m pytest tests/test_json_store.py -v
+python -m pytest tests/test_database.py -v
+```
+
+Generate a JUnit XML report:
+
+```bash
+python -m pytest tests/ -q --junitxml=outputs/reports/final_tests.xml
+```
+
+Some historical tests require specific authorized corpus documents or their generated artifacts.
+
+### 17.7 Software Test Pass Rate
+
+```text
+Recorded Test Pass Rate =
+    Passing Test Cases / Total Executed Test Cases
+
+Recorded Test Pass Rate = 120 / 120 = 100%
+```
+
+A 100% recorded software test pass rate must not be presented as 100% information extraction accuracy.
+
+---
+
+## 18. Reproducibility Validation
+
+### 18.1 Deterministic Components
+
+The architecture supports reproducible logical processing through:
+
+- Stable input discovery order.
+- Explicit extraction patterns.
+- Deterministic text normalization.
+- Deterministic mention identifiers.
+- Deterministic canonical identity construction.
+- Manifest-driven database reconstruction.
+- Stable serialization and ordering within supported components.
+
+### 18.2 Reproducibility Matrix
+
+| Verification Target | Status |
+|---|---|
+| Document parsing behavior | Tested on reference corpus |
+| Persian normalization behavior | Recorded passing tests |
+| Source offset recovery | Recorded passing tests |
+| Raw JSON serialization | Recorded passing tests |
+| Raw artifact reconstruction | Available |
+| Relational database reconstruction | Recorded passing tests |
+| Query result consistency | Recorded verification |
+| Cross-platform bitwise reproducibility | Not established |
+| Unseen-corpus extraction accuracy | Not established |
+
+### 18.3 Verification Commands
+
+Run the complete processing pipeline:
+
+```bash
+python run.py corpus/
+```
+
+Run raw extraction independently:
+
+```bash
+python scripts/export_raw.py corpus/
+```
+
+Generate diagnostic extraction audits:
+
+```bash
+python scripts/audit_extractions.py
+```
+
+These operations require suitable authorized input data.
+
+Reproducing historical reference results requires access to the corresponding historical corpus or raw extraction artifacts.
+
+---
+
+## 19. Information Extraction Metrics
+
+### 19.1 Precision
+
+An annotated reference dataset is required to distinguish correct extracted observations from incorrect observations.
+
+```text
+Precision = TP / (TP + FP)
+```
+
+Where:
+
+- TP = Correct extracted observations.
+- FP = Incorrect extracted observations.
+
+### 19.2 Recall
+
+```text
+Recall = TP / (TP + FN)
+```
+
+Where:
+
+- FN = Relevant reference observations missed by the extractor.
+
+### 19.3 F1-Score
+
+```text
+F1 = 2 * Precision * Recall
+     / (Precision + Recall)
+```
+
+### 19.4 Current Evaluation Status
+
+| Metric | Status |
+|---|---|
+| Processing completion rate | Recorded |
+| Raw extraction counts | Recorded |
+| Selected fact recovery | Qualitatively reviewed |
+| Software test pass rate | Recorded |
+| Database integrity | Recorded |
+| Corpus-wide entity precision | Not established |
+| Corpus-wide entity recall | Not established |
+| Corpus-wide entity F1-score | Not established |
+| Relationship extraction F1-score | Not established |
+| Canonical identity resolution accuracy | Not established |
+
+The formulas define the relevant future evaluation measurements.
+
+They are not claimed as measured results for the current corpus.
+
+---
+
+## 20. Failure Mode Analysis
+
+### 20.1 Principal Failure Modes
+
+| Failure Mode | Cause or Context | Potential Impact |
+|---|---|---|
+| No extractable PDF text | Image-based document | Missing document information |
+| Reversed Persian text | PDF visual reading order | Incorrect semantic interpretation |
+| Misaligned table labels | Complex document layout | Incorrect category assignment |
+| Ambiguous numeric values | Missing structural context | Incorrect scalar classification |
+| Incomplete financial extraction | Limited financial schemas | Missing financial observations |
+| Overextended entity boundaries | Incomplete linguistic rules | Incorrect organisation names |
+| Missing personal identifiers | Incomplete source evidence | Unresolved person identities |
+| Ambiguous organisation names | Name-based fallback | Incorrect canonical merges |
+| Incomplete dates | Unsupported or ambiguous patterns | Missing temporal information |
+
+### 20.2 Root Cause Groups
+
+```mermaid
+flowchart TD
+    A["Extraction quality limitations"] --> B["Source format limitations"]
+    A --> C["Language and layout limitations"]
+    A --> D["Domain interpretation limitations"]
+    A --> E["Identity resolution limitations"]
+    B --> F["OCR requirements"]
+    C --> G["Reading order and entity boundaries"]
+    D --> H["Financial and temporal modeling"]
+    E --> I["Identifier and name ambiguity"]
+```
+
+### 20.3 Error Propagation
+
+Errors in early processing stages may influence subsequent structured outputs.
+
+```mermaid
+flowchart TD
+    A["Incorrect source interpretation"] --> B["Incorrect entity observation"]
+    B --> C["Incorrect relationship association"]
+    C --> D["Incorrect canonical resolution"]
+    D --> E["Potentially misleading analytical result"]
+```
+
+Evidence preservation enables investigation of such error paths.
+
+It does not automatically prevent them.
+
+---
+
+## 21. Risk Register
+
+The following priorities represent retrospective engineering recommendations based on documented limitations.
+
+They are not measured risk probabilities.
+
+| Risk ID | Risk | Impact | Recommended Priority |
+|---|---|---|---|
+| RISK-001 | Image-only PDF information loss | High | P1 |
+| RISK-002 | Incorrect identifier classification | High | P1 |
+| RISK-003 | Incorrect entity resolution | High | P1 |
+| RISK-004 | Incomplete financial amount extraction | High | P1 |
+| RISK-005 | Incorrect numerical category | High | P1 |
+| RISK-006 | Incomplete temporal relationship modeling | Medium | P2 |
+| RISK-007 | Incorrect organisation boundaries | Medium | P2 |
+| RISK-008 | Missing financing and shareholding relationships | High | P2 |
+| RISK-009 | Unsupported date representations | Medium | P2 |
+| RISK-010 | Lack of independent extraction annotations | High | P1 |
+| RISK-011 | Sensitive data exposure | High | P1 |
+| RISK-012 | Unverified behavior on large document collections | Medium | P3 |
+
+### Priority Definitions
+
+| Priority | Meaning |
+|---|---|
+| P1 | Important for reliability, evaluation or safe data handling |
+| P2 | Important for extraction coverage and semantic representation |
+| P3 | Broader scalability and operational improvement |
+
+---
+
+## 22. Improvement and Regression Plan
+
+### 22.1 PDF and OCR Improvements
+
+- Introduce local OCR support.
+- Validate scanned document processing.
+- Retain OCR-derived text separately from original PDF text.
+- Improve spatial block and table association.
+- Investigate mixed-direction document layouts.
+
+### 22.2 Numerical Extraction Improvements
+
+- Add category-specific numeric validation.
+- Recognize negative accounting values.
+- Standardize monetary units.
+- Distinguish shares from percentages.
+- Preserve contextual financial table headers.
+
+### 22.3 Identifier Improvements
+
+- Improve label-to-value association.
+- Introduce appropriate identifier checksum validation.
+- Identify conflicting category classifications.
+- Preserve unsupported or ambiguous identifiers as unresolved observations.
+
+### 22.4 Named Entity Improvements
+
+- Improve organisation-boundary expressions.
+- Expand recognition of administrative role terminology.
+- Investigate unfamiliar document structures.
+- Add synthetic examples for observed boundary errors.
+
+### 22.5 Relationship Improvements
+
+- Introduce structured capital-increase events.
+- Add shareholder relationships.
+- Expand financing relationships.
+- Distinguish historical and current appointments.
+- Preserve appointment duration and end dates.
+- Investigate cross-disclosure relationships.
+
+### 22.6 Evaluation Improvements
+
+- Produce an independently annotated reference corpus.
+- Separate development examples from held-out evaluation examples.
+- Measure entity-level precision, recall and F1-score.
+- Measure relationship extraction quality.
+- Evaluate identity resolution independently.
+- Add synthetic regression fixtures.
+- Investigate larger and more heterogeneous document collections.
+
+### 22.7 Proposed Regression Cases
+
+| Regression ID | Target Behavior |
+|---|---|
+| REG-001 | A share count must not be incorrectly classified as an ownership percentage |
+| REG-002 | Corporate national identifiers must use the correct entity category |
+| REG-003 | Newspaper organisation boundaries must exclude descriptive legal terms |
+| REG-004 | Image-only PDFs must retain explicit incomplete status |
+| REG-005 | Missing identifiers must not cause unsupported personal identity merging |
+| REG-006 | Historical appointments must remain distinguishable |
+| REG-007 | Financial tables must preserve monetary unit context |
+| REG-008 | Repeated database reconstruction must preserve logical contents |
+
+These regression cases are proposed improvements.
+
+They should not be interpreted as an assertion that every corresponding regression test has already been implemented.
+
+---
+
+## 23. Privacy and Evidence Handling
+
+The evaluated document intelligence workflow preserves source evidence to support traceability.
+
+However, original documents and generated artifacts may contain sensitive information.
+
+Responsible handling requires consideration of:
+
+- Original source documents.
+- Personal identifiers.
+- Corporate identifiers.
+- Financial values.
+- Entity relationship graphs.
+- Raw JSON artifacts.
+- Structured SQLite databases.
+- Diagnostic reports.
+- Test fixtures.
+
+Source evidence preservation does not imply permission to redistribute that evidence.
+
+Public quality reports should preserve technical findings without unnecessarily reproducing identifying or confidential source values.
+
+Local execution and read-only analytical access are useful architectural controls, but they do not establish anonymization, encryption or comprehensive access control.
+
+---
+
+## 24. Overall Engineering Assessment
+
+### 24.1 Established Capabilities
+
+| Area | Evaluation Outcome |
+|---|---|
+| Multi-format document parsing | Demonstrated on reference corpus |
+| Persian text normalization | Verified through recorded tests |
+| Source evidence preservation | Verified through selected tests |
+| Rule-based entity extraction | Demonstrated with known errors |
+| Relationship extraction | Implemented for supported categories |
+| Identifier-first entity resolution | Demonstrated through selected examples |
+| Relational database construction | Verified in recorded tests |
+| SQL analytics | Demonstrated |
+| Logical database reconstruction | Verified in recorded tests |
+| Interactive analytics | Implemented |
+
+### 24.2 Principal Limitations
+
+The major remaining technical limitations concern:
+
+- OCR.
+- Complex financial tables.
+- Persian PDF reading order.
+- Entity boundary recognition.
+- Identifier classification.
+- Historical relationship interpretation.
+- Financial event modeling.
+- Independent extraction evaluation.
+
+### 24.3 Engineering Conclusion
+
+Persian Document Intelligence provides a functional local framework for heterogeneous Persian document processing, evidence-oriented information extraction, canonical identity resolution and relational analytics.
+
+The architecture demonstrates successful processing of supported document formats and selected source-backed extraction scenarios.
+
+It also preserves explicit evidence of incomplete processing and known extraction errors.
+
+The system should currently be interpreted as an evidence-preserving document intelligence prototype rather than a production-grade financial intelligence system.
+
+Further evaluation and development are required before broad semantic correctness, production scalability or quantitative extraction accuracy can be established.
+
+---
+
+## 25. Related Engineering Documentation
+
+| Document | Purpose |
+|---|---|
+| [README.md](README.md) | System overview, architecture and usage |
+| [UNDERSTANDING.md](UNDERSTANDING.md) | Data understanding and engineering requirements |
+| [DECISIONS.md](DECISIONS.md) | Architecture Decision Records |
+| [tests/](tests/) | Automated software verification |
+| [queries/](queries/) | SQL analytical queries |
+| [src/pdi/](src/pdi/) | Core document intelligence implementation |
+
+---
+
+**Persian Document Intelligence (PDI)**
+
+*Engineering Validation · Data Integrity · Evidence Preservation · Transparent Error Analysis*
